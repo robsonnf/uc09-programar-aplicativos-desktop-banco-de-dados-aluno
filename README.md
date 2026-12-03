@@ -151,6 +151,15 @@ O editor da página serve para preparar a tentativa e anotar o que observou. **E
 
 A página não envia nada ao professor. A entrega é feita por você, no canal combinado.
 
+## Licença
+
+© 2026 Robson Nogueira Furtado.
+
+- **Textos, aulas, atividades e imagens:** [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br). Professores podem usar e adaptar com a turma, citando o autor, sem uso comercial e compartilhando as adaptações com a mesma licença.
+- **Código** (programas Python, scripts, testes, JavaScript e CSS, inclusive os exemplos das aulas): [MIT](LICENSE).
+
+Detalhes e forma de citar em [LICENSE-CONTEUDO.md](LICENSE-CONTEUDO.md).
+
 ## Estrutura deste repositório
 
 ```text
@@ -162,6 +171,8 @@ assets/             estilos e interações das páginas
 scripts/servir.mjs  servidor local opcional
 package.json        comando npm start
 README.md           este guia
+LICENSE             licença MIT do código
+LICENSE-CONTEUDO.md licença CC BY-NC-SA 4.0 dos textos e imagens
 LEIA-ME.txt         cópia deste guia em texto
 ```
 
