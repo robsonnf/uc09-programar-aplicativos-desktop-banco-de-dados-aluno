@@ -1,0 +1,888 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A26 · Depuração sistemática, testes e recuperação de falhas</title><link rel="stylesheet" href="../assets/course.css"><link rel="stylesheet" href="../assets/atelier.css"><link rel="stylesheet" href="../assets/theme.css"></head><body class="lesson" data-lesson="A26" data-course="uc09-programar-aplicativos-desktop-banco-de-dados"><a class="skip" href="#conteudo">Pular para conteúdo</a><div class="curso-app"><aside id="course-sidebar" class="course-sidebar curso-lateral"><h2>Grade das aulas</h2><button id="grade-close" class="js-only">Ocultar grade · P</button><ol class="grade-list"><li class="grade-item "><span class="grade-number">A01</span><a href="0001-abertura-e-diagnostico.html"><span>Abertura, ambiente e diagnóstico<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A02</span><a href="0002-requisitos-etica-e-organizacao-do-trabalho.html"><span>Requisitos, ética e organização do trabalho<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A03</span><a href="0003-raciocinio-no-papel-pseudocodigo-e-traducao-para-python.html"><span>Raciocínio no papel, pseudocódigo e tradução para Python<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A04</span><a href="0004-ambiente-virtual-modulos-excecoes-e-historico-local.html"><span>Ambiente virtual, módulos, exceções e histórico local<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A05</span><a href="0005-poo-basica-classes-objetos-e-composicao.html"><span>POO básica: classes, objetos e composição<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A06</span><a href="0006-modelagem-relacional-e-sql-essencial.html"><span>Modelagem relacional e SQL essencial<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A07</span><a href="0007-conexao-python-banco-e-ciclo-da-conexao.html"><span>Conexão Python–banco e ciclo da conexão<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A08</span><a href="0008-insercao-e-consulta-parametrizadas.html"><span>Inserção e consulta parametrizadas<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A09</span><a href="0009-atualizacao-e-remocao-por-identificador.html"><span>Atualização e remoção por identificador<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A10</span><a href="0010-transacoes-integridade-e-persistencia.html"><span>Transações, integridade e persistência<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A11</span><a href="0011-interface-desktop-janela-organizacao-e-widgets.html"><span>Interface desktop: janela, organização e widgets<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A12</span><a href="0012-eventos-callbacks-e-validacao-de-entradas.html"><span>Eventos, callbacks e validação de entradas<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A13</span><a href="0013-cadastro-e-listagem-integrados-ao-banco.html"><span>Cadastro e listagem integrados ao banco<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A14</span><a href="0014-edicao-exclusao-e-sincronizacao-da-interface.html"><span>Edição, exclusão e sincronização da interface<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A15</span><a href="0015-sprint-crud-testes-de-fluxo-e-devolutiva.html"><span>Sprint CRUD, testes de fluxo e devolutiva<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A16</span><a href="0016-filtros-ordenacao-e-consulta-vazia.html"><span>Filtros, ordenação e consulta vazia<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A17</span><a href="0017-join-agregacoes-e-listagens-estruturadas.html"><span>JOIN, agregações e listagens estruturadas<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A18</span><a href="0018-arquivos-caminhos-codificacao-e-csv.html"><span>Arquivos, caminhos, codificação e CSV<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A19</span><a href="0019-carga-massiva-inconsistencias-e-transacoes-em-lote.html"><span>Carga massiva, inconsistências e transações em lote<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A20</span><a href="0020-mvc-aplicado-a-refatoracao-do-aplicativo.html"><span>MVC aplicado à refatoração do aplicativo<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A21</span><a href="0021-repository-dao-servicos-e-responsabilidades.html"><span>Repository/DAO, serviços e responsabilidades<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A22</span><a href="0022-consolidacao-arquitetural-e-testes-de-regressao.html"><span>Consolidação arquitetural e testes de regressão<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A23</span><a href="0023-orm-ambiente-mapeamento-sessao-e-transacao.html"><span>ORM: ambiente, mapeamento, sessão e transação<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A24</span><a href="0024-orm-relacionamentos-crud-e-consultas.html"><span>ORM: relacionamentos, CRUD e consultas<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A25</span><a href="0025-sql-direto-orm-e-decisao-documentada.html"><span>SQL direto × ORM e decisão documentada<small>Disponível</small></span></a></li><li class="grade-item current"><span class="grade-number">A26</span><span>Depuração sistemática, testes e recuperação de falhas<small>Nesta aula</small></span><ol class="grade-sections"><li><a href="#partida">Uma semana de relatos</a></li><li><a href="#esteira">Do relato à prova</a></li><li><a href="#bisect">Depuração sistemática: git bisect run</a></li><li><a href="#erros">O erro que ninguém previu</a></li><li><a href="#restauracao">Backup só conta depois de restaurado</a></li><li><a href="#registro-de-bugs">Registro de bugs</a></li><li><a href="#tutorial">Tutorial: o bisect, o erro do clique e o &gt; do PowerShell</a></li><li><a href="#pratica">A sonda, o erro inesperado, o backup e o registro</a></li><li><a href="#auditoria">Onde está o defeito, e onde está a prova?</a></li><li><a href="#registro">Entregue a sonda, o tratamento, o backup e o registro</a></li><li><a href="#fechamento">Pergunta de saída</a></li></ol></li><li class="grade-item "><span class="grade-number">A27</span><span>Documentação e reprodução do ambiente<small>Planejada</small></span></li><li class="grade-item "><span class="grade-number">A28</span><span>Executável, recursos e banco gravável<small>Planejada</small></span></li><li class="grade-item "><span class="grade-number">A29</span><span>Teste cruzado no destino e distribuição<small>Planejada</small></span></li><li class="grade-item "><span class="grade-number">A30</span><span>Ajustes finais e preparação da defesa<small>Planejada</small></span></li><li class="grade-item "><span class="grade-number">A31</span><span>Defesa, entrega final, retrospectiva e manutenção<small>Planejada</small></span></li></ol></aside><div class="curso-conteudo"><button id="grade-toggle" class="grade-toggle js-only" aria-controls="course-sidebar">Grade · P</button><header class="top"><div class="wordmark">UC09</div><div class="top-acoes"><span class="badge" data-idoc="status">Aula A26</span></div></header><div class="hero"><div class="eyebrow">Técnico em Desenvolvimento de Sistemas · Plano de Curso 01/2025</div><h1>Depuração sistemática, testes e recuperação de falhas</h1><p class="thesis">Um defeito já corrigido voltou, um clique falha sem ninguém ver, e o backup de sexta não restaura. Nesta aula você acha o commit culpado com git bisect run e uma sonda que distingue &quot;defeito&quot; de &quot;não dá para testar&quot;; faz o erro inesperado da janela ir para um log com o traceback, com um aviso curto para quem usa e sem engolir nada; faz o backup do banco com mysqldump, restaura num banco de conferência e compara as contagens; e registra cada bug com sintoma, reprodução, commit de origem, causa, correção e teste de regressão.</p><p data-idoc="caveat">A aula continua no projeto da A25, com verificar.py terminando com código 0. O git bisect roda num repositório de treino, o historico-kits, montado por um script, fora do projeto. Os backups usam o kits_teste e um banco novo, o kits_conferencia; restaurar por cima do kits nunca faz parte da prática. Use dados fictícios.</p><div class="meta"><span>180 minutos · 15 de pausa</span><span>Aluno</span></div></div><main id="conteudo"><div class="actions js-only"><button id="presentation" aria-pressed="false">Ampliar para apresentação</button><button data-export>Exportar registros da aula</button><a href="#registro">Identificação e registros</a></div><h2>Objetivos</h2><ul><li>Achar o commit que trouxe um defeito de volta com git bisect run e uma sonda com os códigos 0, 1 e 125</li><li>Mandar o erro inesperado da janela e da abertura para um log com o traceback, com um aviso curto e sem engolir o erro</li><li>Fazer o backup do banco com mysqldump, restaurar num banco de conferência e comparar as contagens</li><li>Escrever o procedimento de recuperação e registrar cada bug com causa, correção e teste de regressão</li></ul><h2>Antes de começar</h2><ul><li>Projeto da A25 com verificar.py terminando com código 0</li><li>Git no PATH (A01) e a pasta bin do MySQL 8.4 no PATH (A08)</li><li>Acesso ao root do MySQL do laboratório, uma vez, para criar o kits_conferencia</li></ul><section id="partida" data-stop="partida"><h2>Uma semana de relatos <a class="section-source" href="leitura-0026-depuracao-sistematica-testes-e-recuperacao-de-falhas.html#partida" aria-label="Versão para leitura: Uma semana de relatos">↗</a></h2><p>A coordenação juntou quatro relatos da semana, todos de gente que usa ou mantém o aplicativo dos kits.</p><p>Um: no repositório da equipe do modelo, retirar as 3 unidades do Cabo voltou a dar erro, e esse defeito foi corrigido na A03. Na v1 funcionava; depois dela vieram 13 commits. Dois: na sala da coordenação, o aplicativo aberto com dois cliques &quot;não abre e não diz nada&quot;, e quem roda pelo terminal vê um traceback que ninguém lê. Três: o backup de sexta, feito com mysqldump e um &gt;, não restaura: o mysql reclama de ASCII &#x27;\0&#x27;. Quatro: um defeito do mês passado apareceu de novo, e ninguém lembra como ele tinha sido corrigido.</p><p>Em dupla, antes de abrir o código: o que cada relato pede primeiro, uma correção ou uma forma de reproduzir e provar?</p><div class="callout ok"><span class="callout-title">Entrega desta aula</span><p>No repositório do projeto: kits/falhas.py e tests/test_falhas.py, com o abrir_janela.py e o kits/dialogos.py ligando o tratamento; recuperacao.py e tests/test_recuperacao.py; as regras e grupos novos no test_camadas.py e no verificar.py; docs/recuperacao.md com o procedimento e docs/bugs.md com os bugs da aula. Fora do projeto, a sonda.py e o historico-kits corrigido. Faça um commit revisado e envie pelo canal combinado com a turma junto com o registro exportado desta página. Critério: verificar.py termina com código 0.</p></div></section><section id="esteira" data-stop="esteira"><h2>Do relato à prova <a class="section-source" href="leitura-0026-depuracao-sistematica-testes-e-recuperacao-de-falhas.html#esteira" aria-label="Versão para leitura: Do relato à prova">↗</a></h2><ol class="pipeline"><li><strong>Reproduzir</strong><p>Um teste que falha antes de mexer.</p></li><li><strong>Achar o commit</strong><p>git bisect run com uma sonda.</p></li><li><strong>Ver o erro</strong><p>Log com traceback e aviso curto.</p></li><li><strong>Guardar os dados</strong><p>Backup, restauração e contagens.</p></li><li><strong>Investigar</strong><p>Quatro relatos no backup herdado.</p></li><li><strong>Registrar</strong><p>O bug com causa, correção e teste.</p></li></ol></section><section id="bisect" data-stop="bisect"><h2>Depuração sistemática: git bisect run <a class="section-source" href="leitura-0026-depuracao-sistematica-testes-e-recuperacao-de-falhas.html#bisect" aria-label="Versão para leitura: Depuração sistemática: git bisect run">↗</a></h2><p>Quando um defeito volta, a primeira pergunta é quando ele voltou. git bisect faz uma busca binária no histórico: você diz um commit bom (git bisect start RUIM BOM), ele faz checkout do commit do meio, e a resposta corta a lista pela metade. Com 13 commits entre o bom e o ruim, bastam 4 respostas; com 1000, umas 10.</p><p>git bisect run COMANDO responde sozinho: roda o comando em cada commit e lê o código de saída. 0 é bom; de 1 a 127 é ruim, menos o 125, que quer dizer &quot;este commit não dá para julgar, pule&quot;. Quando acaba, ele mostra o primeiro commit ruim; git bisect reset volta para onde você estava.</p><p>O comando é uma sonda: um script que roda só o teste do defeito. Rodar a suíte inteira mistura outros problemas na resposta. Um commit que nem carrega (um arquivo que ficou fora do git add) faz a suíte sair com 1, e o bisect o chama de culpado. A sonda separa os dois: não importou, 125; importou e o teste falhou, 1. Ela fica fora do repositório, porque o bisect troca os arquivos dele a cada passo.</p><p>Achado o commit, git show mostra o que ele mudou. A correção é um commit novo, e o teste que a sonda rodou passa a ser o teste de regressão. O bisect não corrige nada: ele aponta onde olhar.</p></section><section id="erros" data-stop="erros"><h2>O erro que ninguém previu <a class="section-source" href="leitura-0026-depuracao-sistematica-testes-e-recuperacao-de-falhas.html#erros" aria-label="Versão para leitura: O erro que ninguém previu">↗</a></h2><p>A janela já explica as recusas que ela conhece (ValueError, LookupError, ConnectionError). Um erro que ninguém previu é diferente: é defeito, e escondê-lo com um except Exception: pass deixa o defeito vivo e sem rastro.</p><p>Um erro dentro de um evento da janela (clique, tecla, after) não derruba o programa: o Tk o entrega a report_callback_exception, que escreve &quot;Exception in Tkinter callback&quot; no terminal, e a janela segue como se nada tivesse acontecido. Um erro fora dos eventos, como na abertura, antes do mainloop, vai para sys.excepthook, que escreve o traceback e encerra o programa.</p><p>Os dois podem ser trocados por uma função (tipo, erro, rastro). A do projeto faz três coisas: grava no log com exc_info=(tipo, erro, rastro), que leva o traceback inteiro; chama o tratamento que havia antes, para o terminal continuar mostrando o mesmo; e mostra a quem usa um aviso curto, sem traceback. Ctrl+C (KeyboardInterrupt) não é defeito e segue direto.</p><p>Por que agora: na A28 o aplicativo vira um executável sem console, como o pythonw.exe. Sem console, sys.stderr é None e o traceback do terminal simplesmente some. O log passa a ser o único registro do que aconteceu.</p></section><section id="restauracao" data-stop="restauracao"><h2>Backup só conta depois de restaurado <a class="section-source" href="leitura-0026-depuracao-sistematica-testes-e-recuperacao-de-falhas.html#restauracao" aria-label="Versão para leitura: Backup só conta depois de restaurado">↗</a></h2><p>mysqldump escreve um arquivo .sql com os comandos que recriam as tabelas e os dados. Três opções importam no laboratório: --single-transaction lê tudo do mesmo momento sem travar quem usa a janela; --no-tablespaces dispensa o privilégio PROCESS, que o kits_app não tem; e --result-file grava o arquivo em UTF-8. No PowerShell 5.1, o &gt; grava em UTF-16, e o mysql não restaura esse arquivo.</p><p>A senha não vai na linha de comando, onde aparece na lista de processos e no histórico do terminal. Vai num arquivo de opções ([client] com user e password), passado com --defaults-extra-file, que precisa ser a primeira opção. No script, esse arquivo é temporário e é apagado logo depois.</p><p>Um backup que nunca foi restaurado é uma esperança. A conferência restaura o arquivo num banco separado, o kits_conferencia, nunca por cima do kits, e compara o COUNT(*) de cada tabela com a origem. O TABLE_ROWS do information_schema não serve: no InnoDB ele é estimativa, e o MySQL 8.4 guarda o valor por até 24 horas.</p><p>O procedimento escrito (quando fazer, onde fica, como conferir, como voltar) vai para docs/recuperacao.md. Os arquivos de backup têm os dados: ficam em backups/, que entra no .gitignore.</p></section><section id="registro-de-bugs" data-stop="registro-de-bugs"><h2>Registro de bugs <a class="section-source" href="leitura-0026-depuracao-sistematica-testes-e-recuperacao-de-falhas.html#registro-de-bugs" aria-label="Versão para leitura: Registro de bugs">↗</a></h2><p>docs/bugs.md guarda um bug por seção, com seis campos: sintoma (o que quem usa vê), reprodução (os passos e o comando que mostram o defeito), commit de origem (o hash, quando se sabe, e como foi achado), causa (a linha e a decisão errada), correção (o que mudou) e teste de regressão (o nome completo do teste que falha sem a correção).</p><p>O registro é o que impede o relato 4: quem pegar o projeto depois acha o bug pelo sintoma e o teste pelo nome. Um bug sem teste de regressão não está corrigido, está só escondido até a próxima mudança.</p></section><section id="tutorial" data-stop="tutorial"><h2>Tutorial: o bisect, o erro do clique e o &gt; do PowerShell <a class="section-source" href="leitura-0026-depuracao-sistematica-testes-e-recuperacao-de-falhas.html#tutorial" aria-label="Versão para leitura: Tutorial: o bisect, o erro do clique e o &gt; do PowerShell">↗</a></h2><p>O tutorial roda no PowerShell. Os passos 1 e 2 usam o historico-kits: baixe o montar_historico.py da prática, salve em C:\projetos (fora do projeto) e rode. Os passos 3 e 4 usam um acervo de mentira na pasta do projeto. Os passos 5 a 7 usam o kits_teste e o kits_conferencia, nunca o kits, com um arquivo de opções cliente.cnf: [client], user=kits_app, password=&quot;sua senha&quot;, host=localhost e port=3306. Ele tem a senha, então fica fora do Git e é apagado no fim.</p><p>As telas são de execuções reais, no Windows PowerShell 5.1.</p><figure class="tela"><figcaption>Passo 1 · O histórico de treino</figcaption><p>Monte o repositório e veja os commits.</p><pre class="tela-tela" tabindex="0" aria-label="Tela do terminal: Passo 1 · O histórico de treino"><code><span class="tela-prompt">PS C:\projetos&gt; </span><kbd>python montar_historico.py</kbd>
+historico-kits: 14 commits; a tag v1 é o primeiro.
+<span class="tela-prompt">PS C:\projetos&gt; </span><kbd>cd historico-kits</kbd>
+<span class="tela-prompt">PS C:\projetos\historico-kits&gt; </span><kbd>git log --oneline</kbd>
+4bf07b4 docs: reposição no LEIAME
+94b60ad test: itens baixos
+1b5440a feat: Kit.itens_baixos para a reposição
+db33eac feat: len(kit) conta os itens
+d31032e refactor: mensagem de estoque insuficiente com o nome do item
+95097da test: remover do kit
+c223397 fix: kits/mensagens.py que faltou no commit anterior
+954fe73 refactor: textos das recusas em kits/mensagens.py
+27823f3 feat: Kit.remover pelo nome
+100f5bc feat: ItemKit.repor
+6bf14cc test: procurar no kit
+06d88af feat: Kit.procurar sem diferenciar maiúsculas
+1baeb8a docs: regra do estoque zerado no LEIAME
+d3c2f54 feat: modelo dos kits com retirada que pode zerar</code></pre><p class="tela-nota"><strong>Repare:</strong> v1 é o primeiro commit; main, o último. O defeito está em algum dos 13 commits depois da v1.</p></figure><figure class="tela"><figcaption>Passo 2 · O bisect sem sonda</figcaption><p>Marque main como ruim e v1 como boa, deixe a suíte responder e olhe o commit que ela culpou.</p><pre class="tela-tela" tabindex="0" aria-label="Tela do terminal: Passo 2 · O bisect sem sonda"><code><span class="tela-prompt">PS C:\projetos\historico-kits&gt; </span><kbd>git bisect start main v1</kbd>
+Bisecting: 6 revisions left to test after this (roughly 3 steps)
+[954fe733575c492ee3fac1ef7aba362e8500665a] refactor: textos das recusas em kits/mensagens.py
+<span class="tela-prompt">PS C:\projetos\historico-kits&gt; </span><kbd>git bisect run python -m unittest</kbd>
+running &#x27;python&#x27; &#x27;-m&#x27; &#x27;unittest&#x27;
+E
+======================================================================
+ERROR: tests.test_modelo (unittest.loader._FailedTest.tests.test_modelo)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_modelo
+Traceback (most recent call last):
+  File &quot;C:\Python314\Lib\unittest\loader.py&quot;, line 433, in _find_test_path
+    module = self._get_module_from_name(name)
+  File &quot;C:\Python314\Lib\unittest\loader.py&quot;, line 374, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File &quot;C:\projetos\historico-kits\tests\test_modelo.py&quot;, line 4, in &lt;module&gt;
+    from kits.modelo import ItemKit, Kit
+  File &quot;C:\projetos\historico-kits\kits\modelo.py&quot;, line 2, in &lt;module&gt;
+    from kits.mensagens import NAO_POSITIVO
+ModuleNotFoundError: No module named &#x27;kits.mensagens&#x27;
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)
+Bisecting: 2 revisions left to test after this (roughly 2 steps)
+[6bf14ccdcaadb80f3af540cfaf68ebaae40eb036] test: procurar no kit
+running &#x27;python&#x27; &#x27;-m&#x27; &#x27;unittest&#x27;
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK
+Bisecting: 0 revisions left to test after this (roughly 1 step)
+[27823f3e2d5bba3a5407e083c338d2f6a44ed9c4] feat: Kit.remover pelo nome
+running &#x27;python&#x27; &#x27;-m&#x27; &#x27;unittest&#x27;
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK
+954fe733575c492ee3fac1ef7aba362e8500665a is the first &#x27;bad&#x27; commit
+commit 954fe733575c492ee3fac1ef7aba362e8500665a
+Author: Carla Nunes &lt;carla@kits.example&gt;
+Date:   Wed Nov 4 10:30:00 2026 -0300
+
+    refactor: textos das recusas em kits/mensagens.py
+
+ kits/modelo.py | 1 +
+ 1 file changed, 1 insertion(+)
+bisect found first &#x27;bad&#x27; commit
+<span class="tela-prompt">PS C:\projetos\historico-kits&gt; </span><kbd>git show --stat 954fe73</kbd>
+commit 954fe733575c492ee3fac1ef7aba362e8500665a
+Author: Carla Nunes &lt;carla@kits.example&gt;
+Date:   Wed Nov 4 10:30:00 2026 -0300
+
+    refactor: textos das recusas em kits/mensagens.py
+
+ kits/modelo.py | 1 +
+ 1 file changed, 1 insertion(+)
+<span class="tela-prompt">PS C:\projetos\historico-kits&gt; </span><kbd>git bisect reset</kbd>
+Previous HEAD position was 27823f3 feat: Kit.remover pelo nome
+Switched to branch &#x27;main&#x27;</code></pre><p class="tela-nota"><strong>Repare:</strong> o primeiro commit testado deu ModuleNotFoundError, e o bisect o culpou. O git show --stat mostra uma linha a mais no modelo.py (o import do kits.mensagens) e nenhum kits/mensagens.py: o commit só não carrega. O defeito da retirada é outro commit, e a sonda da prática acha qual.</p></figure><figure class="code-block"><figcaption>Passo 3 · erro_janela.py: um defeito dentro do clique</figcaption><pre><code>&quot;&quot;&quot;Tutorial da A26: um erro dentro do clique, no acervo de mentira.&quot;&quot;&quot;
+import customtkinter as ctk
+
+EXEMPLARES = {&#x27;Dom Casmurro&#x27;: 2, &#x27;Vidas Secas&#x27;: 1}
+
+
+def emprestar():
+    titulo = campo.get()
+    EXEMPLARES[titulo] -= 1  # o título com um espaço a mais não está no dicionário
+    aviso.configure(text=f&#x27;Emprestado: {titulo}&#x27;)
+
+
+janela = ctk.CTk()
+janela.title(&#x27;Acervo&#x27;)
+campo = ctk.CTkEntry(janela, width=220)
+campo.insert(0, &#x27;Vidas Secas &#x27;)
+campo.pack(padx=20, pady=(20, 8))
+botao = ctk.CTkButton(janela, text=&#x27;Emprestar&#x27;, command=emprestar)
+botao.pack(padx=20)
+aviso = ctk.CTkLabel(janela, text=&#x27;&#x27;)
+aviso.pack(padx=20, pady=(8, 20))
+
+janela.mainloop()
+</code></pre></figure><figure class="tela"><figcaption>Passo 3 · O clique que falha</figcaption><p>Rode e clique em Emprestar.</p><pre class="tela-tela" tabindex="0" aria-label="Tela do terminal: Passo 3 · O clique que falha"><code><span class="tela-prompt">PS C:\projetos\kits&gt; </span><kbd>.\.venv\Scripts\python.exe erro_janela.py</kbd>
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File &quot;C:\Python314\Lib\tkinter\__init__.py&quot;, line 2114, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File &quot;C:\projetos\kits\.venv\Lib\site-packages\customtkinter\windows\widgets\ctk_button.py&quot;, line 564, in _on_release
+    self._command()
+    ~~~~~~~~~~~~~^^
+  File &quot;C:\projetos\kits\erro_janela.py&quot;, line 9, in emprestar
+    EXEMPLARES[titulo] -= 1  # o título com um espaço a mais não está no dicionário
+    ~~~~~~~~~~^^^^^^^^
+KeyError: &#x27;Vidas Secas &#x27;</code></pre><p class="tela-nota"><strong>Repare:</strong> a janela continuou aberta e o aviso ficou vazio: quem usa não viu nada. O traceback só existe no terminal.</p></figure><figure class="code-block"><figcaption>Passo 4 · erro_janela.py: acrescente antes do janela.mainloop()</figcaption><pre><code>import logging
+
+logging.basicConfig(filename=&#x27;erros.log&#x27;, encoding=&#x27;utf-8&#x27;, level=logging.ERROR,
+                    format=&#x27;%(asctime)s %(levelname)s %(message)s&#x27;)
+padrao = janela.report_callback_exception  # o de fábrica: escreve no terminal
+
+
+def erro_inesperado(tipo, erro, rastro):
+    logging.error(&#x27;erro inesperado num evento da janela&#x27;, exc_info=(tipo, erro, rastro))
+    padrao(tipo, erro, rastro)
+    aviso.configure(text=&#x27;Erro inesperado: o detalhe está em erros.log.&#x27;, text_color=&#x27;#c62828&#x27;)
+
+
+janela.report_callback_exception = erro_inesperado
+</code></pre></figure><figure class="tela"><figcaption>Passo 4 · O mesmo clique com o tratador</figcaption><p>Rode de novo, clique e leia o log.</p><pre class="tela-tela" tabindex="0" aria-label="Tela do terminal: Passo 4 · O mesmo clique com o tratador"><code><span class="tela-prompt">PS C:\projetos\kits&gt; </span><kbd>.\.venv\Scripts\python.exe erro_janela.py</kbd>
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File &quot;C:\Python314\Lib\tkinter\__init__.py&quot;, line 2114, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File &quot;C:\projetos\kits\.venv\Lib\site-packages\customtkinter\windows\widgets\ctk_button.py&quot;, line 564, in _on_release
+    self._command()
+    ~~~~~~~~~~~~~^^
+  File &quot;C:\projetos\kits\erro_janela.py&quot;, line 9, in emprestar
+    EXEMPLARES[titulo] -= 1  # o título com um espaço a mais não está no dicionário
+    ~~~~~~~~~~^^^^^^^^
+KeyError: &#x27;Vidas Secas &#x27;
+<span class="tela-prompt">PS C:\projetos\kits&gt; </span><kbd>Get-Content -Encoding UTF8 erros.log</kbd>
+2026-12-04 14:48:05,783 ERROR erro inesperado num evento da janela
+Traceback (most recent call last):
+  File &quot;C:\Python314\Lib\tkinter\__init__.py&quot;, line 2114, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File &quot;C:\projetos\kits\.venv\Lib\site-packages\customtkinter\windows\widgets\ctk_button.py&quot;, line 564, in _on_release
+    self._command()
+    ~~~~~~~~~~~~~^^
+  File &quot;C:\projetos\kits\erro_janela.py&quot;, line 9, in emprestar
+    EXEMPLARES[titulo] -= 1  # o título com um espaço a mais não está no dicionário
+    ~~~~~~~~~~^^^^^^^^
+KeyError: &#x27;Vidas Secas &#x27;</code></pre><p class="tela-nota"><strong>Repare:</strong> o terminal mostra o mesmo de antes, porque o tratador chamou o padrão; o log tem a data e o traceback; e a janela mostrou o aviso em vermelho.</p></figure><figure class="tela"><figcaption>Passo 5 · O banco de conferência</figcaption><p>Uma vez, com o root: crie o kits_conferencia e dê acesso ao kits_app.</p><pre class="tela-tela" tabindex="0" aria-label="Tela do terminal: Passo 5 · O banco de conferência"><code><span class="tela-prompt">PS C:\projetos\kits&gt; </span><kbd>mysql -u root -p</kbd>
+<span class="tela-prompt">Enter password: </span><kbd>******************</kbd>
+Welcome to the MySQL monitor.  Commands end with ; or \g.
+Your MySQL connection id is 298
+Server version: 8.4.9 MySQL Community Server - GPL
+
+Copyright (c) 2000, 2026, Oracle and/or its affiliates.
+
+Oracle is a registered trademark of Oracle Corporation and/or its
+affiliates. Other names may be trademarks of their respective
+owners.
+
+Type &#x27;help;&#x27; or &#x27;\h&#x27; for help. Type &#x27;\c&#x27; to clear the current input statement.
+
+<span class="tela-prompt">mysql&gt; </span><kbd>CREATE DATABASE kits_conferencia;</kbd>
+Query OK, 1 row affected (0.01 sec)
+
+<span class="tela-prompt">mysql&gt; </span><kbd>GRANT ALL PRIVILEGES ON kits_conferencia.* TO &#x27;kits_app&#x27;@&#x27;localhost&#x27;;</kbd>
+Query OK, 0 rows affected (0.01 sec)
+
+<span class="tela-prompt">mysql&gt; </span><kbd>exit</kbd>
+Bye</code></pre></figure><figure class="tela"><figcaption>Passo 6 · O backup com &gt;</figcaption><p>Faça o backup do kits_teste com &gt; e tente restaurar.</p><pre class="tela-tela" tabindex="0" aria-label="Tela do terminal: Passo 6 · O backup com &gt;"><code><span class="tela-prompt">PS C:\projetos\kits&gt; </span><kbd>mysqldump --defaults-extra-file=cliente.cnf kits_teste &gt; copia.sql</kbd>
+mysqldump: Error: &#x27;Access denied; you need (at least one of) the PROCESS privilege(s) for this operation&#x27; when trying to dump tablespaces
+<span class="tela-prompt">PS C:\projetos\kits&gt; </span><kbd>mysqldump --defaults-extra-file=cliente.cnf --no-tablespaces kits_teste &gt; copia.sql</kbd>
+<span class="tela-prompt">PS C:\projetos\kits&gt; </span><kbd>(Get-Item copia.sql).Length</kbd>
+9194
+<span class="tela-prompt">PS C:\projetos\kits&gt; </span><kbd>Format-Hex copia.sql | Select-Object -First 1</kbd>
+
+
+           Caminho: C:\projetos\kits\copia.sql
+
+           00 01 02 03 04 05 06 07 08 09 0A 0B 0C 0D 0E 0F
+
+00000000   FF FE 2D 00 2D 00 20 00 4D 00 79 00 53 00 51 00  .þ-.-. .M.y.S.Q.
+<span class="tela-prompt">PS C:\projetos\kits&gt; </span><kbd>mysql --defaults-extra-file=cliente.cnf kits_conferencia -e &quot;SOURCE copia.sql&quot;</kbd>
+ERROR: ASCII &#x27;\0&#x27; appeared in the statement, but this is not allowed unless option --binary-mode is enabled and mysql is run in non-interactive mode. Set --binary-mode to 1 if ASCII &#x27;\0&#x27; is expected. Query: &#x27;��-&#x27;.</code></pre><p class="tela-nota"><strong>Repare:</strong> sem --no-tablespaces, o mysqldump pede um privilégio que o kits_app não tem. Com ele, o &gt; grava o arquivo, mas em UTF-16 (FF FE no começo, um 00 depois de cada letra), e o mysql recusa.</p></figure><figure class="tela"><figcaption>Passo 7 · --result-file, restauração e contagens</figcaption><p>Refaça com --result-file, restaure no kits_conferencia e compare.</p><pre class="tela-tela" tabindex="0" aria-label="Tela do terminal: Passo 7 · --result-file, restauração e contagens"><code><span class="tela-prompt">PS C:\projetos\kits&gt; </span><kbd>mysqldump --defaults-extra-file=cliente.cnf --no-tablespaces --single-transaction --result-file=copia.sql kits_teste</kbd>
+<span class="tela-prompt">PS C:\projetos\kits&gt; </span><kbd>(Get-Item copia.sql).Length</kbd>
+4462
+<span class="tela-prompt">PS C:\projetos\kits&gt; </span><kbd>mysql --defaults-extra-file=cliente.cnf kits_conferencia -e &quot;SOURCE copia.sql&quot;</kbd>
+<span class="tela-prompt">PS C:\projetos\kits&gt; </span><kbd>mysql --defaults-extra-file=cliente.cnf --table -e &quot;SELECT (SELECT COUNT(*) FROM kits_teste.item) AS teste, (SELECT COUNT(*) FROM kits_conferencia.item) AS conferencia&quot;</kbd>
++-------+-------------+
+| teste | conferencia |
++-------+-------------+
+|     3 |           3 |
++-------+-------------+
+<span class="tela-prompt">PS C:\projetos\kits&gt; </span><kbd>Remove-Item cliente.cnf</kbd></code></pre><p class="tela-nota"><strong>Repare:</strong> o arquivo em UTF-8 tem menos da metade do tamanho e restaura sem mensagem nenhuma. Os 3 itens do kits_teste estão na conferência; o cliente.cnf, com a senha, foi apagado no fim.</p></figure></section><section id="pratica" data-stop="pratica"><h2>A sonda, o erro inesperado, o backup e o registro <a class="section-source" href="leitura-0026-depuracao-sistematica-testes-e-recuperacao-de-falhas.html#pratica" aria-label="Versão para leitura: A sonda, o erro inesperado, o backup e o registro">↗</a></h2><p>Continue no repositório do projeto, na raiz, com o .venv e o banco.ini. Rode verificar.py antes de começar. Uma pessoa opera e a outra confere; troquem os papéis depois do intervalo.</p><p>Comece pelo histórico e a sonda, depois o erro inesperado, o backup, o herdado e o registro dos bugs. Se consultar IA, registre a ajuda recebida e confirme cada sugestão rodando os testes.</p><div class="workbench"><h3>montar_historico.py: o repositório de treino</h3><p>Salve em C:\projetos, fora do projeto, e rode uma vez: ele cria a pasta historico-kits com 14 commits. Não mude o script: os hashes saem iguais aos das telas. Entrega: nenhuma; o repositório é o material das próximas atividades.</p><p>Concluído quando: git log --oneline no historico-kits mostra os 14 commits do passo 1, com os mesmos hashes.</p><details><summary>Dica para realizar a atividade</summary><p>Se a pasta já existir, o script recusa: apague a historico-kits e rode de novo.</p></details><pre><code id="work-historico">&quot;&quot;&quot;Monta o repositório historico-kits para a A26: catorze commits do modelo dos kits, e um defeito já corrigido
+(retirar tudo deixa zero, A03 e A05) que voltou em algum deles. Uso, na pasta C:\\projetos (fora do projeto):
+
+    python montar_historico.py
+
+Cria a pasta historico-kits ao lado deste arquivo e recusa se ela já existir. Os autores, as datas e o
+conteúdo são fixos e fictícios: os hashes dos commits saem iguais aos das telas da aula (se o seu Git
+estiver configurado para assinar commits, eles mudam).
+&quot;&quot;&quot;
+from pathlib import Path
+import os
+import subprocess
+import sys
+
+REGRAS = &#x27;&#x27;&#x27;&quot;&quot;&quot;Regras do domínio de kits.&quot;&quot;&quot;
+
+
+class QuantidadeInvalida(ValueError):
+    &quot;&quot;&quot;Entrada que não representa uma quantidade inteira positiva.&quot;&quot;&quot;
+&#x27;&#x27;&#x27;
+
+MODELO = &#x27;&#x27;&#x27;&quot;&quot;&quot;Modelo dos kits em objetos: itens com estoque e kits que os agrupam.&quot;&quot;&quot;
+from kits.regras import QuantidadeInvalida
+
+
+class ItemKit:
+    def __init__(self, nome, quantidade):
+        if not isinstance(nome, str) or not nome.strip():
+            raise ValueError(&quot;nome deve ser texto não vazio&quot;)
+        if type(quantidade) is not int or quantidade &lt;= 0:
+            raise QuantidadeInvalida(f&quot;{quantidade!r} não é inteiro positivo&quot;)
+        self.nome = nome.strip()
+        self._quantidade = quantidade
+
+    @property
+    def quantidade(self):
+        return self._quantidade
+
+    def retirar(self, quantidade):
+        if type(quantidade) is not int or quantidade &lt;= 0:
+            raise QuantidadeInvalida(f&quot;{quantidade!r} não é inteiro positivo&quot;)
+        if quantidade &gt; self._quantidade:
+            raise QuantidadeInvalida(f&quot;retirada de {quantidade} maior que o disponível ({self._quantidade})&quot;)
+        self._quantidade -= quantidade
+        return self._quantidade
+
+    def __repr__(self):
+        return f&quot;ItemKit({self.nome!r}, {self._quantidade})&quot;
+
+
+class Kit:
+    def __init__(self, nome):
+        if not isinstance(nome, str) or not nome.strip():
+            raise ValueError(&quot;nome do kit deve ser texto não vazio&quot;)
+        self.nome = nome.strip()
+        self._itens = []
+
+    @property
+    def itens(self):
+        return tuple(self._itens)
+
+    def adicionar(self, nome, quantidade):
+        item = ItemKit(nome, quantidade)
+        self._itens.append(item)
+        return item
+
+    def total(self):
+        return sum(item.quantidade for item in self._itens)
+
+    def __repr__(self):
+        return f&quot;Kit({self.nome!r}, itens={len(self._itens)})&quot;
+&#x27;&#x27;&#x27;
+
+TESTES = &#x27;&#x27;&#x27;&quot;&quot;&quot;Testes do modelo. Rode da raiz: python -m unittest -v&quot;&quot;&quot;
+import unittest
+
+from kits.modelo import ItemKit, Kit
+from kits.regras import QuantidadeInvalida
+
+
+class TestItemKit(unittest.TestCase):
+    def test_criacao_e_retirada(self):
+        item = ItemKit(&quot;Notebook&quot;, 2)
+        self.assertEqual(item.retirar(1), 1)
+        self.assertEqual(item.quantidade, 1)
+
+    def test_retirar_tudo_deixa_zero(self):
+        # Regressão da A03: a retirada do último item era recusada.
+        self.assertEqual(ItemKit(&quot;Cabo&quot;, 3).retirar(3), 0)
+
+    def test_retirada_maior_que_o_estoque_e_recusada(self):
+        item = ItemKit(&quot;Notebook&quot;, 2)
+        with self.assertRaises(QuantidadeInvalida):
+            item.retirar(3)
+        self.assertEqual(item.quantidade, 2)
+
+
+class TestKit(unittest.TestCase):
+    def test_total_soma_os_itens(self):
+        kit = Kit(&quot;Redes&quot;)
+        kit.adicionar(&quot;Cabo&quot;, 3)
+        kit.adicionar(&quot;Notebook&quot;, 2)
+        self.assertEqual(kit.total(), 5)
+&#x27;&#x27;&#x27;
+
+LEIAME = &#x27;# Kits de manutenção\n\nModelo dos kits em objetos. Testes: `python -m unittest -v`.\n&#x27;
+
+
+def trocar(arquivos, nome, antigo, novo):
+    if antigo not in arquivos[nome]:
+        raise ValueError(f&#x27;{nome}: trecho não encontrado: {antigo[:40]!r}&#x27;)
+    arquivos[nome] = arquivos[nome].replace(antigo, novo, 1)
+
+
+def acrescentar(arquivos, nome, texto):
+    arquivos[nome] = arquivos[nome].rstrip(&#x27;\n&#x27;) + &#x27;\n&#x27; + texto
+
+
+# O commit 7 escreve este arquivo sem o git add; o 8 o acrescenta.
+ESQUECIDO = &#x27;kits/mensagens.py&#x27;
+
+# Cada passo muda os arquivos e vira um commit: (autor, data, mensagem, mudança).
+ANA, BRUNO, CARLA = (&#x27;Ana Ribeiro&#x27;, &#x27;ana@kits.example&#x27;), (&#x27;Bruno Teles&#x27;, &#x27;bruno@kits.example&#x27;), (&#x27;Carla Nunes&#x27;, &#x27;carla@kits.example&#x27;)
+
+
+def p01(a):
+    a.update({&#x27;kits/__init__.py&#x27;: &#x27;&#x27;, &#x27;tests/__init__.py&#x27;: &#x27;&#x27;, &#x27;kits/regras.py&#x27;: REGRAS, &#x27;kits/modelo.py&#x27;: MODELO,
+              &#x27;tests/test_modelo.py&#x27;: TESTES, &#x27;LEIAME.md&#x27;: LEIAME})
+
+
+def p02(a):
+    acrescentar(a, &#x27;LEIAME.md&#x27;, &#x27;\n## Regras\n\n- Retirar tudo deixa o item com zero: estoque zerado é um estado válido.\n&#x27;)
+
+
+def p03(a):
+    trocar(a, &#x27;kits/modelo.py&#x27;, &#x27;    def total(self):&#x27;, &#x27;    def procurar(self, nome):\n&#x27;
+           &#x27;        &quot;&quot;&quot;O item de mesmo nome, sem diferenciar maiúsculas, ou None.&quot;&quot;&quot;\n&#x27;
+           &#x27;        return next((i for i in self._itens if i.nome.casefold() == nome.strip().casefold()), None)\n\n&#x27;
+           &#x27;    def total(self):&#x27;)
+
+
+def p04(a):
+    acrescentar(a, &#x27;tests/test_modelo.py&#x27;, &#x27;\n    def test_procurar_sem_diferenciar_maiusculas(self):\n&#x27;
+                &#x27;        kit = Kit(&quot;Redes&quot;)\n        cabo = kit.adicionar(&quot;Cabo&quot;, 3)\n&#x27;
+                &#x27;        self.assertIs(kit.procurar(&quot; cabo &quot;), cabo)\n        self.assertIsNone(kit.procurar(&quot;Switch&quot;))\n&#x27;)
+
+
+def p05(a):
+    trocar(a, &#x27;kits/modelo.py&#x27;, &#x27;    def __repr__(self):\n        return f&quot;ItemKit(&#x27;,
+           &#x27;    def repor(self, quantidade):\n&#x27;
+           &#x27;        if type(quantidade) is not int or quantidade &lt;= 0:\n&#x27;
+           &#x27;            raise QuantidadeInvalida(f&quot;{quantidade!r} não é inteiro positivo&quot;)\n&#x27;
+           &#x27;        self._quantidade += quantidade\n        return self._quantidade\n\n&#x27;
+           &#x27;    def __repr__(self):\n        return f&quot;ItemKit(&#x27;)
+
+
+def p06(a):
+    # O commit quebrado: o modelo passa a importar kits/mensagens.py, mas o arquivo não entrou no commit.
+    trocar(a, &#x27;kits/modelo.py&#x27;, &#x27;from kits.regras import QuantidadeInvalida\n&#x27;,
+           &#x27;from kits.mensagens import NAO_POSITIVO\nfrom kits.regras import QuantidadeInvalida\n&#x27;)
+
+
+def p07(a):
+    a[&#x27;kits/mensagens.py&#x27;] = &#x27;&quot;&quot;&quot;Textos das recusas, num lugar só.&quot;&quot;&quot;\n\nNAO_POSITIVO = &quot;{!r} não é inteiro positivo&quot;\n&#x27;
+
+
+def p08(a):
+    trocar(a, &#x27;kits/modelo.py&#x27;, &#x27;    def total(self):&#x27;, &#x27;    def remover(self, nome):\n&#x27;
+           &#x27;        item = self.procurar(nome)\n        if item is None:\n&#x27;
+           &#x27;            raise LookupError(f&quot;{nome!r} não está no kit&quot;)\n&#x27;
+           &#x27;        self._itens.remove(item)\n        return item\n\n    def total(self):&#x27;)
+
+
+def p09(a):
+    acrescentar(a, &#x27;tests/test_modelo.py&#x27;, &#x27;\n    def test_remover_tira_o_item(self):\n&#x27;
+                &#x27;        kit = Kit(&quot;Redes&quot;)\n        kit.adicionar(&quot;Cabo&quot;, 3)\n&#x27;
+                &#x27;        kit.remover(&quot;cabo&quot;)\n        self.assertEqual(kit.itens, ())\n&#x27;)
+
+
+def p10(a):
+    # O culpado: a mensagem nova veio com uma condição &quot;equivalente&quot; que não é.
+    acrescentar(a, &#x27;kits/mensagens.py&#x27;, &#x27;SEM_ESTOQUE = &quot;retirada de {} deixaria {} sem estoque (disponível: {})&quot;\n&#x27;)
+    trocar(a, &#x27;kits/modelo.py&#x27;, &#x27;from kits.mensagens import NAO_POSITIVO\n&#x27;, &#x27;from kits.mensagens import NAO_POSITIVO, SEM_ESTOQUE\n&#x27;)
+    trocar(a, &#x27;kits/modelo.py&#x27;,
+           &#x27;        if quantidade &gt; self._quantidade:\n&#x27;
+           &#x27;            raise QuantidadeInvalida(f&quot;retirada de {quantidade} maior que o disponível ({self._quantidade})&quot;)\n&#x27;,
+           &#x27;        sobra = self._quantidade - quantidade\n&#x27;
+           &#x27;        if sobra &lt;= 0:\n&#x27;
+           &#x27;            raise QuantidadeInvalida(SEM_ESTOQUE.format(quantidade, self.nome, self._quantidade))\n&#x27;)
+
+
+def p11(a):
+    trocar(a, &#x27;kits/modelo.py&#x27;, &#x27;    def __repr__(self):\n        return f&quot;Kit(&#x27;,
+           &#x27;    def __len__(self):\n        return len(self._itens)\n\n    def __repr__(self):\n        return f&quot;Kit(&#x27;)
+
+
+def p12(a):
+    trocar(a, &#x27;kits/modelo.py&#x27;, &#x27;    def total(self):&#x27;, &#x27;    def itens_baixos(self, limite=3):\n&#x27;
+           &#x27;        &quot;&quot;&quot;Os itens com menos de limite unidades, para o pedido de reposição.&quot;&quot;&quot;\n&#x27;
+           &#x27;        return [i for i in self._itens if i.quantidade &lt; limite]\n\n    def total(self):&#x27;)
+
+
+def p13(a):
+    acrescentar(a, &#x27;tests/test_modelo.py&#x27;, &#x27;\n    def test_itens_baixos(self):\n&#x27;
+                &#x27;        kit = Kit(&quot;Redes&quot;)\n        kit.adicionar(&quot;Cabo&quot;, 3)\n        switch = kit.adicionar(&quot;Switch&quot;, 1)\n&#x27;
+                &#x27;        self.assertEqual(kit.itens_baixos(), [switch])\n&#x27;)
+
+
+def p14(a):
+    acrescentar(a, &#x27;LEIAME.md&#x27;, &#x27;\n## Reposição\n\n`Kit.itens_baixos()` lista o que pedir.\n&#x27;)
+
+
+PASSOS = [
+    (ANA, &#x27;2026-11-02T09:10:00&#x27;, &#x27;feat: modelo dos kits com retirada que pode zerar&#x27;, p01),
+    (ANA, &#x27;2026-11-02T09:40:00&#x27;, &#x27;docs: regra do estoque zerado no LEIAME&#x27;, p02),
+    (BRUNO, &#x27;2026-11-03T14:05:00&#x27;, &#x27;feat: Kit.procurar sem diferenciar maiúsculas&#x27;, p03),
+    (BRUNO, &#x27;2026-11-03T14:20:00&#x27;, &#x27;test: procurar no kit&#x27;, p04),
+    (CARLA, &#x27;2026-11-04T10:00:00&#x27;, &#x27;feat: ItemKit.repor&#x27;, p05),
+    (BRUNO, &#x27;2026-11-04T10:20:00&#x27;, &#x27;feat: Kit.remover pelo nome&#x27;, p08),
+    (CARLA, &#x27;2026-11-04T10:30:00&#x27;, &#x27;refactor: textos das recusas em kits/mensagens.py&#x27;, p06),
+    (CARLA, &#x27;2026-11-04T10:45:00&#x27;, &#x27;fix: kits/mensagens.py que faltou no commit anterior&#x27;, p07),
+    (BRUNO, &#x27;2026-11-05T09:05:00&#x27;, &#x27;test: remover do kit&#x27;, p09),
+    (ANA, &#x27;2026-11-05T16:30:00&#x27;, &#x27;refactor: mensagem de estoque insuficiente com o nome do item&#x27;, p10),
+    (CARLA, &#x27;2026-11-06T11:15:00&#x27;, &#x27;feat: len(kit) conta os itens&#x27;, p11),
+    (ANA, &#x27;2026-11-09T09:00:00&#x27;, &#x27;feat: Kit.itens_baixos para a reposição&#x27;, p12),
+    (ANA, &#x27;2026-11-09T09:20:00&#x27;, &#x27;test: itens baixos&#x27;, p13),
+    (BRUNO, &#x27;2026-11-09T15:00:00&#x27;, &#x27;docs: reposição no LEIAME&#x27;, p14),
+]
+
+
+def git(pasta, *args, data=None, autor=None):
+    env = dict(os.environ)
+    if autor:
+        env.update(GIT_AUTHOR_NAME=autor[0], GIT_AUTHOR_EMAIL=autor[1], GIT_AUTHOR_DATE=data + &#x27; -0300&#x27;,
+                   GIT_COMMITTER_NAME=autor[0], GIT_COMMITTER_EMAIL=autor[1], GIT_COMMITTER_DATE=data + &#x27; -0300&#x27;)
+    subprocess.run([&#x27;git&#x27;, *args], cwd=pasta, env=env, check=True, stdout=subprocess.DEVNULL)
+
+
+def montar(pasta):
+    pasta = Path(pasta)
+    if pasta.exists():
+        sys.exit(f&#x27;{pasta} já existe: apague a pasta ou escolha outra.&#x27;)
+    pasta.mkdir(parents=True)
+    git(pasta, &#x27;init&#x27;, &#x27;-q&#x27;, &#x27;-b&#x27;, &#x27;main&#x27;)
+    git(pasta, &#x27;config&#x27;, &#x27;core.autocrlf&#x27;, &#x27;false&#x27;)  # LF nos arquivos, como foram escritos: os hashes não mudam
+    arquivos = {}
+    for numero, (autor, data, mensagem, mudanca) in enumerate(PASSOS, start=1):
+        antes = dict(arquivos)
+        mudanca(arquivos)
+        for nome, conteudo in arquivos.items():
+            if antes.get(nome) != conteudo:
+                caminho = pasta / nome
+                caminho.parent.mkdir(parents=True, exist_ok=True)
+                caminho.write_bytes(conteudo.encode(&#x27;utf-8&#x27;))
+                if not (numero == 7 and nome == ESQUECIDO):
+                    git(pasta, &#x27;add&#x27;, nome)
+        if numero == 8:
+            git(pasta, &#x27;add&#x27;, ESQUECIDO)
+        git(pasta, &#x27;commit&#x27;, &#x27;-q&#x27;, &#x27;-m&#x27;, mensagem, data=data, autor=autor)
+        if numero == 1:
+            git(pasta, &#x27;tag&#x27;, &#x27;v1&#x27;)
+    print(f&#x27;{pasta.name}: {len(PASSOS)} commits; a tag v1 é o primeiro.&#x27;)
+
+
+if __name__ == &#x27;__main__&#x27;:
+    montar(Path(__file__).resolve().parent / &#x27;historico-kits&#x27;)
+</code></pre><div class="atelier" data-source="work-historico" data-filename="montar_historico.py" data-execution="No PowerShell, em C:\projetos: python montar_historico.py, depois cd historico-kits e git log --oneline."></div><p>No PowerShell, em C:\projetos: python montar_historico.py, depois cd historico-kits e git log --oneline.</p></div><div class="workbench"><h3>sonda.py: o bisect que acha o culpado certo</h3><p>Salve em C:\projetos\sonda.py (fora do historico-kits) e complete as duas partes. No historico-kits: git bisect start main v1, git bisect run python ../sonda.py e git bisect reset. Depois, corrija o defeito com um commit novo e rode a sonda no main. Entrega: a sonda, a saída do bisect e o hash do culpado no registro desta página.</p><p>Concluído quando: O bisect pula o commit que não carrega e para no commit que trocou a condição da retirada; depois da correção, a sonda sai com 0 no main.</p><details><summary>Dica para realizar a atividade</summary><p>Compare o commit que o passo 2 culpou com o que a sonda culpa: qual dos dois o git show mostra mexendo no retirar?</p></details><pre><code id="work-sonda">&quot;&quot;&quot;Sonda do git bisect run (A26). Salve FORA do repositório, em C:\\projetos\\sonda.py, e rode de dentro do
+historico-kits: git bisect run python ../sonda.py
+
+O bisect só entende o código de saída: 0 é bom, de 1 a 127 (menos o 125) é ruim e 125 é &quot;este commit não dá
+para julgar, pule&quot;. Fora do repositório, a sonda é a mesma em todos os passos: o bisect troca os arquivos do
+repositório a cada commit que testa.
+&quot;&quot;&quot;
+import importlib
+import sys
+import unittest
+
+TESTE = &#x27;tests.test_modelo.TestItemKit.test_retirar_tudo_deixa_zero&#x27;
+
+sys.path.insert(0, &#x27;.&#x27;)  # a raiz do repositório, de onde o bisect roda a sonda
+
+# Complete: se kits.modelo nem importa (um commit quebrado), escreva o motivo e saia com o código de &quot;pule&quot;.
+
+# Complete: rode só o TESTE (loadTestsFromName e TextTestRunner) e saia com 0 se passou e 1 se falhou.
+</code></pre><div class="atelier" data-source="work-sonda" data-filename="sonda.py" data-execution="No historico-kits: git bisect run python ../sonda.py. Para ver o código de saída da sonda num commit: python ../sonda.py; $LASTEXITCODE."></div><p>No historico-kits: git bisect run python ../sonda.py. Para ver o código de saída da sonda num commit: python ../sonda.py; $LASTEXITCODE.</p></div><div class="workbench"><h3>kits/falhas.py: o erro inesperado no log</h3><p>Complete kits/falhas.py. Acrescente ao kits/dialogos.py a função mostrar_erro(texto), com messagebox.showerror(&#x27;Erro inesperado&#x27;, texto). No abrir_janela.py, depois do basicConfig: falhas.gravar_em(pasta / &#x27;erros.log&#x27;) e falhas.instalar_fora_da_janela(mostrar_erro); depois de criar a janela, falhas.instalar_na_janela(janela, lambda texto: janela.avisar(texto, False)). Acrescente a regra do arquivo novo ao tests/test_camadas.py (nem tkinter, nem banco, nem a janela) e erros.log ao .gitignore. Entrega: kits/falhas.py, kits/dialogos.py, abrir_janela.py, tests/test_camadas.py e .gitignore.</p><p>Concluído quando: Os testes de tests/test_falhas.py passam, e sem banco.ini o abrir_janela.py mostra o aviso e grava o traceback em erros.log.</p><details><summary>Dica para realizar a atividade</summary><p>Guarde o tratamento antigo numa variável antes de trocar: o novo chama o antigo.</p></details><pre><code id="work-falhas">&quot;&quot;&quot;Erros inesperados (A26). Salve como kits/falhas.py.
+
+O que nenhum except do aplicativo previu chega por dois caminhos: um evento da janela (clique, tecla, after),
+que o Tk entrega ao report_callback_exception, e o resto do programa (a abertura, antes do mainloop), que vai ao
+sys.excepthook. Nos dois: o traceback inteiro vai para o log, o tratamento anterior continua rodando e quem usa
+vê um aviso curto. Ctrl+C não é defeito.
+&quot;&quot;&quot;
+import logging
+import sys
+
+registro = logging.getLogger(&#x27;kits.erros&#x27;)
+registro.addHandler(logging.NullHandler())
+
+AVISO = (&#x27;Erro inesperado: a última ação pode não ter terminado. &#x27;
+         &#x27;O detalhe foi gravado em erros.log; avise o suporte.&#x27;)
+
+
+def gravar_em(caminho):
+    &quot;&quot;&quot;Manda os erros inesperados para um arquivo só deles, com data e hora. Devolve o handler.&quot;&quot;&quot;
+    arquivo = logging.FileHandler(caminho, encoding=&#x27;utf-8&#x27;)
+    arquivo.setFormatter(logging.Formatter(&#x27;%(asctime)s %(levelname)s %(message)s&#x27;))
+    registro.addHandler(arquivo)
+    registro.propagate = False  # não repete no log das importações
+    return arquivo
+
+
+def _tratador(anterior, avisar, onde):
+    &quot;&quot;&quot;Devolve tratar(tipo, erro, rastro), que serve aos dois caminhos. anterior é quem tratava antes.&quot;&quot;&quot;
+    def tratar(tipo, erro, rastro):
+        ...  # Ctrl+C: só o anterior. O resto: o log (com o traceback, não só o texto), o anterior e o aviso.
+    return tratar
+
+
+def instalar_fora_da_janela(avisar):
+    &quot;&quot;&quot;Troca o sys.excepthook por um tratador que lembra o anterior.&quot;&quot;&quot;
+    ...
+
+
+def instalar_na_janela(janela, avisar):
+    &quot;&quot;&quot;Troca o report_callback_exception da janela por um tratador que lembra o anterior.&quot;&quot;&quot;
+    ...
+</code></pre><div class="atelier" data-source="work-falhas" data-filename="falhas.py" data-execution="Testes: .\.venv\Scripts\python.exe -m unittest -v tests.test_falhas. Na mão: renomeie o banco.ini, rode .\.venv\Scripts\pythonw.exe abrir_janela.py e leia o erros.log."></div><p>Testes: .\.venv\Scripts\python.exe -m unittest -v tests.test_falhas. Na mão: renomeie o banco.ini, rode .\.venv\Scripts\pythonw.exe abrir_janela.py e leia o erros.log.</p></div><div class="workbench"><h3>tests/test_falhas.py: o que o tratamento promete</h3><p>Salve em tests/test_falhas.py e escreva os dois testes marcados com Complete. Ponha tests.test_falhas no grupo da janela do verificar.py. Entrega: tests/test_falhas.py e verificar.py.</p><p>Concluído quando: Os sete testes passam com o seu falhas.py, e cada um falha se a parte que ele cobra sair do código (teste isso apagando a linha e rodando).</p><details><summary>Dica para realizar a atividade</summary><p>O provocar usa after_idle e update: o erro precisa acontecer dentro de um evento do Tk, e não numa chamada direta, para chegar ao report_callback_exception.</p></details><pre><code id="work-testes-falhas">&quot;&quot;&quot;Erros inesperados (A26): o traceback vai para o log, quem usa vê um aviso curto e o tratamento anterior continua.&quot;&quot;&quot;
+import contextlib
+import io
+import logging
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+from kits import falhas
+from kits.janela import JanelaItens
+from tests.test_janela import BancoDeMentira, fechar
+
+
+class TestNaJanela(unittest.TestCase):
+    def setUp(self):
+        self.banco = BancoDeMentira()
+        self.janela = JanelaItens(self.banco, lambda texto: True)
+        self.addCleanup(fechar, self.janela)
+        self.avisos = []
+        falhas.instalar_na_janela(self.janela, self.avisos.append)
+
+    def provocar(self):
+        &quot;&quot;&quot;Um erro que nenhum except da janela espera, dentro de um evento do Tk. Devolve o terminal e o log.&quot;&quot;&quot;
+        self.banco.falhas[&#x27;listar_itens&#x27;] = TypeError(&#x27;defeito de teste&#x27;)
+        terminal = io.StringIO()
+        with contextlib.redirect_stderr(terminal), self.assertLogs(&#x27;kits.erros&#x27;, &#x27;ERROR&#x27;) as log:
+            self.janela.after_idle(self.janela.mostrar)
+            self.janela.update()
+        return terminal.getvalue(), log
+
+    def test_erro_num_evento_vai_para_o_log_com_o_traceback(self):
+        _, log = self.provocar()
+        self.assertEqual(len(log.records), 1)
+        self.assertIs(log.records[0].exc_info[0], TypeError)
+
+    def test_quem_usa_ve_um_aviso_curto(self):
+        self.provocar()
+        self.assertEqual(self.avisos, [falhas.AVISO])
+        self.assertNotIn(&#x27;Traceback&#x27;, falhas.AVISO)
+
+    # Complete: o provocar devolve o que foi para o terminal (o stderr); ele precisa ter a linha
+    # TypeError: defeito de teste, que o tratamento anterior escreveu.
+
+    def test_a_janela_continua_funcionando(self):
+        self.provocar()
+        del self.banco.falhas[&#x27;listar_itens&#x27;]
+        self.janela.mostrar()
+        self.assertEqual(len(self.janela.lista.get_children()), 2)
+
+
+class TestForaDaJanela(unittest.TestCase):
+    def setUp(self):
+        self.anteriores = []
+        trocar = mock.patch.object(sys, &#x27;excepthook&#x27;, lambda tipo, erro, rastro: self.anteriores.append(tipo))
+        trocar.start()
+        self.addCleanup(trocar.stop)
+        self.avisos = []
+        falhas.instalar_fora_da_janela(self.avisos.append)
+
+    def escapar(self, erro):
+        &quot;&quot;&quot;Faz o que o Python faz com um erro que ninguém tratou: chama o sys.excepthook.&quot;&quot;&quot;
+        try:
+            raise erro
+        except BaseException:
+            sys.excepthook(*sys.exc_info())
+
+    def test_erro_na_abertura_vai_para_o_log_e_avisa(self):
+        with self.assertLogs(&#x27;kits.erros&#x27;, &#x27;ERROR&#x27;) as log:
+            self.escapar(FileNotFoundError(&#x27;banco.ini não encontrado&#x27;))
+        self.assertIs(log.records[0].exc_info[0], FileNotFoundError)
+        self.assertEqual(self.avisos, [falhas.AVISO])
+        self.assertEqual(self.anteriores, [FileNotFoundError])
+
+    # Complete: KeyboardInterrupt não vai para o log (assertNoLogs) nem vira aviso, mas o excepthook
+    # anterior é chamado com ele.
+
+    def test_arquivo_de_log_guarda_o_traceback(self):
+        pasta = tempfile.mkdtemp()
+        arquivo = falhas.gravar_em(Path(pasta, &#x27;erros.log&#x27;))
+        self.addCleanup(setattr, falhas.registro, &#x27;propagate&#x27;, True)
+        self.addCleanup(falhas.registro.removeHandler, arquivo)
+        self.addCleanup(arquivo.close)
+        self.escapar(ValueError(&#x27;quantidade estranha&#x27;))
+        arquivo.flush()
+        texto = Path(pasta, &#x27;erros.log&#x27;).read_text(encoding=&#x27;utf-8&#x27;)
+        self.assertIn(&#x27;erro inesperado fora da janela&#x27;, texto)
+        self.assertIn(&#x27;Traceback (most recent call last)&#x27;, texto)
+        self.assertIn(&#x27;ValueError: quantidade estranha&#x27;, texto)
+</code></pre><div class="atelier" data-source="work-testes-falhas" data-filename="test_falhas.py" data-execution=".\.venv\Scripts\python.exe -m unittest -v tests.test_falhas, na raiz do projeto. Abre janelas por instantes: não mexa no mouse."></div><p>.\.venv\Scripts\python.exe -m unittest -v tests.test_falhas, na raiz do projeto. Abre janelas por instantes: não mexa no mouse.</p></div><div class="workbench"><h3>recuperacao.py: backup e conferência</h3><p>Faça o passo 5 do tutorial, se ainda não fez, e acrescente ao banco.ini a seção [conferencia] com database = kits_conferencia. Complete recuperacao.py, na raiz do projeto. Acrescente backups/ ao .gitignore e escreva docs/recuperacao.md: uma vez por computador, fazer o backup, conferir, recuperar depois de uma falha. Rode o backup e a conferência do kits. Entrega: recuperacao.py, banco.exemplo.ini, .gitignore e docs/recuperacao.md.</p><p>Concluído quando: python recuperacao.py backup e depois conferir com o arquivo gravado terminam com código 0, e outra dupla consegue recuperar o kits só com o docs/recuperacao.md.</p><details><summary>Dica para realizar a atividade</summary><p>Para ver a senha na lista de processos, rode um backup com -p na linha de comando e, enquanto ele roda, Get-CimInstance Win32_Process -Filter &quot;name=&#x27;mysqldump.exe&#x27;&quot; | Select CommandLine.</p></details><pre><code id="work-recuperacao">&quot;&quot;&quot;Backup e conferência do banco kits (A26). Salve como recuperacao.py, na raiz do projeto.
+
+Uso, com a pasta bin do MySQL no PATH (A08):
+    python recuperacao.py backup              grava backups/kits-AAAA-MM-DD-HHMMSS.sql
+    python recuperacao.py conferir ARQUIVO    restaura no kits_conferencia e compara as contagens com o kits
+
+Um backup só vale depois de restaurado e conferido; o procedimento fica em docs/recuperacao.md.
+&quot;&quot;&quot;
+from contextlib import contextmanager
+from pathlib import Path
+import datetime
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+
+from kits.banco import conexao_banco, ler_config
+
+RAIZ = Path(__file__).resolve().parent
+TABELAS = (&#x27;kit&#x27;, &#x27;item&#x27;, &#x27;movimentacao&#x27;, &#x27;importacao&#x27;)
+
+
+def programa(nome):
+    caminho = shutil.which(nome)
+    if caminho is None:
+        raise FileNotFoundError(f&#x27;{nome} não encontrado: ponha a pasta bin do MySQL no PATH (A08).&#x27;)
+    return caminho
+
+
+@contextmanager
+def opcoes(config):
+    &quot;&quot;&quot;Um arquivo de opções [client] (host, port, user e a senha entre aspas), criado com tempfile.mkstemp, que só
+    existe enquanto o comando roda: o yield devolve o nome, e o finally apaga o arquivo.&quot;&quot;&quot;
+    ...
+
+
+def rodar(argumentos, config, entrada=None):
+    &quot;&quot;&quot;Roda o programa do MySQL com o arquivo de opções (que precisa ser a primeira opção).&quot;&quot;&quot;
+    with opcoes(config) as arquivo:
+        r = subprocess.run([programa(argumentos[0]), f&#x27;--defaults-extra-file={arquivo}&#x27;, *argumentos[1:]],
+                           stdin=entrada, capture_output=True)
+    if r.returncode != 0:
+        raise RuntimeError(f&#x27;{argumentos[0]} falhou: {r.stderr.decode(&quot;utf-8&quot;, &quot;replace&quot;).strip()}&#x27;)
+
+
+def fazer_backup(destino, secao=&#x27;mysql&#x27;):
+    &quot;&quot;&quot;mysqldump do banco da seção no arquivo destino, com as três opções do tutorial. Devolve o Path.&quot;&quot;&quot;
+    ...
+
+
+def restaurar(arquivo, secao=&#x27;conferencia&#x27;):
+    &quot;&quot;&quot;Restaura o backup no banco da seção pelo cliente mysql (o arquivo na entrada). Recusa com ValueError o banco
+    de produção (a seção mysql, ou o mesmo banco dela) e o arquivo em UTF-16, dizendo o motivo.&quot;&quot;&quot;
+    ...
+
+
+def contagens(secao):
+    &quot;&quot;&quot;{tabela: linhas} das TABELAS no banco da seção.&quot;&quot;&quot;
+    ...
+
+
+def comparar(origem, copia):
+    &quot;&quot;&quot;([(tabela, na origem, na cópia)] de todas as TABELAS, se todas batem). Tabela que falta é diferença.&quot;&quot;&quot;
+    ...
+
+
+def conferir(arquivo, origem=&#x27;mysql&#x27;, destino=&#x27;conferencia&#x27;, escrever=print):
+    restaurar(arquivo, destino)
+    linhas, iguais = comparar(contagens(origem), contagens(destino))
+    escrever(f&quot;{&#x27;tabela&#x27;:&lt;14}{&#x27;origem&#x27;:&gt;8}{&#x27;cópia&#x27;:&gt;8}&quot;)
+    for tabela, a, b in linhas:
+        escrever(f&quot;{tabela:&lt;14}{a!s:&gt;8}{b!s:&gt;8}  {&#x27;ok&#x27; if a == b else &#x27;DIFERENTE&#x27;}&quot;)
+    escrever(&#x27;Backup conferido: as contagens batem.&#x27; if iguais else
+             &#x27;As contagens não batem: o backup não serve, ou o banco mudou depois dele.&#x27;)
+    return 0 if iguais else 1
+
+
+def main(argumentos, escrever=print):
+    if argumentos == [&#x27;backup&#x27;]:
+        destino = fazer_backup(RAIZ / &#x27;backups&#x27; / f&#x27;kits-{datetime.datetime.now():%Y-%m-%d-%H%M%S}.sql&#x27;)
+        escrever(f&#x27;Backup gravado: {destino.relative_to(RAIZ)}&#x27;)
+        return 0
+    if len(argumentos) == 2 and argumentos[0] == &#x27;conferir&#x27;:
+        return conferir(argumentos[1], escrever=escrever)
+    escrever(__doc__)
+    return 2
+
+
+if __name__ == &#x27;__main__&#x27;:
+    sys.exit(main(sys.argv[1:]))
+</code></pre><div class="atelier" data-source="work-recuperacao" data-filename="recuperacao.py" data-execution="Na raiz do projeto, com a pasta bin do MySQL no PATH: .\.venv\Scripts\python.exe recuperacao.py backup, depois .\.venv\Scripts\python.exe recuperacao.py conferir com o arquivo que ele gravou."></div><p>Na raiz do projeto, com a pasta bin do MySQL no PATH: .\.venv\Scripts\python.exe recuperacao.py backup, depois .\.venv\Scripts\python.exe recuperacao.py conferir com o arquivo que ele gravou.</p></div><div class="workbench"><h3>tests/test_recuperacao.py: o backup provado</h3><p>Salve em tests/test_recuperacao.py e escreva os dois testes marcados com Complete. Ponha tests.test_recuperacao no grupo do MySQL do verificar.py. Os testes usam o kits_teste como origem e o kits_conferencia como cópia. Entrega: tests/test_recuperacao.py e verificar.py.</p><p>Concluído quando: Os sete testes passam, e verificar.py termina com código 0.</p><details><summary>Dica para realizar a atividade</summary><p>mock.patch.object(recuperacao.subprocess, &#x27;run&#x27;, função) troca o run só dentro do with; a função recebe a lista de argumentos e devolve um subprocess.CompletedProcess.</p></details><pre><code id="work-testes-recuperacao">&quot;&quot;&quot;Backup e conferência (A26): o kits_teste vai para um arquivo, o arquivo volta no kits_conferencia, e as
+contagens dizem se voltou tudo. Nunca toca no kits. Precisa do mysqldump e do mysql no PATH.&quot;&quot;&quot;
+import subprocess
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+import recuperacao
+from kits.banco import conexao_banco, ler_config
+from tests.test_repositorio import TESTE, comandos
+
+MAIS_DADOS = [
+    &quot;INSERT INTO movimentacao (origem_id, destino_id, quantidade, momento) VALUES (3, 1, 2, &#x27;2026-11-03 09:15:00&#x27;)&quot;,
+    &quot;INSERT INTO importacao (arquivo, resumo, itens) VALUES (&#x27;itens_exemplo.csv&#x27;, REPEAT(&#x27;a&#x27;, 64), 2)&quot;,
+]
+CONTAGENS = [(&#x27;kit&#x27;, 2, 2), (&#x27;item&#x27;, 3, 3), (&#x27;movimentacao&#x27;, 1, 1), (&#x27;importacao&#x27;, 1, 1)]
+
+
+def preparar():
+    &quot;&quot;&quot;O kits_teste com os dados de sempre e o kits_conferencia vazio: um restaurar que não restaura nada não pode
+    passar pelas tabelas que sobraram do teste anterior.&quot;&quot;&quot;
+    with conexao_banco(TESTE) as con:
+        cur = con.cursor()
+        for comando in [*[c for s in (&#x27;esquema.sql&#x27;, &#x27;dados.sql&#x27;) for c in comandos(s)], *MAIS_DADOS]:
+            cur.execute(comando)
+    with conexao_banco(ler_config(&#x27;conferencia&#x27;)) as con:
+        cur = con.cursor()
+        cur.execute(&#x27;SHOW TABLES&#x27;)
+        tabelas = [linha[0] for linha in cur.fetchall()]
+        cur.execute(&#x27;SET FOREIGN_KEY_CHECKS = 0&#x27;)
+        for tabela in tabelas:  # nomes que o próprio servidor deu
+            cur.execute(f&#x27;DROP TABLE `{tabela}`&#x27;)
+        cur.execute(&#x27;SET FOREIGN_KEY_CHECKS = 1&#x27;)
+
+
+class TestRecuperacao(unittest.TestCase):
+    def setUp(self):
+        preparar()
+        self.arquivo = Path(tempfile.mkdtemp(), &#x27;kits_teste.sql&#x27;)
+
+    def backup_restaurado(self):
+        recuperacao.fazer_backup(self.arquivo, &#x27;teste&#x27;)
+        recuperacao.restaurar(self.arquivo, &#x27;conferencia&#x27;)
+
+    def test_backup_restaurado_tem_as_mesmas_contagens(self):
+        self.backup_restaurado()
+        linhas, iguais = recuperacao.comparar(recuperacao.contagens(&#x27;teste&#x27;), recuperacao.contagens(&#x27;conferencia&#x27;))
+        self.assertEqual((linhas, iguais), (CONTAGENS, True))
+        self.assertTrue(self.arquivo.read_text(encoding=&#x27;utf-8&#x27;).startswith(&#x27;-- MySQL dump&#x27;))
+
+    def test_restauracao_traz_o_indice(self):
+        self.backup_restaurado()
+        with conexao_banco(ler_config(&#x27;conferencia&#x27;)) as con:
+            cur = con.cursor()
+            cur.execute(&#x27;SHOW INDEX FROM item&#x27;)
+            self.assertIn(&#x27;item_kit_nome&#x27;, {linha[2] for linha in cur.fetchall()})
+
+    def test_contagem_acompanha_a_linha_que_sumiu(self):
+        self.backup_restaurado()
+        self.assertEqual(recuperacao.contagens(&#x27;conferencia&#x27;)[&#x27;item&#x27;], 3)
+        with conexao_banco(ler_config(&#x27;conferencia&#x27;)) as con:
+            con.cursor().execute(&#x27;DELETE FROM item WHERE id = 3&#x27;)
+        linhas, iguais = recuperacao.comparar(recuperacao.contagens(&#x27;teste&#x27;), recuperacao.contagens(&#x27;conferencia&#x27;))
+        self.assertFalse(iguais)
+        self.assertIn((&#x27;item&#x27;, 3, 2), linhas)
+
+    def test_tabela_que_falta_na_copia_e_diferenca(self):
+        origem = {&#x27;kit&#x27;: 2, &#x27;item&#x27;: 3, &#x27;movimentacao&#x27;: 1, &#x27;importacao&#x27;: 1}
+        linhas, iguais = recuperacao.comparar(origem, {&#x27;kit&#x27;: 2, &#x27;item&#x27;: 3, &#x27;movimentacao&#x27;: 1})
+        self.assertFalse(iguais)
+        self.assertIn((&#x27;importacao&#x27;, 1, None), linhas)
+
+    def test_nao_restaura_por_cima_do_banco_de_producao(self):
+        with mock.patch.object(recuperacao.subprocess, &#x27;run&#x27;, side_effect=AssertionError(&#x27;rodou o mysql&#x27;)):
+            with self.assertRaisesRegex(ValueError, &#x27;conferência&#x27;):
+                recuperacao.restaurar(self.arquivo, &#x27;mysql&#x27;)
+
+    # Complete: um arquivo gravado em UTF-16 (write_text com encoding utf-16) é recusado pelo
+    # restaurar com ValueError, e a mensagem diz UTF-16.
+
+    # Complete: troque o subprocess.run do recuperacao por uma função que guarda os argumentos e o
+    # conteúdo do arquivo de opções. A senha (TESTE[&#x27;password&#x27;]) não está nos argumentos, está no
+    # arquivo, e o arquivo não existe mais depois do fazer_backup.
+</code></pre><div class="atelier" data-source="work-testes-recuperacao" data-filename="test_recuperacao.py" data-execution=".\.venv\Scripts\python.exe -m unittest -v tests.test_recuperacao, na raiz do projeto, com o MySQL ligado e o mysqldump no PATH."></div><p>.\.venv\Scripts\python.exe -m unittest -v tests.test_recuperacao, na raiz do projeto, com o MySQL ligado e o mysqldump no PATH.</p></div><div class="workbench"><h3>recuperacao_herdada.py: quatro relatos</h3><p>A equipe anterior usava este script, com quatro relatos: 1) a senha do kits_app apareceu num print da lista de processos; 2) alguém conferiu um backup passando a seção mysql, e o kits voltou para o estado de sexta; 3) a conferência disse que batia depois de um item sumir da cópia; 4) um backup feito com &gt; deu um erro de ASCII &#x27;\0&#x27; que ninguém entendeu. Siga a instrução do começo do arquivo e rode tests.test_recuperacao. Para cada relato, registre a linha, o teste que falhou e a correção. Devolva o seu. Entrega: a tabela no registro desta página.</p><p>Concluído quando: Os quatro relatos têm linha, teste e correção, e a dupla explica por que o relato 3 depende de quando a contagem foi lida pela primeira vez.</p><details><summary>Dica para realizar a atividade</summary><p>O herdado não dá erro em nenhum dos relatos ao ser rodado uma vez: são os testes que mostram.</p></details><pre><code id="work-recuperacao-legado">&quot;&quot;&quot;Backup herdado da equipe anterior. Para examinar: guarde o seu recuperacao.py (copie para fora do projeto),
+ponha este no lugar dele, rode tests.test_recuperacao e devolva o seu.&quot;&quot;&quot;
+from pathlib import Path
+import datetime
+import shutil
+import subprocess
+import sys
+
+from kits.banco import conexao_banco, ler_config
+
+RAIZ = Path(__file__).resolve().parent
+TABELAS = (&#x27;kit&#x27;, &#x27;item&#x27;, &#x27;movimentacao&#x27;, &#x27;importacao&#x27;)
+
+
+def programa(nome):
+    return shutil.which(nome) or nome
+
+
+def fazer_backup(destino, secao=&#x27;mysql&#x27;):
+    config = ler_config(secao)
+    destino = Path(destino)
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    subprocess.run([programa(&#x27;mysqldump&#x27;), &#x27;-h&#x27;, config[&#x27;host&#x27;], &#x27;-P&#x27;, str(config[&#x27;port&#x27;]), &#x27;-u&#x27;, config[&#x27;user&#x27;],
+                    f&quot;-p{config[&#x27;password&#x27;]}&quot;, &#x27;--single-transaction&#x27;, &#x27;--no-tablespaces&#x27;, f&#x27;--result-file={destino}&#x27;,
+                    config[&#x27;database&#x27;]], check=True, capture_output=True)
+    return destino
+
+
+def restaurar(arquivo, secao=&#x27;conferencia&#x27;):
+    config = ler_config(secao)
+    with open(arquivo, &#x27;rb&#x27;) as entrada:
+        subprocess.run([programa(&#x27;mysql&#x27;), &#x27;-h&#x27;, config[&#x27;host&#x27;], &#x27;-P&#x27;, str(config[&#x27;port&#x27;]), &#x27;-u&#x27;, config[&#x27;user&#x27;],
+                        f&quot;-p{config[&#x27;password&#x27;]}&quot;, config[&#x27;database&#x27;]], stdin=entrada, check=True, capture_output=True)
+
+
+def contagens(secao):
+    config = ler_config(secao)
+    with conexao_banco(config) as con:
+        cur = con.cursor()
+        cur.execute(&#x27;SELECT table_name, table_rows FROM information_schema.tables WHERE table_schema = %s&#x27;,
+                    (config[&#x27;database&#x27;],))
+        return {tabela: linhas for tabela, linhas in cur.fetchall() if tabela in TABELAS}
+
+
+def comparar(origem, copia):
+    linhas = [(tabela, origem.get(tabela), copia.get(tabela)) for tabela in TABELAS]
+    return linhas, all(a is not None and a == b for _, a, b in linhas)
+
+
+def conferir(arquivo, origem=&#x27;mysql&#x27;, destino=&#x27;conferencia&#x27;, escrever=print):
+    restaurar(arquivo, destino)
+    linhas, iguais = comparar(contagens(origem), contagens(destino))
+    for tabela, a, b in linhas:
+        escrever(f&quot;{tabela:&lt;14}{a!s:&gt;8}{b!s:&gt;8}  {&#x27;ok&#x27; if a == b else &#x27;DIFERENTE&#x27;}&quot;)
+    escrever(&#x27;Backup conferido.&#x27; if iguais else &#x27;As contagens não batem.&#x27;)
+    return 0 if iguais else 1
+
+
+def main(argumentos, escrever=print):
+    if argumentos == [&#x27;backup&#x27;]:
+        destino = fazer_backup(RAIZ / &#x27;backups&#x27; / f&#x27;kits-{datetime.datetime.now():%Y-%m-%d-%H%M%S}.sql&#x27;)
+        escrever(f&#x27;Backup gravado: {destino}&#x27;)
+        return 0
+    if len(argumentos) == 2 and argumentos[0] == &#x27;conferir&#x27;:
+        return conferir(argumentos[1], escrever=escrever)
+    return 2
+
+
+if __name__ == &#x27;__main__&#x27;:
+    sys.exit(main(sys.argv[1:]))
+</code></pre><div class="atelier" data-source="work-recuperacao-legado" data-filename="recuperacao_herdada.py" data-execution="Troque por um momento o recuperacao.py pelo herdado e rode .\.venv\Scripts\python.exe -m unittest tests.test_recuperacao. Devolva o seu antes do commit."></div><p>Troque por um momento o recuperacao.py pelo herdado e rode .\.venv\Scripts\python.exe -m unittest tests.test_recuperacao. Devolva o seu antes do commit.</p></div><div class="workbench"><h3>docs/bugs.md: o registro</h3><p>Crie docs/bugs.md e registre pelo menos dois bugs desta aula: o da retirada, achado pelo bisect, e o da abertura sem banco.ini. Cada um com os seis campos preenchidos e o nome completo do teste de regressão. Entrega: docs/bugs.md.</p><p>Concluído quando: Outra dupla, só com o registro, reproduz cada bug e roda o teste de regressão pelo nome.</p><details><summary>Dica para realizar a atividade</summary><p>O commit de origem nem sempre é um commit só; quando não for, diga o que se sabe e como se sabe.</p></details><pre><code id="work-bugs"># Registro de bugs
+
+Um bug por seção, o mais novo em cima. Um bug só entra como corrigido com o teste de regressão escrito e passando.
+
+## B1 · (o sintoma em poucas palavras)
+
+- **Sintoma:**
+- **Reprodução:**
+- **Commit de origem:**
+- **Causa:**
+- **Correção:**
+- **Teste de regressão:**
+</code></pre><div class="atelier" data-source="work-bugs" data-filename="bugs.md" data-execution="Arquivo do repositório do projeto. A prova é a outra dupla reproduzir e rodar o teste."></div><p>Arquivo do repositório do projeto. A prova é a outra dupla reproduzir e rodar o teste.</p></div><div class="workbench"><h3>Bônus: o que a contagem não vê (CHECKSUM TABLE)</h3><p>Acrescente checksums(secao) ao recuperacao.py, com CHECKSUM TABLE nas quatro tabelas, e um teste que troca a quantidade de um item na cópia: as contagens continuam batendo, e o checksum do item muda. Entrega (opcional): o código e o teste no registro desta página.</p><p>Concluído quando: O teste passa, e a dupla explica por que o checksum não serve para comparar backups de servidores diferentes.</p><details><summary>Dica para realizar a atividade</summary><p>CHECKSUM TABLE kit, item devolve uma linha por tabela, com o nome do banco na frente.</p></details><pre><code id="work-bonus-checksum"># checksums
+
+## recuperacao.py
+
+## Teste
+
+## Por que não entre servidores diferentes
+</code></pre><div class="atelier" data-source="work-bonus-checksum" data-filename="checksum.md" data-execution="No projeto, rodando .\.venv\Scripts\python.exe -m unittest -v tests.test_recuperacao."></div><p>No projeto, rodando .\.venv\Scripts\python.exe -m unittest -v tests.test_recuperacao.</p></div></section><section id="auditoria" data-stop="auditoria"><h2>Onde está o defeito, e onde está a prova? <a class="section-source" href="leitura-0026-depuracao-sistematica-testes-e-recuperacao-de-falhas.html#auditoria" aria-label="Versão para leitura: Onde está o defeito, e onde está a prova?">↗</a></h2><p>Responda às perguntas, classifique as situações e julgue os achados da revisão. Sempre que puder, confira rodando a sonda, os testes ou o cliente mysql antes de decidir. A correção é feita com o professor depois da tentativa.</p><fieldset data-question="q01"><legend>Com que código de saída a sonda diz ao git bisect run que o commit não dá para julgar?</legend><div class="question-options"><label class="option"><input type="radio" name="q01" value="125" autocomplete="off">125</label><label class="option"><input type="radio" name="q01" value="1" autocomplete="off">1</label><label class="option"><input type="radio" name="q01" value="0" autocomplete="off">0</label><label class="option"><input type="radio" name="q01" value="127" autocomplete="off">127</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>Releia a seção do bisect.</p></details></fieldset><fieldset data-question="q02"><legend>Um erro dentro do command de um botão, numa janela Tk, chega a qual tratamento?</legend><div class="question-options"><label class="option"><input type="radio" name="q02" value="report_callback_exception da janela" autocomplete="off">report_callback_exception da janela</label><label class="option"><input type="radio" name="q02" value="sys.excepthook" autocomplete="off">sys.excepthook</label><label class="option"><input type="radio" name="q02" value="Nenhum: o programa fecha" autocomplete="off">Nenhum: o programa fecha</label><label class="option"><input type="radio" name="q02" value="O except mais próximo no abrir_janela.py" autocomplete="off">O except mais próximo no abrir_janela.py</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>Volte ao passo 3: o programa fechou?</p></details></fieldset><fieldset data-question="q03"><legend>No Windows PowerShell 5.1, mysqldump ... &gt; copia.sql grava o arquivo em:</legend><div class="question-options"><label class="option"><input type="radio" name="q03" value="UTF-16" autocomplete="off">UTF-16</label><label class="option"><input type="radio" name="q03" value="UTF-8" autocomplete="off">UTF-8</label><label class="option"><input type="radio" name="q03" value="UTF-8 com BOM" autocomplete="off">UTF-8 com BOM</label><label class="option"><input type="radio" name="q03" value="ASCII" autocomplete="off">ASCII</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>Olhe o Format-Hex do passo 6.</p></details></fieldset><div id="audit-list"><article class="audit-item" id="au01"><fieldset data-question="au01"><legend>A dupla rodou git bisect run python -m unittest e corrigiu o commit apontado sem abrir o git show.</legend><div class="question-options"><label class="option"><input type="radio" name="au01" value="É problema" autocomplete="off">É problema</label><label class="option"><input type="radio" name="au01" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>O que a suíte inteira responde num commit que não carrega?</p></details></fieldset><label><input class="discussion" type="checkbox" value="au01"> Marcar para discussão</label></article><article class="audit-item" id="au02"><fieldset data-question="au02"><legend>A sonda fica em C:\projetos, fora do repositório, e o bisect a chama com ../sonda.py.</legend><div class="question-options"><label class="option"><input type="radio" name="au02" value="É problema" autocomplete="off">É problema</label><label class="option"><input type="radio" name="au02" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>O que o bisect faz com os arquivos do repositório a cada passo?</p></details></fieldset><label><input class="discussion" type="checkbox" value="au02"> Marcar para discussão</label></article><article class="audit-item" id="au03"><fieldset data-question="au03"><legend>Para o aplicativo não mostrar traceback, o abrir_janela.py envolve o mainloop() num try com except Exception: pass.</legend><div class="question-options"><label class="option"><input type="radio" name="au03" value="É problema" autocomplete="off">É problema</label><label class="option"><input type="radio" name="au03" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>Onde fica o rastro do defeito depois disso?</p></details></fieldset><label><input class="discussion" type="checkbox" value="au03"> Marcar para discussão</label></article><article class="audit-item" id="au04"><fieldset data-question="au04"><legend>O tratador grava no log, chama o tratamento anterior e mostra um aviso curto, sem o traceback.</legend><div class="question-options"><label class="option"><input type="radio" name="au04" value="É problema" autocomplete="off">É problema</label><label class="option"><input type="radio" name="au04" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>Compare com a seção sobre o erro que ninguém previu.</p></details></fieldset><label><input class="discussion" type="checkbox" value="au04"> Marcar para discussão</label></article><article class="audit-item" id="au05"><fieldset data-question="au05"><legend>O backup roda toda noite, e ninguém nunca restaurou um deles.</legend><div class="question-options"><label class="option"><input type="radio" name="au05" value="É problema" autocomplete="off">É problema</label><label class="option"><input type="radio" name="au05" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>Releia o relato 3.</p></details></fieldset><label><input class="discussion" type="checkbox" value="au05"> Marcar para discussão</label></article><article class="audit-item" id="au06"><fieldset data-question="au06"><legend>A pasta backups/ está no .gitignore do projeto.</legend><div class="question-options"><label class="option"><input type="radio" name="au06" value="É problema" autocomplete="off">É problema</label><label class="option"><input type="radio" name="au06" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>O que tem dentro de um backup?</p></details></fieldset><label><input class="discussion" type="checkbox" value="au06"> Marcar para discussão</label></article></div><article class="audit-case" id="caso-sonda"><p>Outra dupla entregou a sonda abaixo, e uma ferramenta de revisão listou três achados. Julgue cada um: é problema real ou não?</p><pre><code>import subprocess
+import sys
+
+r = subprocess.run([sys.executable, &#x27;-m&#x27;, &#x27;unittest&#x27;])
+sys.exit(0 if r.returncode == 0 else 1)
+</code></pre><fieldset data-question="ac-pular" data-claim="ac-pular"><legend>Um commit que nem importa sai com 1, e o bisect pode culpá-lo no lugar do defeito.</legend><div class="question-options"><label class="option"><input type="radio" name="ac-pular" value="É problema real" autocomplete="off">É problema real</label><label class="option"><input type="radio" name="ac-pular" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p></fieldset><fieldset data-question="ac-suite" data-claim="ac-suite"><legend>Roda a suíte inteira: a falha de outro teste vira resposta &quot;ruim&quot; para este defeito.</legend><div class="question-options"><label class="option"><input type="radio" name="ac-suite" value="É problema real" autocomplete="off">É problema real</label><label class="option"><input type="radio" name="ac-suite" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p></fieldset><fieldset data-question="ac-executable" data-claim="ac-executable"><legend>sys.executable faz a sonda rodar com um Python diferente do que o bisect chamou.</legend><div class="question-options"><label class="option"><input type="radio" name="ac-executable" value="É problema real" autocomplete="off">É problema real</label><label class="option"><input type="radio" name="ac-executable" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p></fieldset></article><article class="audit-case" id="caso-backup"><p>Um colega propôs a conferência abaixo para o backup. A revisão listou três achados. Julgue cada um.</p><pre><code>cur.execute(&#x27;SELECT table_name, table_rows FROM information_schema.tables &#x27;
+            &#x27;WHERE table_schema = %s&#x27;, (banco,))
+contagem = dict(cur.fetchall())
+</code></pre><fieldset data-question="ac-estimativa" data-claim="ac-estimativa"><legend>table_rows é estimativa no InnoDB e pode ficar velho: a contagem não serve para conferir.</legend><div class="question-options"><label class="option"><input type="radio" name="ac-estimativa" value="É problema real" autocomplete="off">É problema real</label><label class="option"><input type="radio" name="ac-estimativa" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p></fieldset><fieldset data-question="ac-injecao" data-claim="ac-injecao"><legend>O nome do banco por parâmetro abre uma injeção de SQL.</legend><div class="question-options"><label class="option"><input type="radio" name="ac-injecao" value="É problema real" autocomplete="off">É problema real</label><label class="option"><input type="radio" name="ac-injecao" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p></fieldset><fieldset data-question="ac-sumida" data-claim="ac-sumida"><legend>Uma tabela que falte na cópia simplesmente não aparece no dicionário, e precisa ser tratada como diferença.</legend><div class="question-options"><label class="option"><input type="radio" name="ac-sumida" value="É problema real" autocomplete="off">É problema real</label><label class="option"><input type="radio" name="ac-sumida" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p></fieldset></article><p id="count" aria-live="polite">0 itens marcados para discussão</p><button class="js-only" id="register">Registrar discussão</button><p id="registered" aria-live="polite"></p></section><section id="registro" data-stop="registro"><h2>Entregue a sonda, o tratamento, o backup e o registro <a class="section-source" href="leitura-0026-depuracao-sistematica-testes-e-recuperacao-de-falhas.html#registro" aria-label="Versão para leitura: Entregue a sonda, o tratamento, o backup e o registro">↗</a></h2><p>Entregue, no repositório do projeto: kits/falhas.py, tests/test_falhas.py, kits/dialogos.py e abrir_janela.py; recuperacao.py, tests/test_recuperacao.py e o banco.exemplo.ini com a seção [conferencia]; o test_camadas.py e o verificar.py atualizados; o .gitignore com backups/ e erros.log; docs/recuperacao.md e docs/bugs.md. O herdado, os backups e o cliente.cnf ficam fora do commit.</p><p>No registro desta página, cole a saída do git bisect run com a sonda, o hash do culpado, a saída do conferir com o backup do kits e a tabela dos quatro relatos do herdado. Se fez o bônus, cole o código e o teste.</p><p>Faça um commit revisado, como na A04, só depois de verificar.py terminar com código 0.</p><div class="grid"><label>Nome do aluno<input id="student-name" autocomplete="off"></label><label>Turma<input id="student-class" autocomplete="off"></label><label>Data<input id="lesson-date" type="date"></label></div><label for="practice-notes">Registros da prática</label><textarea id="practice-notes" autocomplete="off"></textarea><label for="reflection">Reflexão e próximo passo</label><textarea id="reflection" autocomplete="off"></textarea><div class="actions js-only"><button id="export" data-export>Exportar registros da aula</button><button id="reset">Limpar sessão</button></div><p id="export-status" aria-live="polite"></p></section><section id="fechamento" data-stop="fechamento"><h2>Pergunta de saída <a class="section-source" href="leitura-0026-depuracao-sistematica-testes-e-recuperacao-de-falhas.html#fechamento" aria-label="Versão para leitura: Pergunta de saída">↗</a></h2><p>Dos quatro relatos da partida, qual teria sido evitado só com o registro de bugs, e qual nenhum registro evitaria sem um teste?</p><p>A A27 documenta e reproduz o ambiente: o que outra pessoa precisa para rodar o projeto do zero, num computador que nunca o viu.</p></section><h2>Fontes e anexos</h2><ul><li><a href="https://git-scm.com/docs/git-bisect">Git: git-bisect (bisect run e o código 125)</a></li><li><a href="https://docs.python.org/3/library/sys.html#sys.excepthook">Python 3.14: sys.excepthook</a></li><li><a href="https://docs.python.org/3/library/sys.html#sys.__stderr__">Python 3.14: sys.stderr pode ser None (pythonw e aplicativos sem console)</a></li><li><a href="https://docs.python.org/3/library/logging.html#logging.Logger.debug">Python 3.14: logging (exc_info)</a></li><li><a href="https://dev.mysql.com/doc/refman/8.4/en/mysqldump.html">MySQL 8.4: mysqldump</a></li><li><a href="https://dev.mysql.com/doc/refman/8.4/en/option-files.html">MySQL 8.4: arquivos de opções</a></li><li><a href="https://dev.mysql.com/doc/refman/8.4/en/checksum-table.html">MySQL 8.4: CHECKSUM TABLE</a></li></ul><a data-idoc="source" href="leitura-0026-depuracao-sistematica-testes-e-recuperacao-de-falhas.html">Versão para leitura ou impressão</a></main><footer><p>UC09 — Programar aplicativos computacionais com integração de banco de dados para desktop · atualizado em <time data-idoc="asof">2026-12-04</time></p><p data-idoc="nonbinding">Registre sua tentativa e confira a correção com o professor.</p><a href="../index.html">Voltar ao índice</a><p class="direitos">© 2026 Robson Nogueira Furtado · textos e imagens: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br">CC BY-NC-SA 4.0</a> · código: MIT · <a href="../LICENSE-CONTEUDO.md">licença</a></p></footer></div></div><noscript><p>Sem JavaScript, leia o material e registre a tentativa no seu editor ou caderno. Exportação e editores interativos exigem JavaScript.</p></noscript></body></html>
