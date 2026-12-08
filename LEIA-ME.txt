@@ -59,7 +59,7 @@ Cada fase usa o que a anterior construiu. O projeto é contínuo: o repositório
 | A24 | 5 | ORM: relacionamentos, CRUD e consultas | [Abrir aula](lessons/0024-orm-relacionamentos-crud-e-consultas.html) |
 | A25 | 5 | SQL direto × ORM e decisão documentada | [Abrir aula](lessons/0025-sql-direto-orm-e-decisao-documentada.html) |
 | A26 | 6 | Depuração sistemática, testes e recuperação de falhas | [Abrir aula](lessons/0026-depuracao-sistematica-testes-e-recuperacao-de-falhas.html) |
-| A27 | 6 | Documentação e reprodução do ambiente | Planejada |
+| A27 | 6 | Documentação e reprodução do ambiente | [Abrir aula](lessons/0027-documentacao-e-reproducao-do-ambiente.html) |
 | A28 | 6 | Executável, recursos e banco gravável | Planejada |
 | A29 | 6 | Teste cruzado no destino e distribuição | Planejada |
 | A30 | 6 | Ajustes finais e preparação da defesa | Planejada |

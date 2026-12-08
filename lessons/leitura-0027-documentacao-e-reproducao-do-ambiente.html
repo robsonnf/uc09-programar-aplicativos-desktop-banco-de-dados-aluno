@@ -1,0 +1,713 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A27 · Documentação e reprodução do ambiente</title><link rel="stylesheet" href="../assets/course.css"><link rel="stylesheet" href="../assets/atelier.css"><link rel="stylesheet" href="../assets/theme.css"></head><body class="lesson" data-lesson="A27" data-course="uc09-programar-aplicativos-desktop-banco-de-dados"><a class="skip" href="#conteudo">Pular para conteúdo</a><div class="curso-app"><aside id="course-sidebar" class="course-sidebar curso-lateral"><h2>Grade das aulas</h2><button id="grade-close" class="js-only">Ocultar grade · P</button><ol class="grade-list"><li class="grade-item "><span class="grade-number">A01</span><a href="0001-abertura-e-diagnostico.html"><span>Abertura, ambiente e diagnóstico<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A02</span><a href="0002-requisitos-etica-e-organizacao-do-trabalho.html"><span>Requisitos, ética e organização do trabalho<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A03</span><a href="0003-raciocinio-no-papel-pseudocodigo-e-traducao-para-python.html"><span>Raciocínio no papel, pseudocódigo e tradução para Python<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A04</span><a href="0004-ambiente-virtual-modulos-excecoes-e-historico-local.html"><span>Ambiente virtual, módulos, exceções e histórico local<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A05</span><a href="0005-poo-basica-classes-objetos-e-composicao.html"><span>POO básica: classes, objetos e composição<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A06</span><a href="0006-modelagem-relacional-e-sql-essencial.html"><span>Modelagem relacional e SQL essencial<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A07</span><a href="0007-conexao-python-banco-e-ciclo-da-conexao.html"><span>Conexão Python–banco e ciclo da conexão<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A08</span><a href="0008-insercao-e-consulta-parametrizadas.html"><span>Inserção e consulta parametrizadas<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A09</span><a href="0009-atualizacao-e-remocao-por-identificador.html"><span>Atualização e remoção por identificador<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A10</span><a href="0010-transacoes-integridade-e-persistencia.html"><span>Transações, integridade e persistência<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A11</span><a href="0011-interface-desktop-janela-organizacao-e-widgets.html"><span>Interface desktop: janela, organização e widgets<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A12</span><a href="0012-eventos-callbacks-e-validacao-de-entradas.html"><span>Eventos, callbacks e validação de entradas<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A13</span><a href="0013-cadastro-e-listagem-integrados-ao-banco.html"><span>Cadastro e listagem integrados ao banco<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A14</span><a href="0014-edicao-exclusao-e-sincronizacao-da-interface.html"><span>Edição, exclusão e sincronização da interface<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A15</span><a href="0015-sprint-crud-testes-de-fluxo-e-devolutiva.html"><span>Sprint CRUD, testes de fluxo e devolutiva<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A16</span><a href="0016-filtros-ordenacao-e-consulta-vazia.html"><span>Filtros, ordenação e consulta vazia<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A17</span><a href="0017-join-agregacoes-e-listagens-estruturadas.html"><span>JOIN, agregações e listagens estruturadas<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A18</span><a href="0018-arquivos-caminhos-codificacao-e-csv.html"><span>Arquivos, caminhos, codificação e CSV<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A19</span><a href="0019-carga-massiva-inconsistencias-e-transacoes-em-lote.html"><span>Carga massiva, inconsistências e transações em lote<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A20</span><a href="0020-mvc-aplicado-a-refatoracao-do-aplicativo.html"><span>MVC aplicado à refatoração do aplicativo<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A21</span><a href="0021-repository-dao-servicos-e-responsabilidades.html"><span>Repository/DAO, serviços e responsabilidades<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A22</span><a href="0022-consolidacao-arquitetural-e-testes-de-regressao.html"><span>Consolidação arquitetural e testes de regressão<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A23</span><a href="0023-orm-ambiente-mapeamento-sessao-e-transacao.html"><span>ORM: ambiente, mapeamento, sessão e transação<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A24</span><a href="0024-orm-relacionamentos-crud-e-consultas.html"><span>ORM: relacionamentos, CRUD e consultas<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A25</span><a href="0025-sql-direto-orm-e-decisao-documentada.html"><span>SQL direto × ORM e decisão documentada<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A26</span><a href="0026-depuracao-sistematica-testes-e-recuperacao-de-falhas.html"><span>Depuração sistemática, testes e recuperação de falhas<small>Disponível</small></span></a></li><li class="grade-item current"><span class="grade-number">A27</span><span>Documentação e reprodução do ambiente<small>Nesta aula</small></span><ol class="grade-sections"><li><a href="#partida">Um computador que nunca viu o projeto</a></li><li><a href="#esteira">Do clone ao Ambiente pronto</a></li><li><a href="#leitores">Um documento para cada leitor</a></li><li><a href="#reproducao">Reproduzir o ambiente</a></li><li><a href="#arquitetura-doc">O diagrama que não mente</a></li><li><a href="#versoes">Versão e CHANGELOG</a></li><li><a href="#tutorial">Tutorial: o acervo do zero, o requirements e a documentação testada</a></li><li><a href="#pratica">Do clone ao Ambiente pronto, e a documentação testada</a></li><li><a href="#auditoria">A documentação diz a verdade?</a></li><li><a href="#registro">Entregue o projeto que roda em outro computador</a></li><li><a href="#fechamento">Pergunta de saída</a></li></ol></li><li class="grade-item "><span class="grade-number">A28</span><span>Executável, recursos e banco gravável<small>Planejada</small></span></li><li class="grade-item "><span class="grade-number">A29</span><span>Teste cruzado no destino e distribuição<small>Planejada</small></span></li><li class="grade-item "><span class="grade-number">A30</span><span>Ajustes finais e preparação da defesa<small>Planejada</small></span></li><li class="grade-item "><span class="grade-number">A31</span><span>Defesa, entrega final, retrospectiva e manutenção<small>Planejada</small></span></li></ol></aside><div class="curso-conteudo"><button id="grade-toggle" class="grade-toggle js-only" aria-controls="course-sidebar">Grade · P</button><header class="top"><div class="wordmark">UC09</div><div class="top-acoes"><span class="badge" data-idoc="status">Aula A27</span></div></header><div class="hero"><div class="eyebrow">Técnico em Desenvolvimento de Sistemas · Plano de Curso 01/2025</div><h1>Documentação e reprodução do ambiente</h1><p class="thesis">O projeto roda no computador de quem o fez. Nesta aula ele passa a rodar no de qualquer pessoa: você fixa as versões dos pacotes no requirements.txt, escreve um script que confere o ambiente e diz o que falta, outro que cria as tabelas sem apagar nada, e escreve a documentação para cada leitor: o README para quem instala, o manual para quem usa, a arquitetura com diagrama para quem mantém e o CHANGELOG com a versão. E testa a documentação: o que ela cita precisa existir, e o diagrama precisa ter as setas do código.</p><p data-idoc="caveat">A aula continua no projeto da A26, com verificar.py terminando com código 0. O tutorial usa um acervo de mentira, numa pasta fora do projeto. A prova da reprodução é clonar o projeto numa pasta limpa e chegar ao Ambiente pronto só seguindo o README. Use dados fictícios; senha de verdade nunca entra na documentação.</p><div class="meta"><span>180 minutos · 15 de pausa</span><span>Aluno</span></div></div><main id="conteudo"><div class="actions js-only"><button id="presentation" aria-pressed="false">Ampliar para apresentação</button><button data-export>Exportar registros da aula</button><a href="#registro">Identificação e registros</a></div><h2>Objetivos</h2><ul><li>Fixar as versões dos pacotes num requirements.txt gravado em UTF-8 e recriar o .venv do zero a partir dele</li><li>Conferir o ambiente com um script que diz o que falta e criar as tabelas sem apagar um banco com dados</li><li>Escrever README, manual, arquitetura com diagrama e CHANGELOG, cada um para o seu leitor</li><li>Testar a documentação contra o projeto: arquivos citados, versões, setas do diagrama, imagens e versão</li></ul><h2>Antes de começar</h2><ul><li>Projeto da A26 com verificar.py terminando com código 0</li><li>Git no PATH (A01), a pasta bin do MySQL 8.4 no PATH (A08) e o kits_conferencia da A26</li><li>Acesso à internet para o pip, ou a pasta de pacotes que o professor deixar no laboratório</li></ul><section id="partida" data-stop="partida"><h2>Um computador que nunca viu o projeto <a class="section-source" href="leitura-0027-documentacao-e-reproducao-do-ambiente.html#partida" aria-label="Versão para leitura: Um computador que nunca viu o projeto">↗</a></h2><p>Uma técnica nova chegou ao laboratório e recebeu o link do repositório com um recado: &quot;está tudo no README&quot;. Em uma manhã, ela juntou quatro relatos.</p><p>Um: o README mandava instalar com pip install customtkinter mysql-connector-python sqlalchemy. Instalou as versões mais novas, diferentes das do projeto, e ninguém sabe dizer quais eram as certas. Dois: o README mandava abrir com python main.py, e esse arquivo não existe. Três: o diagrama do slide de apresentação mostra a janela falando direto com o banco; ela foi procurar o SQL na janela e não achou. Quatro: a senha do kits_app estava no README, que está no GitHub.</p><p>Em dupla, antes de abrir o código: qual desses relatos um teste automático pegaria, e qual depende de uma pessoa conferir?</p><div class="callout ok"><span class="callout-title">Entrega desta aula</span><p>No repositório do projeto: README.md, requirements.txt e banco.exemplo.ini; conferir_ambiente.py e tests/test_conferir_ambiente.py; preparar_banco.py e tests/test_preparar.py; docs/arquitetura.md, docs/manual.md com as capturas em docs/manual/, CHANGELOG.md e a versão em kits/__init__.py; tests/test_documentacao.py e o verificar.py com os testes novos. Faça um commit revisado e envie pelo canal combinado com a turma junto com o registro exportado desta página. Critério: outra dupla clona o projeto numa pasta limpa e chega ao Ambiente pronto só com o README, e verificar.py termina com código 0.</p></div></section><section id="esteira" data-stop="esteira"><h2>Do clone ao Ambiente pronto <a class="section-source" href="leitura-0027-documentacao-e-reproducao-do-ambiente.html#esteira" aria-label="Versão para leitura: Do clone ao Ambiente pronto">↗</a></h2><ol class="pipeline"><li><strong>Clonar</strong><p>Numa pasta que nunca viu o projeto.</p></li><li><strong>Instalar</strong><p>pip install -r com as versões fixadas.</p></li><li><strong>Configurar</strong><p>banco.ini a partir do exemplo.</p></li><li><strong>Conferir</strong><p>Um script diz o que falta.</p></li><li><strong>Preparar o banco</strong><p>Tabelas num banco vazio.</p></li><li><strong>Testar a documentação</strong><p>O que ela cita existe.</p></li></ol></section><section id="leitores" data-stop="leitores"><h2>Um documento para cada leitor <a class="section-source" href="leitura-0027-documentacao-e-reproducao-do-ambiente.html#leitores" aria-label="Versão para leitura: Um documento para cada leitor">↗</a></h2><p>Documentação não é um texto só. Quem instala precisa de comandos na ordem certa e do que fazer quando um deles falha: é o README, na raiz do repositório. Quem usa a janela não abre terminal: precisa saber o que cada botão faz, o que as mensagens querem dizer e o que fazer com um aviso de erro; é o manual, com as telas. Quem mantém precisa saber onde mexer sem quebrar o resto: a arquitetura, o registro de bugs e o procedimento de recuperação (A26).</p><p>O README do projeto tem as seções na ordem em que alguém as usa: requisitos, instalação, configuração, banco de dados, uso, testes, backup, para quem mantém e problemas comuns. Os comandos são copiáveis, com o Python do .venv, e cada mensagem de erro conhecida tem a sua saída na tabela do fim.</p><p>O manual é escrito com capturas da janela de verdade (Win+Shift+S), salvas em docs/manual/ e citadas com texto alternativo que descreve a tela: quem não enxerga a imagem precisa da mesma informação.</p><p>Documentação envelhece sem ninguém ver: um arquivo muda de nome, um módulo passa a importar outro, a versão sobe. A saída é tratar parte dela como código e testar: os arquivos que o README cita existem, os testes citados existem, nenhuma senha de verdade aparece, o diagrama tem as setas do código e o CHANGELOG está na versão do código. O que o teste não confere (se o texto é claro) fica para a leitura de outra dupla.</p></section><section id="reproducao" data-stop="reproducao"><h2>Reproduzir o ambiente <a class="section-source" href="leitura-0027-documentacao-e-reproducao-do-ambiente.html#reproducao" aria-label="Versão para leitura: Reproduzir o ambiente">↗</a></h2><p>O .venv não vai para o repositório (A04): vai a receita para recriá-lo. Uma receita sem versões, como pip install customtkinter, instala a versão mais nova de hoje; daqui a um mês, outra. O requirements.txt fixa cada pacote com ==, inclusive os que vêm junto com os três que o código importa (o darkdetect e o packaging vêm com o customtkinter; o typing_extensions, com a SQLAlchemy).</p><p>A lista certa sai de um .venv limpo, onde só foi instalado o que o projeto usa: pip freeze mostra tudo o que está lá, com as versões. Rodado no Python do sistema, o freeze traz pacotes de outros projetos.</p><p>No Windows PowerShell 5.1, pip freeze &gt; requirements.txt grava em UTF-16 (A26). O pip ainda lê, mas o Git trata o arquivo como binário: o git diff não mostra qual versão mudou. Grave com | Out-File -Encoding ascii requirements.txt (nomes e versões de pacote são ASCII).</p><p>Duas ferramentas fecham a reprodução. O conferir_ambiente.py confere, sem mudar nada, o Python, o .venv, as versões instaladas contra o requirements, o banco.ini, o mysql e o mysqldump no PATH e as tabelas, e diz o que fazer em cada FALTA. O preparar_banco.py cria as tabelas num banco vazio; como o esquema.sql começa com DROP TABLE, ele recusa um banco que já tem tabelas antes de rodar qualquer comando.</p></section><section id="arquitetura-doc" data-stop="arquitetura-doc"><h2>O diagrama que não mente <a class="section-source" href="leitura-0027-documentacao-e-reproducao-do-ambiente.html#arquitetura-doc" aria-label="Versão para leitura: O diagrama que não mente">↗</a></h2><p>O docs/arquitetura.md mostra as camadas numa tabela (o que cada uma faz e o que não pode importar, como no test_camadas da A22) e um diagrama de quem importa quem. O diagrama é escrito em Mermaid, texto que o GitHub e o VS Code desenham: cada linha a --&gt; b é uma seta de kits/a.py para kits/b.py.</p><p>Um diagrama desenhado à mão fica velho no primeiro import novo. Como o Mermaid é texto, um teste lê as setas do arquivo e as compara com os imports do código, lidos com ast (como no test_camadas): seta que falta ou seta que sobra reprova. A falta de uma seta também é informação: não há seta da janela para o banco, porque a janela recebe o serviço de dados de fora (A21).</p></section><section id="versoes" data-stop="versoes"><h2>Versão e CHANGELOG <a class="section-source" href="leitura-0027-documentacao-e-reproducao-do-ambiente.html#versoes" aria-label="Versão para leitura: Versão e CHANGELOG">↗</a></h2><p>A versão MAIOR.MENOR.CORREÇÃO diz a quem atualiza o que esperar: CORREÇÃO sobe com um defeito corrigido, MENOR com uma função nova, MAIOR com o que quebra o que já existia, como um banco que precisa de migração. Ela fica num lugar só do código, kits/__init__.py (__version__), e a A28 a usa no executável.</p><p>O CHANGELOG.md lista as versões da mais nova para a mais antiga, com a data e o que mudou, em Novo, Mudado e Corrigido, escrito para quem usa e mantém, não a lista de commits. O teste confere que a versão mais nova do CHANGELOG é a do código.</p></section><section id="tutorial" data-stop="tutorial"><h2>Tutorial: o acervo do zero, o requirements e a documentação testada <a class="section-source" href="leitura-0027-documentacao-e-reproducao-do-ambiente.html#tutorial" aria-label="Versão para leitura: Tutorial: o acervo do zero, o requirements e a documentação testada">↗</a></h2><p>O tutorial roda no PowerShell, em C:\projetos, fora do projeto dos kits, com um acervo de mentira. No laboratório sem internet, os pacotes ficam em C:\projetos\pacotes, baixados antes com pip download; com internet, tire --no-index --find-links ..\pacotes do comando.</p><p>As telas são de execuções reais, no Windows PowerShell 5.1.</p><figure class="code-block"><figcaption>Passo 1 · montar_acervo.py: o projeto de mentira</figcaption><pre><code>&quot;&quot;&quot;Tutorial da A27: monta o acervo de mentira, um projeto pequeno para documentar e reproduzir.
+Rode em C:\\projetos (fora do projeto dos kits): python montar_acervo.py&quot;&quot;&quot;
+from pathlib import Path
+
+ARQUIVOS = {
+    &#x27;acervo/__init__.py&#x27;: &#x27;&#x27;,
+    &#x27;acervo/modelo.py&#x27;: &#x27;class Livro:\n    def __init__(self, titulo, exemplares):\n&#x27;
+                        &#x27;        self.titulo, self.exemplares = titulo, exemplares\n&#x27;,
+    &#x27;acervo/banco.py&#x27;: &#x27;import sqlite3\n\nfrom acervo.modelo import Livro\n&#x27;,
+    &#x27;acervo/servico.py&#x27;: &#x27;from acervo import banco\nfrom acervo.modelo import Livro\n&#x27;,
+    &#x27;acervo/janela.py&#x27;: &#x27;import customtkinter as ctk\n\nfrom acervo import servico\n&#x27;,
+    &#x27;abrir.py&#x27;: &#x27;&quot;&quot;&quot;Abre o acervo. Uso: python abrir.py&quot;&quot;&quot;\nfrom acervo import janela\n&#x27;,
+    &#x27;acervo.exemplo.ini&#x27;: &#x27;[banco]\narquivo = acervo.db\n&#x27;,
+    &#x27;LEIAME.md&#x27;: (&#x27;# Acervo\n\nInstalação: python -m venv .venv e pip install -r requirements.txt.\n&#x27;
+                  &#x27;Configuração: copie acervo.exemplo.ini para acervo.ini e confira com python conferir.py.\n&#x27;
+                  &#x27;Uso: python principal.py\n&#x27;),
+}
+
+pasta = Path(&#x27;acervo-tutorial&#x27;)
+if pasta.exists():
+    raise SystemExit(f&#x27;{pasta} já existe: apague a pasta e rode de novo.&#x27;)
+for nome, conteudo in ARQUIVOS.items():
+    (pasta / nome).parent.mkdir(parents=True, exist_ok=True)
+    (pasta / nome).write_text(conteudo, encoding=&#x27;utf-8&#x27;)
+print(f&#x27;{pasta}: {len(ARQUIVOS)} arquivos.&#x27;)
+</code></pre></figure><figure class="tela"><figcaption>Passo 1 · O acervo e o .venv do zero</figcaption><p>Monte o acervo, crie o .venv, instale o customtkinter com a versão fixada e veja o que entrou.</p><pre class="tela-tela" tabindex="0" aria-label="Tela do terminal: Passo 1 · O acervo e o .venv do zero"><code><span class="tela-prompt">PS C:\projetos&gt; </span><kbd>python montar_acervo.py</kbd>
+acervo-tutorial: 8 arquivos.
+<span class="tela-prompt">PS C:\projetos&gt; </span><kbd>cd acervo-tutorial</kbd>
+<span class="tela-prompt">PS C:\projetos\acervo-tutorial&gt; </span><kbd>python -m venv .venv</kbd>
+<span class="tela-prompt">PS C:\projetos\acervo-tutorial&gt; </span><kbd>.\.venv\Scripts\python.exe -m pip freeze</kbd>
+<span class="tela-prompt">PS C:\projetos\acervo-tutorial&gt; </span><kbd>.\.venv\Scripts\python.exe -m pip install --no-index --find-links ..\pacotes customtkinter==6.0.0</kbd>
+Looking in links: ..\pacotes
+Processing C:\projetos\pacotes\customtkinter-6.0.0-py3-none-any.whl
+Processing C:\projetos\pacotes\darkdetect-0.8.0-py3-none-any.whl (from customtkinter==6.0.0)
+Processing C:\projetos\pacotes\packaging-26.4-py3-none-any.whl (from customtkinter==6.0.0)
+Installing collected packages: packaging, darkdetect, customtkinter
+
+Successfully installed customtkinter-6.0.0 darkdetect-0.8.0 packaging-26.4
+<span class="tela-prompt">PS C:\projetos\acervo-tutorial&gt; </span><kbd>.\.venv\Scripts\python.exe -m pip freeze</kbd>
+customtkinter==6.0.0
+darkdetect==0.8.0
+packaging==26.4</code></pre><p class="tela-nota"><strong>Repare:</strong> o primeiro pip freeze não mostrou nada: o .venv novo vem vazio. Um pacote pedido trouxe mais dois, e o pip freeze mostra os três com as versões. É essa lista que vai para o requirements.txt.</p></figure><figure class="tela"><figcaption>Passo 2 · O requirements com &gt; e com Out-File</figcaption><p>Grave o requirements com &gt; e veja o que o Git entende; grave de novo com Out-File.</p><pre class="tela-tela" tabindex="0" aria-label="Tela do terminal: Passo 2 · O requirements com &gt; e com Out-File"><code><span class="tela-prompt">PS C:\projetos\acervo-tutorial&gt; </span><kbd>git init -q</kbd>
+<span class="tela-prompt">PS C:\projetos\acervo-tutorial&gt; </span><kbd>.\.venv\Scripts\python.exe -m pip freeze &gt; requirements.txt</kbd>
+<span class="tela-prompt">PS C:\projetos\acervo-tutorial&gt; </span><kbd>git add requirements.txt; git diff --cached --stat</kbd>
+ requirements.txt | Bin 0 -&gt; 118 bytes
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+<span class="tela-prompt">PS C:\projetos\acervo-tutorial&gt; </span><kbd>.\.venv\Scripts\python.exe -m pip freeze | Out-File -Encoding ascii requirements.txt</kbd>
+<span class="tela-prompt">PS C:\projetos\acervo-tutorial&gt; </span><kbd>git add requirements.txt; git diff --cached --stat</kbd>
+ requirements.txt | 3 +++
+ 1 file changed, 3 insertions(+)
+<span class="tela-prompt">PS C:\projetos\acervo-tutorial&gt; </span><kbd>Get-Content requirements.txt</kbd>
+customtkinter==6.0.0
+darkdetect==0.8.0
+packaging==26.4</code></pre><p class="tela-nota"><strong>Repare:</strong> com o &gt;, o Git viu um arquivo binário (Bin), e um git diff não mostraria qual versão mudou. Com Out-File -Encoding ascii, são três linhas de texto.</p></figure><figure class="code-block"><figcaption>Passo 3 · conferir.py: o que falta neste computador</figcaption><pre><code>&quot;&quot;&quot;Tutorial da A27: confere o ambiente do acervo e diz o que falta. Uso: python conferir.py&quot;&quot;&quot;
+import sys
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent
+requisitos = (RAIZ / &#x27;requirements.txt&#x27;).read_text(encoding=&#x27;utf-8&#x27;).split()
+itens = [
+    (&#x27;Ambiente virtual&#x27;, sys.prefix != sys.base_prefix, &#x27;rode com .\\.venv\\Scripts\\python.exe&#x27;),
+    (&#x27;Versões fixadas&#x27;, all(&#x27;==&#x27; in linha for linha in requisitos), &#x27;cada linha do requirements com ==&#x27;),
+    (&#x27;acervo.ini&#x27;, (RAIZ / &#x27;acervo.ini&#x27;).is_file(), &#x27;copie acervo.exemplo.ini para acervo.ini&#x27;),
+]
+for nome, ok, conserto in itens:
+    print(f&quot;{&#x27;ok&#x27; if ok else &#x27;FALTA&#x27;:&lt;7}{nome:&lt;18}{&#x27;&#x27; if ok else conserto}&quot;)
+sys.exit(0 if all(ok for _, ok, _ in itens) else 1)
+</code></pre></figure><figure class="tela"><figcaption>Passo 3 · O conferir.py na pasta limpa</figcaption><p>Rode com o Python do sistema, copie o arquivo de configuração e rode com o Python do .venv.</p><pre class="tela-tela" tabindex="0" aria-label="Tela do terminal: Passo 3 · O conferir.py na pasta limpa"><code><span class="tela-prompt">PS C:\projetos\acervo-tutorial&gt; </span><kbd>python conferir.py; $LASTEXITCODE</kbd>
+FALTA  Ambiente virtual  rode com .\.venv\Scripts\python.exe
+ok     Versões fixadas
+FALTA  acervo.ini        copie acervo.exemplo.ini para acervo.ini
+1
+<span class="tela-prompt">PS C:\projetos\acervo-tutorial&gt; </span><kbd>Copy-Item acervo.exemplo.ini acervo.ini</kbd>
+<span class="tela-prompt">PS C:\projetos\acervo-tutorial&gt; </span><kbd>.\.venv\Scripts\python.exe conferir.py; $LASTEXITCODE</kbd>
+ok     Ambiente virtual
+ok     Versões fixadas
+ok     acervo.ini
+0</code></pre><p class="tela-nota"><strong>Repare:</strong> cada FALTA diz o que fazer, e o código de saída (1, depois 0) deixa outro script ou o professor saber se está tudo certo sem ler a tela.</p></figure><figure class="code-block"><figcaption>Passo 4 · setas.py: quem importa quem</figcaption><pre><code>&quot;&quot;&quot;Tutorial da A27: as setas do diagrama tiradas do código, quem importa quem dentro do pacote acervo.&quot;&quot;&quot;
+import ast
+from pathlib import Path
+
+print(&#x27;flowchart TD&#x27;)
+for arquivo in sorted(Path(&#x27;acervo&#x27;).glob(&#x27;*.py&#x27;)):
+    for no in ast.walk(ast.parse(arquivo.read_text(encoding=&#x27;utf-8&#x27;))):
+        if isinstance(no, ast.ImportFrom) and no.module == &#x27;acervo&#x27;:
+            nomes = [apelido.name for apelido in no.names]  # from acervo import banco
+        elif isinstance(no, ast.ImportFrom) and (no.module or &#x27;&#x27;).startswith(&#x27;acervo.&#x27;):
+            nomes = [no.module.split(&#x27;.&#x27;)[1]]  # from acervo.modelo import Livro
+        else:
+            continue
+        for nome in nomes:
+            print(f&#x27;    {arquivo.stem} --&gt; {nome}&#x27;)
+</code></pre></figure><figure class="tela"><figcaption>Passo 4 · As setas tiradas do código</figcaption><p>Gere as setas do diagrama a partir dos imports.</p><pre class="tela-tela" tabindex="0" aria-label="Tela do terminal: Passo 4 · As setas tiradas do código"><code><span class="tela-prompt">PS C:\projetos\acervo-tutorial&gt; </span><kbd>.\.venv\Scripts\python.exe setas.py</kbd>
+flowchart TD
+    banco --&gt; modelo
+    janela --&gt; servico
+    servico --&gt; banco
+    servico --&gt; modelo</code></pre><p class="tela-nota"><strong>Repare:</strong> o texto sai pronto para o bloco mermaid. O abrir.py não aparece: só os módulos do pacote entram.</p></figure><figure class="code-block"><figcaption>Passo 5 · test_leiame.py: o LEIAME conferido</figcaption><pre><code>&quot;&quot;&quot;Tutorial da A27: o LEIAME conferido contra a pasta. Uso: python -m unittest test_leiame&quot;&quot;&quot;
+import re
+import unittest
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent
+
+
+class TestLeiame(unittest.TestCase):
+    def test_arquivos_citados_existem(self):
+        texto = (RAIZ / &#x27;LEIAME.md&#x27;).read_text(encoding=&#x27;utf-8&#x27;)
+        citados = set(re.findall(r&#x27;[\w./\\-]+\.(?:py|ini|txt)\b&#x27;, texto))
+        faltando = sorted(c for c in citados if not (RAIZ / c).exists() and c != &#x27;acervo.ini&#x27;)
+        self.assertEqual(faltando, [])
+</code></pre></figure><figure class="tela"><figcaption>Passo 5 · O LEIAME testado</figcaption><p>Rode o teste do LEIAME.</p><pre class="tela-tela" tabindex="0" aria-label="Tela do terminal: Passo 5 · O LEIAME testado"><code><span class="tela-prompt">PS C:\projetos\acervo-tutorial&gt; </span><kbd>.\.venv\Scripts\python.exe -m unittest test_leiame</kbd>
+F
+======================================================================
+FAIL: test_arquivos_citados_existem (test_leiame.TestLeiame.test_arquivos_citados_existem)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File &quot;C:\projetos\acervo-tutorial\test_leiame.py&quot;, line 14, in test_arquivos_citados_existem
+    self.assertEqual(faltando, [])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+AssertionError: Lists differ: [&#x27;principal.py&#x27;] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+&#x27;principal.py&#x27;
+
+- [&#x27;principal.py&#x27;]
++ []
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (failures=1)</code></pre><p class="tela-nota"><strong>Repare:</strong> o LEIAME manda rodar principal.py, que não existe (o arquivo é abrir.py). Nenhuma leitura apressada pegaria isso; o teste pega toda vez.</p></figure></section><section id="pratica" data-stop="pratica"><h2>Do clone ao Ambiente pronto, e a documentação testada <a class="section-source" href="leitura-0027-documentacao-e-reproducao-do-ambiente.html#pratica" aria-label="Versão para leitura: Do clone ao Ambiente pronto, e a documentação testada">↗</a></h2><p>Continue no repositório do projeto, na raiz, com o .venv e o banco.ini. Rode verificar.py antes de começar. Uma pessoa opera e a outra confere; troquem os papéis depois do intervalo.</p><p>Comece pela reprodução (requirements, conferir_ambiente, preparar_banco), depois a documentação e o teste dela, e termine com a outra dupla clonando o seu projeto numa pasta limpa. Se consultar IA, registre a ajuda recebida e confirme cada sugestão rodando os testes.</p><div class="workbench"><h3>requirements.txt e banco.exemplo.ini</h3><p>Numa pasta fora do projeto, crie um .venv limpo, instale só customtkinter==6.0.0, mysql-connector-python==26.10.0 e SQLAlchemy==2.1.9 e grave o pip freeze no requirements.txt do projeto com Out-File -Encoding ascii. No banco.exemplo.ini, acrescente a seção [conferencia] e confira que a senha é troque-esta-senha. Entrega: requirements.txt e banco.exemplo.ini.</p><p>Concluído quando: Cada linha tem nome==versão, o git diff do requirements mostra texto, e um .venv novo instalado só com pip install -r requirements.txt roda verificar.py.</p><details><summary>Dica para realizar a atividade</summary><p>Se o freeze trouxer pywinpty, pyinstaller ou outro pacote que o projeto não importa, o .venv não estava limpo.</p></details><pre><code id="work-requirements"># Complete: uma linha por pacote, nome==versão, como o pip freeze mostra num .venv que só tem o que o
+# projeto usa (passos 1 e 2 do tutorial). Grave em UTF-8: | Out-File -Encoding ascii requirements.txt
+</code></pre><div class="atelier" data-source="work-requirements" data-filename="requirements.txt" data-execution="Num .venv limpo: .\.venv\Scripts\python.exe -m pip freeze | Out-File -Encoding ascii requirements.txt. Confira com git diff requirements.txt."></div><p>Num .venv limpo: .\.venv\Scripts\python.exe -m pip freeze | Out-File -Encoding ascii requirements.txt. Confira com git diff requirements.txt.</p></div><div class="workbench"><h3>conferir_ambiente.py: o que falta neste computador</h3><p>Salve na raiz do projeto e complete as três funções. Rode no seu computador e depois com o Python do sistema (python conferir_ambiente.py) para ver as FALTAs. Entrega: conferir_ambiente.py.</p><p>Concluído quando: Com o .venv, o banco.ini e o MySQL ligados, termina com Ambiente pronto e código 0; cada FALTA diz o que fazer.</p><details><summary>Dica para realizar a atividade</summary><p>O [DEFAULT] do banco.ini vale para todas as seções: ini.get(secao, chave, fallback=&#x27;&#x27;) já o considera.</p></details><pre><code id="work-conferir-ambiente">&quot;&quot;&quot;Confere se este computador está pronto para rodar o projeto dos kits (A27).
+
+Uso, na raiz do projeto:
+    .\\.venv\\Scripts\\python.exe conferir_ambiente.py
+
+Cada linha diz ok ou FALTA e, quando falta, o que fazer. Termina com 0 só se tudo estiver ok.
+Só lê: não instala nada, não cria arquivo e não muda o banco.
+&quot;&quot;&quot;
+from pathlib import Path
+import configparser
+import importlib.metadata
+import re
+import shutil
+import sys
+
+RAIZ = Path(__file__).resolve().parent
+PYTHON_MINIMO = (3, 14)
+SECOES = (&#x27;mysql&#x27;, &#x27;teste&#x27;, &#x27;conferencia&#x27;)
+CHAVES = (&#x27;host&#x27;, &#x27;port&#x27;, &#x27;user&#x27;, &#x27;password&#x27;, &#x27;database&#x27;)
+PROGRAMAS = (&#x27;mysql&#x27;, &#x27;mysqldump&#x27;)
+TABELAS = (&#x27;kit&#x27;, &#x27;item&#x27;, &#x27;movimentacao&#x27;, &#x27;importacao&#x27;)
+
+
+def normalizar(nome):
+    &quot;&quot;&quot;O nome de pacote como o pip compara: SQLAlchemy, sqlalchemy e typing_extensions/typing-extensions.&quot;&quot;&quot;
+    return re.sub(r&#x27;[-_.]+&#x27;, &#x27;-&#x27;, nome).strip().lower()
+
+
+def ler_texto(caminho):
+    &quot;&quot;&quot;O texto do arquivo em UTF-8 ou, se ele começar com a marca FF FE, em UTF-16: é o que o pip freeze &gt; grava no
+    PowerShell 5.1 (A26). O pip lê os dois, mas o Git trata o UTF-16 como binário e não mostra o diff.&quot;&quot;&quot;
+    dados = Path(caminho).read_bytes()
+    if dados[:2] in (b&#x27;\xff\xfe&#x27;, b&#x27;\xfe\xff&#x27;):
+        return dados.decode(&#x27;utf-16&#x27;)
+    return dados.decode(&#x27;utf-8-sig&#x27;)
+
+
+def requisitos(caminho):
+    &quot;&quot;&quot;{pacote normalizado: versão} das linhas nome==versão do requirements.txt (lido com ler_texto). Ignore as
+    linhas vazias e o que vem depois de #. Uma linha sem == ou sem versão: ValueError com &quot;sem a versão fixada&quot;.&quot;&quot;&quot;
+    ...
+
+
+
+def conferir_python(versao=sys.version_info):
+    ok = tuple(versao[:2]) &gt;= PYTHON_MINIMO
+    texto = f&#x27;{versao[0]}.{versao[1]}&#x27;
+    return &#x27;Python&#x27;, ok, texto if ok else f&#x27;{texto}: o projeto pede 3.14 ou mais novo (A01)&#x27;
+
+
+def conferir_venv(prefixo=sys.prefix, base=sys.base_prefix):
+    &quot;&quot;&quot;Dentro de um ambiente virtual, sys.prefix é a pasta do .venv e difere de sys.base_prefix (A04).&quot;&quot;&quot;
+    if prefixo != base:
+        return &#x27;Ambiente virtual&#x27;, True, prefixo
+    return &#x27;Ambiente virtual&#x27;, False, &#x27;rodando fora do .venv: use .\\.venv\\Scripts\\python.exe&#x27;
+
+
+def conferir_pacotes(caminho=RAIZ / &#x27;requirements.txt&#x27;, instalada=importlib.metadata.version):
+    &quot;&quot;&quot;(&#x27;Pacotes&#x27;, ok, detalhe). Para cada pacote do requirements, instalada(nome) dá a versão instalada ou lança
+    PackageNotFoundError. O detalhe lista o que falta (&quot;nome não instalado&quot;, &quot;nome X, o requirements pede Y&quot;) e
+    termina com o comando que resolve. Um requirements que não dá para ler também é FALTA, com o motivo.&quot;&quot;&quot;
+    ...
+
+
+
+def conferir_configuracao(caminho=RAIZ / &#x27;banco.ini&#x27;):
+    &quot;&quot;&quot;(&#x27;banco.ini&#x27;, ok, detalhe). Falta o arquivo: diga para copiar o banco.exemplo.ini. Com o arquivo, cada seção de
+    SECOES precisa existir e ter as CHAVES (o [DEFAULT] vale para todas); liste o que falta, como &quot;[conferencia]&quot;
+    ou &quot;password em [teste]&quot;.&quot;&quot;&quot;
+    ...
+
+
+
+def conferir_programas(procurar=shutil.which):
+    faltando = [nome for nome in PROGRAMAS if procurar(nome) is None]
+    if faltando:
+        return &#x27;Programas&#x27;, False, &#x27; e &#x27;.join(faltando) + &#x27; fora do PATH: ponha a pasta bin do MySQL no PATH (A08)&#x27;
+    return &#x27;Programas&#x27;, True, &#x27; e &#x27;.join(PROGRAMAS) + &#x27; no PATH&#x27;
+
+
+def conferir_banco(secao=&#x27;mysql&#x27;):
+    &quot;&quot;&quot;Conecta com a seção e procura as tabelas. Importa o banco só aqui: sem o conector, o problema é dos pacotes.&quot;&quot;&quot;
+    from kits.banco import conexao_banco, ler_config
+    try:
+        config = ler_config(secao)
+        with conexao_banco(config) as con:
+            cur = con.cursor()
+            cur.execute(&#x27;SHOW TABLES&#x27;)
+            existentes = {linha[0] for linha in cur.fetchall()}
+    except Exception as erro:  # o motivo vai para a tela: este script existe para mostrar o que falta
+        return f&#x27;Banco [{secao}]&#x27;, False, f&#x27;{erro} (o MySQL está ligado? A08)&#x27;
+    faltando = [t for t in TABELAS if t not in existentes]
+    if faltando:
+        return (f&#x27;Banco [{secao}]&#x27;, False,
+                f&quot;{config[&#x27;database&#x27;]} sem {&#x27;, &#x27;.join(faltando)}: rode python preparar_banco.py {secao}&quot;)
+    return f&#x27;Banco [{secao}]&#x27;, True, f&quot;{config[&#x27;database&#x27;]} com as {len(TABELAS)} tabelas&quot;
+
+
+def conferir_tudo():
+    resultados = [conferir_python(), conferir_venv(), conferir_pacotes(), conferir_configuracao(), conferir_programas()]
+    # O banco só é conferido com os pacotes e a configuração em ordem: sem eles, o erro diria pouco.
+    if resultados[2][1] and resultados[3][1]:
+        resultados += [conferir_banco(&#x27;mysql&#x27;), conferir_banco(&#x27;teste&#x27;)]
+    return resultados
+
+
+def main(escrever=print, resultados=None):
+    resultados = conferir_tudo() if resultados is None else resultados
+    for nome, ok, detalhe in resultados:
+        escrever(f&quot;{&#x27;ok&#x27; if ok else &#x27;FALTA&#x27;:&lt;7}{nome:&lt;18}{detalhe}&quot;)
+    faltas = sum(1 for _, ok, _ in resultados if not ok)
+    escrever(&#x27;Ambiente pronto.&#x27; if faltas == 0 else f&#x27;{faltas} item(ns) faltando: resolva de cima para baixo.&#x27;)
+    return 0 if faltas == 0 else 1
+
+
+if __name__ == &#x27;__main__&#x27;:
+    sys.exit(main())
+</code></pre><div class="atelier" data-source="work-conferir-ambiente" data-filename="conferir_ambiente.py" data-execution=".\.venv\Scripts\python.exe conferir_ambiente.py; $LASTEXITCODE, na raiz do projeto."></div><p>.\.venv\Scripts\python.exe conferir_ambiente.py; $LASTEXITCODE, na raiz do projeto.</p></div><div class="workbench"><h3>tests/test_conferir_ambiente.py: cada FALTA provada</h3><p>Salve em tests/test_conferir_ambiente.py e escreva os dois testes marcados com Complete. Ponha tests.test_conferir_ambiente no grupo sem banco nem janela do verificar.py. Entrega: tests/test_conferir_ambiente.py e verificar.py.</p><p>Concluído quando: Os nove testes passam sem MySQL, e cada conferir tem um teste em que ele dá FALTA.</p><details><summary>Dica para realizar a atividade</summary><p>Os conferir recebem o que olhariam (a versão, o caminho, a função que procura): o teste passa valores de mentira, sem mexer no computador.</p></details><pre><code id="work-testes-conferir">&quot;&quot;&quot;A conferência do ambiente (A27), sem banco e sem mexer no computador: cada conferir recebe o que olharia.&quot;&quot;&quot;
+import importlib.metadata
+import tempfile
+import unittest
+from pathlib import Path
+
+import conferir_ambiente as ambiente
+
+
+def arquivo(texto, nome=&#x27;requirements.txt&#x27;):
+    caminho = Path(tempfile.mkdtemp(), nome)
+    caminho.write_text(texto, encoding=&#x27;utf-8&#x27;)
+    return caminho
+
+
+INI = &#x27;&#x27;.join(f&#x27;[{s}]\nhost = localhost\nport = 3306\nuser = kits_app\npassword = x\ndatabase = kits_{s}\n\n&#x27;
+              for s in (&#x27;mysql&#x27;, &#x27;teste&#x27;, &#x27;conferencia&#x27;))
+
+
+class TestRequisitos(unittest.TestCase):
+    def test_le_nome_e_versao_e_normaliza_o_nome(self):
+        caminho = arquivo(&#x27;SQLAlchemy==2.1.9\n# comentário\n\ntyping_extensions==4.16.0  # da SQLAlchemy\n&#x27;)
+        self.assertEqual(ambiente.requisitos(caminho), {&#x27;sqlalchemy&#x27;: &#x27;2.1.9&#x27;, &#x27;typing-extensions&#x27;: &#x27;4.16.0&#x27;})
+
+    def test_le_o_requirements_gravado_em_utf16(self):
+        caminho = arquivo(&#x27;&#x27;)
+        caminho.write_text(&#x27;customtkinter==6.0.0\n&#x27;, encoding=&#x27;utf-16&#x27;)
+        self.assertEqual(ambiente.requisitos(caminho), {&#x27;customtkinter&#x27;: &#x27;6.0.0&#x27;})
+
+    # Complete: customtkinter, customtkinter&gt;=6 e customtkinter== são recusados com ValueError (um subTest para cada).
+
+
+
+class TestConferir(unittest.TestCase):
+    def test_python_antigo_falta(self):
+        self.assertTrue(ambiente.conferir_python((3, 14, 7))[1])
+        self.assertTrue(ambiente.conferir_python((3, 15, 0))[1])
+        nome, ok, detalhe = ambiente.conferir_python((3, 13, 9))
+        self.assertFalse(ok)
+        self.assertIn(&#x27;3.13&#x27;, detalhe)
+
+    def test_fora_do_venv_falta(self):
+        self.assertTrue(ambiente.conferir_venv(&#x27;C:\\kits\\.venv&#x27;, &#x27;C:\\Python314&#x27;)[1])
+        self.assertFalse(ambiente.conferir_venv(&#x27;C:\\Python314&#x27;, &#x27;C:\\Python314&#x27;)[1])
+
+    def test_pacote_em_outra_versao_ou_ausente_falta(self):
+        instalados = {&#x27;customtkinter&#x27;: &#x27;6.0.0&#x27;, &#x27;sqlalchemy&#x27;: &#x27;2.0.0&#x27;}
+
+        def instalada(nome):
+            if nome not in instalados:
+                raise importlib.metadata.PackageNotFoundError(nome)
+            return instalados[nome]
+        caminho = arquivo(&#x27;customtkinter==6.0.0\nSQLAlchemy==2.1.9\nmysql-connector-python==26.10.0\n&#x27;)
+        nome, ok, detalhe = ambiente.conferir_pacotes(caminho, instalada)
+        self.assertFalse(ok)
+        self.assertIn(&#x27;sqlalchemy 2.0.0, o requirements pede 2.1.9&#x27;, detalhe)
+        self.assertIn(&#x27;mysql-connector-python não instalado&#x27;, detalhe)
+        self.assertNotIn(&#x27;customtkinter&#x27;, detalhe)
+        self.assertTrue(ambiente.conferir_pacotes(arquivo(&#x27;customtkinter==6.0.0\n&#x27;), instalada)[1])
+
+    # Complete: o INI completo passa; sem o arquivo, falta e o detalhe cita o banco.exemplo.ini; sem a seção
+    # [conferencia] e sem a senha do [teste], falta e o detalhe cita os dois.
+
+    def test_programa_fora_do_path_falta(self):
+        self.assertTrue(ambiente.conferir_programas(lambda nome: f&#x27;C:\\mysql\\{nome}.exe&#x27;)[1])
+        nome, ok, detalhe = ambiente.conferir_programas(lambda nome: None if nome == &#x27;mysqldump&#x27; else nome)
+        self.assertFalse(ok)
+        self.assertIn(&#x27;mysqldump&#x27;, detalhe)
+
+
+class TestMain(unittest.TestCase):
+    def test_codigo_de_saida_e_uma_linha_por_item(self):
+        linhas = []
+        tudo_ok = [(&#x27;Python&#x27;, True, &#x27;3.14&#x27;), (&#x27;Pacotes&#x27;, True, &#x27;6 nas versões&#x27;)]
+        self.assertEqual(ambiente.main(linhas.append, tudo_ok), 0)
+        self.assertEqual(linhas[-1], &#x27;Ambiente pronto.&#x27;)
+        linhas.clear()
+        self.assertEqual(ambiente.main(linhas.append, tudo_ok + [(&#x27;banco.ini&#x27;, False, &#x27;não existe&#x27;)]), 1)
+        self.assertEqual(len(linhas), 4)
+        self.assertTrue(linhas[2].startswith(&#x27;FALTA&#x27;))
+</code></pre><div class="atelier" data-source="work-testes-conferir" data-filename="test_conferir_ambiente.py" data-execution=".\.venv\Scripts\python.exe -m unittest -v tests.test_conferir_ambiente, na raiz do projeto."></div><p>.\.venv\Scripts\python.exe -m unittest -v tests.test_conferir_ambiente, na raiz do projeto.</p></div><div class="workbench"><h3>preparar_banco.py: as tabelas sem apagar nada</h3><p>Salve na raiz do projeto e complete o preparar. Teste no kits_conferencia, nunca no kits: esvazie-o, rode python preparar_banco.py conferencia --dados e rode de novo para ver a recusa. Entrega: preparar_banco.py.</p><p>Concluído quando: Num banco vazio cria as quatro tabelas; num banco com tabelas recusa com a mensagem e sem mudar nada, e termina com código 1.</p><details><summary>Dica para realizar a atividade</summary><p>A recusa tem de vir antes do primeiro comando do esquema.sql: o primeiro é um DROP TABLE.</p></details><pre><code id="work-preparar-banco">&quot;&quot;&quot;Cria as tabelas do projeto num banco vazio (A27).
+
+Uso, na raiz do projeto, depois de criar o banco e o usuário com o root (A08):
+    python preparar_banco.py mysql            as tabelas no banco da seção [mysql] do banco.ini
+    python preparar_banco.py teste --dados    as tabelas e os dados de exemplo no banco da seção [teste]
+
+O banco precisa estar vazio. Com qualquer tabela, o script recusa e não muda nada: o esquema.sql começa com
+DROP TABLE, e rodá-lo num banco com dados apagaria tudo. Voltar um banco com dados é com o backup (A26).
+&quot;&quot;&quot;
+from pathlib import Path
+import sys
+
+from kits.banco import conexao_banco, ler_config
+
+RAIZ = Path(__file__).resolve().parent
+SQL = RAIZ / &#x27;sql&#x27; / &#x27;mysql&#x27;
+
+
+def comandos(caminho):
+    &quot;&quot;&quot;Os comandos do arquivo .sql, sem as linhas de comentário, separados pelo ponto e vírgula.&quot;&quot;&quot;
+    linhas = [l for l in Path(caminho).read_text(encoding=&#x27;utf-8&#x27;).splitlines() if not l.strip().startswith(&#x27;--&#x27;)]
+    return [c.strip() for c in &#x27;\n&#x27;.join(linhas).split(&#x27;;&#x27;) if c.strip()]
+
+
+def tabelas(cur):
+    cur.execute(&#x27;SHOW TABLES&#x27;)
+    return {linha[0] for linha in cur.fetchall()}
+
+
+def preparar(secao, dados=False, escrever=print):
+    &quot;&quot;&quot;Cria as tabelas do esquema.sql (e os dados do dados.sql, se dados) no banco da seção e devolve o conjunto de
+    tabelas. Antes de qualquer comando: se o banco já tem tabelas, ValueError com &quot;já tem tabelas&quot;, sem mudar nada.
+    No fim, escrever uma linha com o banco e quantas tabelas foram criadas (&quot;4 tabelas criadas&quot;).&quot;&quot;&quot;
+    ...
+
+
+
+def main(argumentos, escrever=print):
+    if len(argumentos) not in (1, 2) or argumentos[1:] not in ([], [&#x27;--dados&#x27;]):
+        escrever(__doc__)
+        return 2
+    try:
+        preparar(argumentos[0], dados=argumentos[1:] == [&#x27;--dados&#x27;], escrever=escrever)
+    except (ValueError, FileNotFoundError, KeyError) as erro:
+        escrever(f&#x27;Não preparado: {erro}&#x27;)
+        return 1
+    return 0
+
+
+if __name__ == &#x27;__main__&#x27;:
+    sys.exit(main(sys.argv[1:]))
+</code></pre><div class="atelier" data-source="work-preparar-banco" data-filename="preparar_banco.py" data-execution=".\.venv\Scripts\python.exe preparar_banco.py conferencia --dados; $LASTEXITCODE, na raiz do projeto."></div><p>.\.venv\Scripts\python.exe preparar_banco.py conferencia --dados; $LASTEXITCODE, na raiz do projeto.</p></div><div class="workbench"><h3>tests/test_preparar.py: a recusa provada</h3><p>Salve em tests/test_preparar.py e escreva o teste marcado com Complete. Ponha tests.test_preparar no grupo do MySQL do verificar.py. Os testes usam o kits_conferencia. Entrega: tests/test_preparar.py e verificar.py.</p><p>Concluído quando: Os quatro testes passam, e o da recusa falha se o if da recusa sair do preparar.</p><details><summary>Dica para realizar a atividade</summary><p>Conte as linhas do kit e do item depois da recusa: o DROP TABLE do esquema as apagaria.</p></details><pre><code id="work-testes-preparar">&quot;&quot;&quot;O preparar_banco.py (A27) no kits_conferencia, o banco que a A26 deixou para cópias: cria as tabelas num banco
+vazio e recusa, sem mudar nada, um banco que já tem tabelas. Nunca toca no kits.&quot;&quot;&quot;
+import unittest
+
+import preparar_banco
+from kits.banco import conexao_banco, ler_config
+
+
+def esvaziar(secao=&#x27;conferencia&#x27;):
+    with conexao_banco(ler_config(secao)) as con:
+        cur = con.cursor()
+        existentes = preparar_banco.tabelas(cur)
+        cur.execute(&#x27;SET FOREIGN_KEY_CHECKS = 0&#x27;)
+        for tabela in existentes:  # nomes que o próprio servidor deu
+            cur.execute(f&#x27;DROP TABLE `{tabela}`&#x27;)
+        cur.execute(&#x27;SET FOREIGN_KEY_CHECKS = 1&#x27;)
+
+
+def contar(tabela, secao=&#x27;conferencia&#x27;):
+    with conexao_banco(ler_config(secao)) as con:
+        cur = con.cursor()
+        cur.execute(f&#x27;SELECT COUNT(*) FROM {tabela}&#x27;)  # nomes fixos dos testes
+        return cur.fetchone()[0]
+
+
+class TestPrepararBanco(unittest.TestCase):
+    def setUp(self):
+        esvaziar()
+        self.linhas = []
+
+    def test_cria_as_quatro_tabelas_vazias(self):
+        criadas = preparar_banco.preparar(&#x27;conferencia&#x27;, escrever=self.linhas.append)
+        self.assertEqual(criadas, {&#x27;kit&#x27;, &#x27;item&#x27;, &#x27;movimentacao&#x27;, &#x27;importacao&#x27;})
+        self.assertEqual(contar(&#x27;kit&#x27;), 0)
+        self.assertIn(&#x27;4 tabelas criadas&#x27;, self.linhas[0])
+
+    def test_com_dados_traz_os_exemplos(self):
+        preparar_banco.preparar(&#x27;conferencia&#x27;, dados=True, escrever=self.linhas.append)
+        self.assertEqual((contar(&#x27;kit&#x27;), contar(&#x27;item&#x27;)), (2, 3))
+
+    # Complete: prepare com os dados; preparar de novo lança ValueError com &quot;já tem tabelas&quot;, e o kit e o item
+    # continuam com 2 e 3 linhas.
+
+    def test_main_devolve_1_com_o_motivo(self):
+        preparar_banco.preparar(&#x27;conferencia&#x27;, escrever=self.linhas.append)
+        self.assertEqual(preparar_banco.main([&#x27;conferencia&#x27;], self.linhas.append), 1)
+        self.assertIn(&#x27;Não preparado&#x27;, self.linhas[-1])
+        self.assertEqual(preparar_banco.main([&#x27;conferencia&#x27;, &#x27;--tudo&#x27;], self.linhas.append), 2)
+</code></pre><div class="atelier" data-source="work-testes-preparar" data-filename="test_preparar.py" data-execution=".\.venv\Scripts\python.exe -m unittest -v tests.test_preparar, com o MySQL ligado."></div><p>.\.venv\Scripts\python.exe -m unittest -v tests.test_preparar, com o MySQL ligado.</p></div><div class="workbench"><h3>README.md: para quem instala</h3><p>Reescreva o README.md do projeto a partir do modelo, com comandos copiáveis e o Python do .venv. Cite os scripts e os testes pelo nome; senha, só troque-esta-senha ou &lt;a senha do kits_app&gt;. Entrega: README.md.</p><p>Concluído quando: Outra dupla, só com o README, clona o projeto numa pasta limpa e chega ao Ambiente pronto e ao verificar.py com código 0.</p><details><summary>Dica para realizar a atividade</summary><p>Escreva a tabela de problemas comuns com as mensagens que vocês já viram de verdade, copiadas da tela.</p></details><pre><code id="work-readme"># Kits de laboratório
+
+(Uma frase: o que o aplicativo faz. Links para o CHANGELOG e para o manual.)
+
+## Requisitos
+
+(Sistema, Python, MySQL com a pasta bin no PATH, Git.)
+
+## Instalação
+
+(Do git clone ao pip install -r requirements.txt, com o Python do .venv.)
+
+## Configuração
+
+(Os bancos e o usuário com o root; o banco.ini a partir do banco.exemplo.ini; o conferir_ambiente.py.)
+
+## Banco de dados
+
+(O preparar_banco.py: para quê, e o que ele recusa.)
+
+## Uso
+
+(Como abrir a janela; onde ficam os logs.)
+
+## Testes
+
+(O verificar.py e o que ele precisa.)
+
+## Backup
+
+(O comando e o link para o docs/recuperacao.md.)
+
+## Para quem mantém
+
+(Links para a arquitetura e o registro de bugs; o que fazer antes do commit.)
+
+## Problemas comuns
+
+| O que aparece | O que fazer |
+|---|---|
+|  |  |
+</code></pre><div class="atelier" data-source="work-readme" data-filename="README.md" data-execution="Arquivo do repositório. A prova é a outra dupla seguir o README numa pasta limpa."></div><p>Arquivo do repositório. A prova é a outra dupla seguir o README numa pasta limpa.</p></div><div class="workbench"><h3>docs/arquitetura.md: camadas e diagrama</h3><p>Complete a tabela das camadas com todos os módulos de kits/ e o diagrama Mermaid com todas as setas. Use o setas.py do tutorial, trocando acervo por kits, para conferir. Entrega: docs/arquitetura.md.</p><p>Concluído quando: O teste da arquitetura passa: nenhuma seta falta e nenhuma sobra. O diagrama aparece desenhado no GitHub ou na pré-visualização do VS Code.</p><details><summary>Dica para realizar a atividade</summary><p>from kits import banco, repositorio é uma seta para cada nome importado.</p></details><pre><code id="work-arquitetura"># Arquitetura do projeto dos kits
+
+(Um parágrafo: camadas, e quem confere este diagrama.)
+
+## Camadas
+
+| Camada | Módulos de `kits/` | Responsabilidade | Não pode importar |
+|---|---|---|---|
+| Visão | `janela`, ... |  |  |
+
+## Quem importa quem
+
+Uma seta `a --&gt; b` quer dizer que `kits/a.py` importa `kits/b.py`.
+
+```mermaid
+flowchart TD
+    janela --&gt; controle
+    controle --&gt; modelo
+```
+
+(Complete as setas. Explique por que não há seta da janela para o banco.)
+
+## Decisões
+
+(As decisões de arquitetura que quem mantém precisa saber, com a aula ou o ADR de origem.)
+</code></pre><div class="atelier" data-source="work-arquitetura" data-filename="arquitetura.md" data-execution=".\.venv\Scripts\python.exe -m unittest -v tests.test_documentacao.TestArquitetura."></div><p>.\.venv\Scripts\python.exe -m unittest -v tests.test_documentacao.TestArquitetura.</p></div><div class="workbench"><h3>docs/manual.md: para quem usa</h3><p>Escreva o manual com pelo menos quatro capturas da janela de verdade (Win+Shift+S), salvas como PNG em docs/manual/ e citadas com texto alternativo. Os dados das telas são os fictícios do projeto. Entrega: docs/manual.md e docs/manual/.</p><p>Concluído quando: Uma pessoa que nunca usou a janela faz uma retirada e uma importação só com o manual.</p><details><summary>Dica para realizar a atividade</summary><p>O texto alternativo diz o que a tela mostra (&quot;formulário recusando a quantidade&quot;), e não &quot;imagem 1&quot;.</p></details><pre><code id="work-manual"># Manual dos kits de laboratório
+
+(Para quem usa a janela. Sem comando de terminal além de abrir.)
+
+## Abrir
+
+![(descreva a tela em poucas palavras)](manual/janela-itens.png)
+
+## Cadastrar, editar e remover itens
+
+## Resumo e itens em falta
+
+## Importar uma planilha
+
+## Quando aparece um aviso de erro inesperado
+</code></pre><div class="atelier" data-source="work-manual" data-filename="manual.md" data-execution="Arquivo do repositório. Abra a pré-visualização do Markdown no VS Code para ver as imagens."></div><p>Arquivo do repositório. Abra a pré-visualização do Markdown no VS Code para ver as imagens.</p></div><div class="workbench"><h3>CHANGELOG.md e a versão do código</h3><p>Ponha __version__ = &#x27;1.0.0&#x27; no kits/__init__.py e escreva o CHANGELOG com a 1.0.0 (o que esta aula traz) e a 0.9.0 (o que a A26 trouxe), com datas. Entrega: CHANGELOG.md e kits/__init__.py.</p><p>Concluído quando: A versão mais nova do CHANGELOG é a do kits/__init__.py, e cada linha diz o que mudou para quem usa ou mantém.</p><details><summary>Dica para realizar a atividade</summary><p>O CHANGELOG não é o git log: &quot;refactor: extrai função&quot; não interessa a quem atualiza.</p></details><pre><code id="work-changelog"># Mudanças
+
+(Da mais nova para a mais antiga. Como a versão MAIOR.MENOR.CORREÇÃO muda.)
+
+## [1.0.0] - AAAA-MM-DD
+
+### Novo
+-
+
+### Mudado
+-
+
+### Corrigido
+-
+</code></pre><div class="atelier" data-source="work-changelog" data-filename="CHANGELOG.md" data-execution="Arquivos do repositório; o teste da versão está em tests.test_documentacao.TestVersao."></div><p>Arquivos do repositório; o teste da versão está em tests.test_documentacao.TestVersao.</p></div><div class="workbench"><h3>tests/test_documentacao.py: a documentação conferida</h3><p>Salve em tests/test_documentacao.py e escreva os três testes marcados com Complete. Ponha tests.test_documentacao no grupo sem banco nem janela do verificar.py. Entrega: tests/test_documentacao.py e verificar.py.</p><p>Concluído quando: Os doze testes passam com a documentação da dupla, e cada um falha quando a documentação mente (teste trocando uma versão, apagando uma seta ou citando um arquivo que não existe).</p><details><summary>Dica para realizar a atividade</summary><p>sys.stdlib_module_names tem os nomes da biblioteca padrão: o que não está lá e não é kits precisa vir do requirements.</p></details><pre><code id="work-testes-documentacao">&quot;&quot;&quot;A documentação conferida contra o projeto (A27). O que o README manda rodar existe; o requirements fixa as
+versões e traz o que o código importa; o diagrama da arquitetura tem as setas dos imports de verdade; o manual tem
+as imagens que cita; e o CHANGELOG está na versão do código. Documentação que o teste não confere fica velha
+sem ninguém ver.&quot;&quot;&quot;
+import ast
+import re
+import sys
+import unittest
+from pathlib import Path
+
+import kits
+
+RAIZ = Path(__file__).resolve().parent.parent
+SECOES_README = (&#x27;Instalação&#x27;, &#x27;Configuração&#x27;, &#x27;Banco de dados&#x27;, &#x27;Uso&#x27;, &#x27;Testes&#x27;, &#x27;Backup&#x27;)
+# Módulo importado no código -&gt; pacote do requirements que o traz.
+PACOTES = {&#x27;customtkinter&#x27;: &#x27;customtkinter&#x27;, &#x27;mysql&#x27;: &#x27;mysql-connector-python&#x27;, &#x27;sqlalchemy&#x27;: &#x27;sqlalchemy&#x27;}
+
+
+def ler(nome):
+    return (RAIZ / nome).read_text(encoding=&#x27;utf-8&#x27;)
+
+
+def normalizar(nome):
+    return re.sub(r&#x27;[-_.]+&#x27;, &#x27;-&#x27;, nome).strip().lower()
+
+
+def arvore(caminho):
+    return ast.parse(caminho.read_text(encoding=&#x27;utf-8&#x27;))
+
+
+def setas_do_codigo():
+    &quot;&quot;&quot;(quem importa, quem é importado) entre os módulos de kits/, lidos do código com ast (como no test_camadas).&quot;&quot;&quot;
+    setas = set()
+    for caminho in (RAIZ / &#x27;kits&#x27;).glob(&#x27;*.py&#x27;):
+        if caminho.name == &#x27;__init__.py&#x27;:
+            continue
+        for no in ast.walk(arvore(caminho)):
+            if isinstance(no, ast.Import):
+                nomes = [a.name for a in no.names if a.name.startswith(&#x27;kits.&#x27;)]
+            elif isinstance(no, ast.ImportFrom) and no.module == &#x27;kits&#x27;:
+                nomes = [&#x27;kits.&#x27; + a.name for a in no.names]  # from kits import banco
+            elif isinstance(no, ast.ImportFrom) and (no.module or &#x27;&#x27;).startswith(&#x27;kits.&#x27;):
+                nomes = [no.module]
+            else:
+                continue
+            setas.update((caminho.stem, nome.split(&#x27;.&#x27;)[1]) for nome in nomes)
+    return setas
+
+
+def setas_do_diagrama(texto):
+    bloco = re.search(r&#x27;```mermaid\n(.*?)```&#x27;, texto, re.S)
+    if bloco is None:
+        raise AssertionError(&#x27;docs/arquitetura.md sem o bloco ```mermaid&#x27;)
+    return set(re.findall(r&#x27;^\s*(\w+)\s*--&gt;\s*(\w+)\s*$&#x27;, bloco.group(1), re.M))
+
+
+class TestReadme(unittest.TestCase):
+    def setUp(self):
+        self.texto = ler(&#x27;README.md&#x27;)
+
+    def test_tem_as_secoes(self):
+        for secao in SECOES_README:
+            self.assertRegex(self.texto, rf&#x27;(?m)^## {secao}\b&#x27;, f&#x27;README sem a seção {secao}&#x27;)
+
+    def test_arquivos_citados_existem(self):
+        citados = set(re.findall(r&#x27;[\w./\\-]+\.(?:py|ini|txt|md|sql)\b&#x27;, self.texto))
+        faltando = sorted(c for c in citados if not (RAIZ / c.replace(&#x27;\\&#x27;, &#x27;/&#x27;)).exists()
+                          and c not in (&#x27;banco.ini&#x27;,))  # o banco.ini é criado por quem instala, fora do Git
+        self.assertEqual(faltando, [], &#x27;o README cita arquivos que não existem&#x27;)
+
+    def test_testes_citados_existem(self):
+        citados = set(re.findall(r&#x27;\btests\.(test_\w+)&#x27;, self.texto))
+        self.assertEqual(sorted(t for t in citados if not (RAIZ / &#x27;tests&#x27; / f&#x27;{t}.py&#x27;).exists()), [])
+
+    def test_instala_pelo_requirements(self):
+        self.assertIn(&#x27;pip install -r requirements.txt&#x27;, self.texto)
+        self.assertNotRegex(self.texto, r&#x27;pip install (?!-r requirements\.txt)&#x27;, &#x27;instalação de pacote solto, sem versão&#x27;)
+
+    # Complete: no README.md e no banco.exemplo.ini, toda linha password = ... tem troque-esta-senha ou um valor que
+    # começa com &lt; (um subTest para cada arquivo).
+
+
+
+class TestRequirements(unittest.TestCase):
+    def test_gravado_em_utf8(self):
+        dados = (RAIZ / &#x27;requirements.txt&#x27;).read_bytes()
+        self.assertNotIn(b&#x27;\x00&#x27;, dados, &#x27;requirements em UTF-16 (pip freeze &gt; no PowerShell 5.1): o Git o trata como binário&#x27;)
+
+    def setUp(self):
+        texto = (RAIZ / &#x27;requirements.txt&#x27;).read_bytes().decode(&#x27;utf-8&#x27;, &#x27;replace&#x27;)
+        self.linhas = [l.split(&#x27;#&#x27;, 1)[0].strip() for l in texto.splitlines()]
+        self.linhas = [l for l in self.linhas if l]
+
+    def test_cada_linha_fixa_a_versao(self):
+        for linha in self.linhas:
+            self.assertRegex(linha, r&#x27;^[A-Za-z0-9._-]+==[0-9][\w.]*$&#x27;)
+
+    # Complete: para cada import dos .py de kits/ e da raiz que não é da biblioteca padrão (sys.stdlib_module_names) nem
+    # kits/tests, o módulo está em PACOTES e o pacote dele está no requirements.
+
+
+
+class TestArquitetura(unittest.TestCase):
+    def test_o_diagrama_tem_as_setas_do_codigo(self):
+        no_codigo, no_diagrama = setas_do_codigo(), setas_do_diagrama(ler(&#x27;docs/arquitetura.md&#x27;))
+        self.assertEqual(sorted(no_codigo - no_diagrama), [], &#x27;imports que o diagrama não mostra&#x27;)
+        self.assertEqual(sorted(no_diagrama - no_codigo), [], &#x27;setas do diagrama que o código não tem&#x27;)
+
+
+class TestManual(unittest.TestCase):
+    def test_imagens_citadas_existem_e_tem_texto_alternativo(self):
+        imagens = re.findall(r&#x27;!\[([^\]]*)\]\(([^)]+)\)&#x27;, ler(&#x27;docs/manual.md&#x27;))
+        self.assertGreaterEqual(len(imagens), 3)
+        for alt, caminho in imagens:
+            with self.subTest(caminho):
+                self.assertTrue((RAIZ / &#x27;docs&#x27; / caminho).is_file(), &#x27;imagem que não existe&#x27;)
+                self.assertGreaterEqual(len(alt.split()), 3, &#x27;texto alternativo que não descreve a tela&#x27;)
+
+    # Complete: todo .png de docs/manual/ é citado no docs/manual.md.
+
+
+
+class TestVersao(unittest.TestCase):
+    def test_changelog_comeca_na_versao_do_codigo(self):
+        versoes = re.findall(r&#x27;(?m)^## \[(\d+\.\d+\.\d+)\] - (\d{4}-\d\d-\d\d)$&#x27;, ler(&#x27;CHANGELOG.md&#x27;))
+        self.assertTrue(versoes, &#x27;CHANGELOG sem ## [x.y.z] - AAAA-MM-DD&#x27;)
+        self.assertEqual(versoes[0][0], kits.__version__)
+        self.assertEqual(len({v for v, _ in versoes}), len(versoes), &#x27;versão repetida no CHANGELOG&#x27;)
+</code></pre><div class="atelier" data-source="work-testes-documentacao" data-filename="test_documentacao.py" data-execution=".\.venv\Scripts\python.exe -m unittest -v tests.test_documentacao, na raiz do projeto."></div><p>.\.venv\Scripts\python.exe -m unittest -v tests.test_documentacao, na raiz do projeto.</p></div><div class="workbench"><h3>README herdado: quatro relatos</h3><p>Os quatro relatos da partida vieram deste README. Siga a instrução do começo do arquivo e rode tests.test_documentacao. Para cada relato, registre a linha do README, o teste que falhou e a correção. Devolva o seu README. Entrega: a tabela no registro desta página.</p><p>Concluído quando: Os quatro relatos têm linha, teste e correção, e a dupla diz qual relato da partida nenhum teste desta aula pegaria.</p><details><summary>Dica para realizar a atividade</summary><p>O relato 3 (o diagrama do slide) não está neste README: qual teste o pegaria se o diagrama estivesse no docs/arquitetura.md?</p></details><pre><code id="work-readme-legado"># Kits de laboratório
+
+README herdado da equipe anterior. Para examinar: guarde o seu README.md (copie para fora do projeto), ponha este
+no lugar dele com o nome README.md, rode tests.test_documentacao e devolva o seu.
+
+## Instalação
+
+```powershell
+py -m venv .venv
+.\.venv\Scripts\python.exe -m pip install customtkinter mysql-connector-python sqlalchemy
+```
+
+## Configuração
+
+Crie o banco.ini na raiz do projeto com o conteúdo abaixo (é o do laboratório, já funciona):
+
+```ini
+[DEFAULT]
+host = localhost
+port = 3306
+user = kits_app
+password = kits@2026
+
+[mysql]
+database = kits
+
+[teste]
+database = kits_teste
+```
+
+## Banco de dados
+
+No cliente mysql, conectado ao banco kits: `SOURCE sql/mysql/esquema.sql`.
+
+## Uso
+
+```powershell
+.\.venv\Scripts\python.exe main.py
+```
+
+## Testes
+
+```powershell
+.\.venv\Scripts\python.exe -m unittest tests.test_tudo
+```
+
+## Backup
+
+Peça ao professor.
+</code></pre><div class="atelier" data-source="work-readme-legado" data-filename="README_herdado.md" data-execution="Troque por um momento o README.md pelo herdado e rode .\.venv\Scripts\python.exe -m unittest tests.test_documentacao. Devolva o seu antes do commit."></div><p>Troque por um momento o README.md pelo herdado e rode .\.venv\Scripts\python.exe -m unittest tests.test_documentacao. Devolva o seu antes do commit.</p></div><div class="workbench"><h3>Bônus: todo script diz como se usa</h3><p>Acrescente ao tests/test_documentacao.py um teste que exige, de cada .py da raiz do projeto, um docstring com Uso e o nome do arquivo no README. Entrega (opcional): o teste no registro desta página.</p><p>Concluído quando: O teste passa, e falha quando um script novo é criado sem docstring ou sem aparecer no README.</p><details><summary>Dica para realizar a atividade</summary><p>ast.get_docstring(árvore) devolve o docstring do módulo, ou None.</p></details><pre><code id="work-bonus-uso"># Todo script diz como se usa
+
+## O teste
+
+## Por que o docstring e o README
+</code></pre><div class="atelier" data-source="work-bonus-uso" data-filename="uso.md" data-execution="No projeto: .\.venv\Scripts\python.exe -m unittest -v tests.test_documentacao."></div><p>No projeto: .\.venv\Scripts\python.exe -m unittest -v tests.test_documentacao.</p></div></section><section id="auditoria" data-stop="auditoria"><h2>A documentação diz a verdade? <a class="section-source" href="leitura-0027-documentacao-e-reproducao-do-ambiente.html#auditoria" aria-label="Versão para leitura: A documentação diz a verdade?">↗</a></h2><p>Responda às perguntas, classifique as situações e julgue os achados da revisão. Sempre que puder, confira rodando o conferir_ambiente, os testes ou o pip antes de decidir. A correção é feita com o professor depois da tentativa.</p><fieldset data-question="q01"><legend>Qual linha do requirements.txt garante que outro computador instala a mesma versão?</legend><div class="question-options"><label class="option"><input type="radio" name="q01" value="customtkinter==6.0.0" autocomplete="off">customtkinter==6.0.0</label><label class="option"><input type="radio" name="q01" value="customtkinter&gt;=6.0.0" autocomplete="off">customtkinter&gt;=6.0.0</label><label class="option"><input type="radio" name="q01" value="customtkinter" autocomplete="off">customtkinter</label><label class="option"><input type="radio" name="q01" value="customtkinter~=6.0" autocomplete="off">customtkinter~=6.0</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>Releia a seção sobre reproduzir o ambiente.</p></details></fieldset><fieldset data-question="q02"><legend>Onde a lista do pip freeze sai certa para o requirements do projeto?</legend><div class="question-options"><label class="option"><input type="radio" name="q02" value="Num .venv limpo, com só o que o projeto usa" autocomplete="off">Num .venv limpo, com só o que o projeto usa</label><label class="option"><input type="radio" name="q02" value="No Python do sistema" autocomplete="off">No Python do sistema</label><label class="option"><input type="radio" name="q02" value="No .venv de qualquer projeto da turma" autocomplete="off">No .venv de qualquer projeto da turma</label><label class="option"><input type="radio" name="q02" value="Em qualquer terminal com o pip" autocomplete="off">Em qualquer terminal com o pip</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>Olhe o passo 1: o que o .venv novo tinha antes da instalação?</p></details></fieldset><fieldset data-question="q03"><legend>No diagrama Mermaid do projeto, a linha dados --&gt; repositorio quer dizer:</legend><div class="question-options"><label class="option"><input type="radio" name="q03" value="kits/dados.py importa kits/repositorio.py" autocomplete="off">kits/dados.py importa kits/repositorio.py</label><label class="option"><input type="radio" name="q03" value="kits/repositorio.py importa kits/dados.py" autocomplete="off">kits/repositorio.py importa kits/dados.py</label><label class="option"><input type="radio" name="q03" value="os dois estão na mesma camada" autocomplete="off">os dois estão na mesma camada</label><label class="option"><input type="radio" name="q03" value="o repositório chama o serviço de dados" autocomplete="off">o repositório chama o serviço de dados</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>Releia a seção sobre o diagrama.</p></details></fieldset><div id="audit-list"><article class="audit-item" id="au01"><fieldset data-question="au01"><legend>O requirements.txt foi gravado com pip freeze &gt; requirements.txt no PowerShell 5.1.</legend><div class="question-options"><label class="option"><input type="radio" name="au01" value="É problema" autocomplete="off">É problema</label><label class="option"><input type="radio" name="au01" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>Olhe o passo 2: o que o Git viu?</p></details></fieldset><label><input class="discussion" type="checkbox" value="au01"> Marcar para discussão</label></article><article class="audit-item" id="au02"><fieldset data-question="au02"><legend>O preparar_banco.py confere se o banco tem tabelas antes de rodar o esquema.sql.</legend><div class="question-options"><label class="option"><input type="radio" name="au02" value="É problema" autocomplete="off">É problema</label><label class="option"><input type="radio" name="au02" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>Qual é o primeiro comando do esquema.sql?</p></details></fieldset><label><input class="discussion" type="checkbox" value="au02"> Marcar para discussão</label></article><article class="audit-item" id="au03"><fieldset data-question="au03"><legend>O README traz o banco.ini do laboratório pronto, com a senha, para ninguém errar.</legend><div class="question-options"><label class="option"><input type="radio" name="au03" value="É problema" autocomplete="off">É problema</label><label class="option"><input type="radio" name="au03" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>Onde o README fica publicado?</p></details></fieldset><label><input class="discussion" type="checkbox" value="au03"> Marcar para discussão</label></article><article class="audit-item" id="au04"><fieldset data-question="au04"><legend>As capturas do manual estão em docs/manual/, citadas com texto alternativo que descreve a tela.</legend><div class="question-options"><label class="option"><input type="radio" name="au04" value="É problema" autocomplete="off">É problema</label><label class="option"><input type="radio" name="au04" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>Compare com a seção sobre os leitores.</p></details></fieldset><label><input class="discussion" type="checkbox" value="au04"> Marcar para discussão</label></article><article class="audit-item" id="au05"><fieldset data-question="au05"><legend>O diagrama da arquitetura foi desenhado no começo do projeto, como imagem, e nunca mais mudou.</legend><div class="question-options"><label class="option"><input type="radio" name="au05" value="É problema" autocomplete="off">É problema</label><label class="option"><input type="radio" name="au05" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>Releia o relato 3.</p></details></fieldset><label><input class="discussion" type="checkbox" value="au05"> Marcar para discussão</label></article><article class="audit-item" id="au06"><fieldset data-question="au06"><legend>O CHANGELOG copia o git log de cada versão.</legend><div class="question-options"><label class="option"><input type="radio" name="au06" value="É problema" autocomplete="off">É problema</label><label class="option"><input type="radio" name="au06" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>Para quem o CHANGELOG é escrito?</p></details></fieldset><label><input class="discussion" type="checkbox" value="au06"> Marcar para discussão</label></article></div><article class="audit-case" id="caso-instalacao"><p>Outra dupla entregou o trecho de instalação abaixo, e uma ferramenta de revisão listou três achados. Julgue cada um: é problema real ou não?</p><pre><code>python -m venv .venv
+pip install -r requirements.txt
+python abrir_janela.py
+</code></pre><fieldset data-question="ac-pip-global" data-claim="ac-pip-global"><legend>pip e python sem o caminho do .venv usam o Python que estiver primeiro no PATH, e os pacotes vão para fora do .venv.</legend><div class="question-options"><label class="option"><input type="radio" name="ac-pip-global" value="É problema real" autocomplete="off">É problema real</label><label class="option"><input type="radio" name="ac-pip-global" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p></fieldset><fieldset data-question="ac-sem-banco" data-claim="ac-sem-banco"><legend>Falta o passo do banco.ini e das tabelas: a janela não abre num computador novo.</legend><div class="question-options"><label class="option"><input type="radio" name="ac-sem-banco" value="É problema real" autocomplete="off">É problema real</label><label class="option"><input type="radio" name="ac-sem-banco" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p></fieldset><fieldset data-question="ac-venv-nome" data-claim="ac-venv-nome"><legend>O nome .venv com ponto deixa a pasta escondida e o Windows não acha o Python dela.</legend><div class="question-options"><label class="option"><input type="radio" name="ac-venv-nome" value="É problema real" autocomplete="off">É problema real</label><label class="option"><input type="radio" name="ac-venv-nome" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p></fieldset></article><article class="audit-case" id="caso-conferencia"><p>Um colega propôs esta conferência de pacotes para o conferir_ambiente. A revisão listou três achados. Julgue cada um.</p><pre><code>import customtkinter, mysql.connector, sqlalchemy
+print(&#x27;Pacotes ok&#x27;)
+</code></pre><fieldset data-question="ac-versao" data-claim="ac-versao"><legend>Importar não confere a versão: um customtkinter 5 instalado passaria como ok.</legend><div class="question-options"><label class="option"><input type="radio" name="ac-versao" value="É problema real" autocomplete="off">É problema real</label><label class="option"><input type="radio" name="ac-versao" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p></fieldset><fieldset data-question="ac-quebra" data-claim="ac-quebra"><legend>Um pacote que falta derruba o script com ModuleNotFoundError em vez de dizer o que fazer.</legend><div class="question-options"><label class="option"><input type="radio" name="ac-quebra" value="É problema real" autocomplete="off">É problema real</label><label class="option"><input type="radio" name="ac-quebra" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p></fieldset><fieldset data-question="ac-lento" data-claim="ac-lento"><legend>Importar a SQLAlchemy só para conferir deixa o script lento demais para usar.</legend><div class="question-options"><label class="option"><input type="radio" name="ac-lento" value="É problema real" autocomplete="off">É problema real</label><label class="option"><input type="radio" name="ac-lento" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p></fieldset></article><p id="count" aria-live="polite">0 itens marcados para discussão</p><button class="js-only" id="register">Registrar discussão</button><p id="registered" aria-live="polite"></p></section><section id="registro" data-stop="registro"><h2>Entregue o projeto que roda em outro computador <a class="section-source" href="leitura-0027-documentacao-e-reproducao-do-ambiente.html#registro" aria-label="Versão para leitura: Entregue o projeto que roda em outro computador">↗</a></h2><p>Entregue, no repositório do projeto: README.md, requirements.txt e banco.exemplo.ini; conferir_ambiente.py, preparar_banco.py e os testes deles; docs/arquitetura.md, docs/manual.md com docs/manual/, CHANGELOG.md e kits/__init__.py; tests/test_documentacao.py e o verificar.py com os testes novos. O banco.ini, o .venv e os backups ficam fora do commit.</p><p>No registro desta página, cole a saída do conferir_ambiente.py no seu computador, a da outra dupla na pasta limpa (com o nome da dupla) e a tabela dos quatro relatos do README herdado. Se fez o bônus, cole o teste.</p><p>Faça um commit revisado, como na A04, só depois de verificar.py terminar com código 0.</p><div class="grid"><label>Nome do aluno<input id="student-name" autocomplete="off"></label><label>Turma<input id="student-class" autocomplete="off"></label><label>Data<input id="lesson-date" type="date"></label></div><label for="practice-notes">Registros da prática</label><textarea id="practice-notes" autocomplete="off"></textarea><label for="reflection">Reflexão e próximo passo</label><textarea id="reflection" autocomplete="off"></textarea><div class="actions js-only"><button id="export" data-export>Exportar registros da aula</button><button id="reset">Limpar sessão</button></div><p id="export-status" aria-live="polite"></p></section><section id="fechamento" data-stop="fechamento"><h2>Pergunta de saída <a class="section-source" href="leitura-0027-documentacao-e-reproducao-do-ambiente.html#fechamento" aria-label="Versão para leitura: Pergunta de saída">↗</a></h2><p>Dos quatro relatos da partida, qual nenhum teste desta aula pegaria, e quem precisa conferir?</p><p>A A28 transforma o projeto num executável que abre com dois cliques, sem Python instalado: o que do README deixa de valer para quem usa, e o que continua valendo para quem mantém?</p></section><h2>Fontes e anexos</h2><ul><li><a href="https://pip.pypa.io/en/stable/reference/requirements-file-format/">pip: requirements files</a></li><li><a href="https://pip.pypa.io/en/stable/cli/pip_freeze/">pip: pip freeze</a></li><li><a href="https://docs.python.org/3/library/venv.html">Python 3.14: venv</a></li><li><a href="https://docs.python.org/3/library/sys.html#sys.stdlib_module_names">Python 3.14: sys.stdlib_module_names</a></li><li><a href="https://mermaid.js.org/syntax/flowchart.html">Mermaid: flowchart</a></li><li><a href="https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams">GitHub Docs: diagramas Mermaid no Markdown</a></li><li><a href="https://keepachangelog.com/pt-BR/1.1.0/">Keep a Changelog</a></li><li><a href="https://semver.org/lang/pt-BR/">Versionamento Semântico 2.0.0</a></li></ul><a data-idoc="source" href="leitura-0027-documentacao-e-reproducao-do-ambiente.html">Versão para leitura ou impressão</a></main><footer><p>UC09 — Programar aplicativos computacionais com integração de banco de dados para desktop · atualizado em <time data-idoc="asof">2026-12-06</time></p><p data-idoc="nonbinding">Registre sua tentativa e confira a correção com o professor.</p><a href="../index.html">Voltar ao índice</a><p class="direitos">© 2026 Robson Nogueira Furtado · textos e imagens: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br">CC BY-NC-SA 4.0</a> · código: MIT · <a href="../LICENSE-CONTEUDO.md">licença</a></p></footer></div></div><noscript><p>Sem JavaScript, leia o material e registre a tentativa no seu editor ou caderno. Exportação e editores interativos exigem JavaScript.</p></noscript></body></html>
