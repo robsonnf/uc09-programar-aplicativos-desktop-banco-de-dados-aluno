@@ -1,0 +1,436 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A28 · Executável, recursos e banco gravável</title><script src="../assets/tema.js"></script><link rel="stylesheet" href="../assets/course.css"><link rel="stylesheet" href="../assets/atelier.css"><link rel="stylesheet" href="../assets/theme.css"></head><body class="lesson" data-lesson="A28" data-course="uc09-programar-aplicativos-desktop-banco-de-dados"><a class="skip" href="#conteudo">Pular para conteúdo</a><div class="curso-app"><aside id="course-sidebar" class="course-sidebar curso-lateral"><h2>Grade das aulas</h2><button id="grade-close" class="js-only">Ocultar grade · P</button><ol class="grade-list"><li class="grade-item "><span class="grade-number">A01</span><a href="0001-abertura-e-diagnostico.html"><span>Abertura, ambiente e diagnóstico<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A02</span><a href="0002-requisitos-etica-e-organizacao-do-trabalho.html"><span>Requisitos, ética e organização do trabalho<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A03</span><a href="0003-raciocinio-no-papel-pseudocodigo-e-traducao-para-python.html"><span>Raciocínio no papel, pseudocódigo e tradução para Python<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A04</span><a href="0004-ambiente-virtual-modulos-excecoes-e-historico-local.html"><span>Ambiente virtual, módulos, exceções e histórico local<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A05</span><a href="0005-poo-basica-classes-objetos-e-composicao.html"><span>POO básica: classes, objetos e composição<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A06</span><a href="0006-modelagem-relacional-e-sql-essencial.html"><span>Modelagem relacional e SQL essencial<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A07</span><a href="0007-conexao-python-banco-e-ciclo-da-conexao.html"><span>Conexão Python–banco e ciclo da conexão<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A08</span><a href="0008-insercao-e-consulta-parametrizadas.html"><span>Inserção e consulta parametrizadas<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A09</span><a href="0009-atualizacao-e-remocao-por-identificador.html"><span>Atualização e remoção por identificador<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A10</span><a href="0010-transacoes-integridade-e-persistencia.html"><span>Transações, integridade e persistência<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A11</span><a href="0011-interface-desktop-janela-organizacao-e-widgets.html"><span>Interface desktop: janela, organização e widgets<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A12</span><a href="0012-eventos-callbacks-e-validacao-de-entradas.html"><span>Eventos, callbacks e validação de entradas<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A13</span><a href="0013-cadastro-e-listagem-integrados-ao-banco.html"><span>Cadastro e listagem integrados ao banco<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A14</span><a href="0014-edicao-exclusao-e-sincronizacao-da-interface.html"><span>Edição, exclusão e sincronização da interface<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A15</span><a href="0015-sprint-crud-testes-de-fluxo-e-devolutiva.html"><span>Sprint CRUD, testes de fluxo e devolutiva<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A16</span><a href="0016-filtros-ordenacao-e-consulta-vazia.html"><span>Filtros, ordenação e consulta vazia<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A17</span><a href="0017-join-agregacoes-e-listagens-estruturadas.html"><span>JOIN, agregações e listagens estruturadas<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A18</span><a href="0018-arquivos-caminhos-codificacao-e-csv.html"><span>Arquivos, caminhos, codificação e CSV<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A19</span><a href="0019-carga-massiva-inconsistencias-e-transacoes-em-lote.html"><span>Carga massiva, inconsistências e transações em lote<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A20</span><a href="0020-mvc-aplicado-a-refatoracao-do-aplicativo.html"><span>MVC aplicado à refatoração do aplicativo<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A21</span><a href="0021-repository-dao-servicos-e-responsabilidades.html"><span>Repository/DAO, serviços e responsabilidades<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A22</span><a href="0022-consolidacao-arquitetural-e-testes-de-regressao.html"><span>Consolidação arquitetural e testes de regressão<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A23</span><a href="0023-orm-ambiente-mapeamento-sessao-e-transacao.html"><span>ORM: ambiente, mapeamento, sessão e transação<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A24</span><a href="0024-orm-relacionamentos-crud-e-consultas.html"><span>ORM: relacionamentos, CRUD e consultas<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A25</span><a href="0025-sql-direto-orm-e-decisao-documentada.html"><span>SQL direto × ORM e decisão documentada<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A26</span><a href="0026-depuracao-sistematica-testes-e-recuperacao-de-falhas.html"><span>Depuração sistemática, testes e recuperação de falhas<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A27</span><a href="0027-documentacao-e-reproducao-do-ambiente.html"><span>Documentação e reprodução do ambiente<small>Disponível</small></span></a></li><li class="grade-item current"><span class="grade-number">A28</span><span>Executável, recursos e banco gravável<small>Nesta aula</small></span><ol class="grade-sections"><li><a href="#partida">Uma pasta que saiu do computador de quem a fez</a></li><li><a href="#esteira">Do projeto ao kits.exe em outro computador</a></li><li><a href="#congelar">Do script ao executável</a></li><li><a href="#recursos">O que se lê e o que se grava</a></li><li><a href="#sem-terminal">Um programa que não tem onde escrever</a></li><li><a href="#tutorial">Tutorial: o contador congelado</a></li><li><a href="#pratica">O kits.exe, conferido antes de sair</a></li><li><a href="#auditoria">O executável vai funcionar lá?</a></li><li><a href="#registro">Entregue o executável conferido</a></li><li><a href="#fechamento">Pergunta de saída</a></li></ol></li><li class="grade-item "><span class="grade-number">A29</span><span>Teste cruzado no destino e distribuição<small>Planejada</small></span></li><li class="grade-item "><span class="grade-number">A30</span><span>Ajustes finais e preparação da defesa<small>Planejada</small></span></li><li class="grade-item "><span class="grade-number">A31</span><span>Defesa, entrega final, retrospectiva e manutenção<small>Planejada</small></span></li></ol></aside><div class="curso-conteudo"><button id="grade-toggle" class="grade-toggle js-only" aria-controls="course-sidebar">Grade · P</button><header class="top"><div class="wordmark">UC09</div><div class="top-acoes"><span class="badge" data-idoc="status">Aula A28</span><button id="tema" class="tema-toggle js-only" type="button" aria-pressed="false" aria-label="Tema escuro" title="Alternar tema claro e escuro"><svg class="icone-lua" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><svg class="icone-sol" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div></header><div class="hero"><div class="eyebrow">Técnico em Desenvolvimento de Sistemas · Plano de Curso 01/2025</div><h1>Executável, recursos e banco gravável</h1><p class="thesis">O projeto roda em qualquer computador com Python. Nesta aula ele passa a abrir com dois cliques, sem Python instalado: você gera o kits.exe com o PyInstaller a partir de uma receita versionada, o kits.spec, separa o que o aplicativo só lê (vai dentro do pacote) do que ele grava (banco.ini e logs, ao lado do .exe), e confere o executável por script antes de ele sair do seu computador. No caminho, você vê por que um arquivo gravado ao lado do __file__ some no executável.</p><p data-idoc="caveat">A aula continua no projeto da A27, com verificar.py terminando com código 0. O tutorial usa um contador de mentira, numa pasta fora do projeto. O executável é gerado num .venv só do build, a partir do requirements-build.txt; o banco.ini nunca vai dentro do pacote. Teste o kits.exe com os dados fictícios do projeto.</p><div class="meta"><span>180 minutos · 15 de pausa</span><span>Aluno</span></div></div><main id="conteudo"><div class="actions js-only"><button id="presentation" aria-pressed="false">Ampliar para apresentação</button><button data-export>Exportar registros da aula</button><a href="#registro">Identificação e registros</a></div><h2>Objetivos</h2><ul><li>Gerar o executável do projeto com o PyInstaller a partir de um kits.spec versionado e de um .venv só do build</li><li>Separar os recursos, que vão dentro do pacote, do que o aplicativo grava, que fica ao lado do .exe</li><li>Fazer o executável sem terminal contar o que sabe de si e conferir o build por script antes de distribuir</li><li>Documentar como gerar, o que vai dentro e como distribuir, e registrar a versão no CHANGELOG</li></ul><h2>Antes de começar</h2><ul><li>Projeto da A27 com verificar.py terminando com código 0 e o Ambiente pronto do conferir_ambiente.py</li><li>O MySQL de treino ligado, com o banco kits e o banco.ini da A27</li><li>Acesso à internet para o pip, ou a pasta de pacotes do laboratório com os do PyInstaller</li></ul><section id="partida" data-stop="partida"><h2>Uma pasta que saiu do computador de quem a fez <a class="section-source" href="leitura-0028-executavel-recursos-e-banco-gravavel.html#partida" aria-label="Versão para leitura: Uma pasta que saiu do computador de quem a fez">↗</a></h2><p>Uma dupla gerou o kits.exe com o kits.spec que herdou da equipe anterior e mandou a pasta para o laboratório. Em uma tarde, chegaram quatro relatos.</p><p>Um: ao abrir, aparece Erro inesperado, e o erros.log mostra FileNotFoundError no tema.json. Dois: atrás da janela abre uma janela preta de terminal, e fechá-la fecha o aplicativo. Três: um colega abriu a pasta _internal e achou o banco.ini com a senha do kits_app. Quatro: a pasta se chama kits, e ninguém sabe se a do laboratório é a de ontem ou a de hoje.</p><p>Em dupla, antes de abrir o código: qual relato quem usa percebe, qual só quem abre a pasta percebe, e qual poderia ser pego antes de a pasta sair do computador de vocês?</p><div class="callout ok"><span class="callout-title">Entrega desta aula</span><p>No repositório do projeto: kits/caminhos.py, kits/banco.py e kits/dialogos.py com as mudanças, kits/recursos/tema.json, abrir_janela.py com o --diagnostico, kits.spec e requirements-build.txt, conferir_executavel.py, tests/test_executavel.py, docs/executavel.md, README.md, CHANGELOG.md na 1.1.0 e os testes da A22 e da A27 ajustados. Faça um commit revisado e envie pelo canal combinado com a turma junto com o registro exportado desta página. Critério: o conferir_executavel.py termina com Executável pronto e código 0, o kits.exe copiado para fora do projeto abre a janela com o banco.ini ao lado, e verificar.py termina com código 0. O dist, o build e o banco.ini ficam fora do commit.</p></div></section><section id="esteira" data-stop="esteira"><h2>Do projeto ao kits.exe em outro computador <a class="section-source" href="leitura-0028-executavel-recursos-e-banco-gravavel.html#esteira" aria-label="Versão para leitura: Do projeto ao kits.exe em outro computador">↗</a></h2><ol class="pipeline"><li><strong>Separar</strong><p>O que só se lê e o que se grava.</p></li><li><strong>Receita</strong><p>O kits.spec, versionado.</p></li><li><strong>Build</strong><p>Num .venv só do build.</p></li><li><strong>Conferir</strong><p>Um script olha o pacote e roda o .exe.</p></li><li><strong>Copiar</strong><p>O dist é a fábrica, não o lugar de usar.</p></li><li><strong>Abrir</strong><p>Com o banco.ini ao lado do .exe.</p></li></ol></section><section id="congelar" data-stop="congelar"><h2>Do script ao executável <a class="section-source" href="leitura-0028-executavel-recursos-e-banco-gravavel.html#congelar" aria-label="Versão para leitura: Do script ao executável">↗</a></h2><p>O PyInstaller não traduz o Python para outra linguagem: ele junta o que o programa precisa para rodar sem Python instalado. Lê os imports a partir do abrir_janela.py, um a um, e põe numa pasta o python314.dll, os pacotes que apareceram (customtkinter, mysql-connector-python), o seu código e um kits.exe pequeno, que abre essa pasta e roda o abrir_janela.py lá dentro. Esse jeito de empacotar se chama congelar o programa.</p><p>Há dois formatos. No onedir (o padrão), o resultado é uma pasta com o kits.exe e o _internal ao lado: abre rápido, e dá para ver o que foi junto. No onefile, tudo vira um .exe só, que a cada execução se abre numa pasta temporária e a apaga ao fechar. O projeto usa o onedir; o tutorial mostra o que o onefile faz com um arquivo gravado no lugar errado.</p><p>Um aplicativo de janela não precisa de terminal: com console=False (o --windowed da linha de comando), o Windows não abre a janela preta, e não há onde o print apareça. O erro inesperado vai para o erros.log (A26), e o que o executável precisa dizer vai para uma caixa ou para um arquivo.</p><p>A linha de comando do PyInstaller vira uma receita, o kits.spec: um arquivo Python que diz o que entra, o que fica fora, se tem terminal e o nome do resultado. Ela vai para o repositório, como o requirements (A27): o build da semana que vem sai igual ao de hoje. O build roda num .venv só dele, criado do zero com o requirements-build.txt, que traz o requirements do projeto e o PyInstaller com as versões fixadas. Um .venv com sobras leva sobras: gerado no .venv do laboratório, que tem o Pillow, o pacote leva o PIL e passa de 44 MB para 55 MB.</p><p>O que o executável não usa também é decisão. O ADR da A25 diz que a janela usa SQL direto: a SQLAlchemy fica fora do pacote, e o kits.spec a exclui por nome para nenhum import futuro trazê-la de volta sem ninguém ver.</p></section><section id="recursos" data-stop="recursos"><h2>O que se lê e o que se grava <a class="section-source" href="leitura-0028-executavel-recursos-e-banco-gravavel.html#recursos" aria-label="Versão para leitura: O que se lê e o que se grava">↗</a></h2><p>Até a A27, o projeto achava os arquivos a partir do __file__: o banco.ini um nível acima de kits/banco.py, os logs ao lado do abrir_janela.py. No executável, o __file__ aponta para dentro do _internal. Gerado sem mudar nada, o kits.exe procura o banco.ini em dist\kits\_internal\ e grava os logs lá: quem instala nunca os acharia.</p><p>Dentro do executável, o Python ganha três informações. sys.frozen existe e vale True. sys._MEIPASS é a pasta que o executável abriu: o _internal do onedir, ou a temporária do onefile. sys.executable é o próprio kits.exe. Com elas, o projeto separa dois lugares num módulo só, kits/caminhos.py.</p><p>Os recursos são o que o aplicativo só lê e ninguém muda, como o tema das janelas: vão dentro do pacote, pelo datas do kits.spec, e são achados por caminhos.recurso, a partir do sys._MEIPASS. O que o aplicativo grava ou quem instala escreve (o banco.ini, o erros.log, o importacoes.log) fica na pasta gravável, caminhos.pasta_gravavel: ao lado do kits.exe, onde quem instala o vê. Uma pasta como Arquivos de Programas não aceita gravação sem administrador; nesse caso, a pasta gravável passa a ser %LOCALAPPDATA%\kits. Como script, as duas funções devolvem a raiz do projeto, e nada muda para quem desenvolve.</p><p>O banco.ini nunca vai no datas. Ele tem a senha, e cada computador tem o seu: dentro do pacote, a senha de quem gerou viaja para todo mundo que recebe a pasta. E o dist não é o lugar de usar: um build com --noconfirm apaga a pasta inteira, com o que estiver ao lado do .exe. A pasta é copiada para onde vai ser usada, e o banco.ini é criado lá.</p></section><section id="sem-terminal" data-stop="sem-terminal"><h2>Um programa que não tem onde escrever <a class="section-source" href="leitura-0028-executavel-recursos-e-banco-gravavel.html#sem-terminal" aria-label="Versão para leitura: Um programa que não tem onde escrever">↗</a></h2><p>Sem console, o executável precisa de outros jeitos de falar. Com quem usa, por caixas: o banco.ini que falta não é erro inesperado, é um aviso com a pasta onde ele deve ficar, e a janela não abre. Com quem mantém, por arquivos: o erros.log, com o traceback (A26), e o diagnostico.txt.</p><p>O abrir_janela.py ganha a opção --diagnostico: em vez de abrir a janela, grava na pasta gravável a versão, se está congelado, a pasta gravável e se achou o banco.ini e o tema, e sai. O conferir_executavel.py roda o kits.exe --diagnostico, lê o arquivo e confere tudo contra o código, além de olhar o pacote: o tema dentro, e nada de SQLAlchemy, PIL ou banco.ini. É o conferir_ambiente da A27, agora para o que sai do build. A versão do kits/__init__.py vai para o nome da pasta (kits-1.1.0) e para o título da janela: quem recebe sabe qual tem.</p></section><section id="tutorial" data-stop="tutorial"><h2>Tutorial: o contador congelado <a class="section-source" href="leitura-0028-executavel-recursos-e-banco-gravavel.html#tutorial" aria-label="Versão para leitura: Tutorial: o contador congelado">↗</a></h2><p>O tutorial roda no PowerShell, em C:\projetos\contador-tutorial, fora do projeto dos kits, com um programa de mentira que conta quantas vezes foi aberto. Crie a pasta e salve nela o contador.py do passo 1. No laboratório sem internet, os pacotes ficam em C:\projetos\pacotes; com internet, tire --no-index --find-links ..\pacotes do comando.</p><p>As telas são de execuções reais, no Windows PowerShell 5.1. O número do começo das linhas do PyInstaller são os milissegundos desde o começo do build, e mudam a cada vez; o nome da pasta temporária do onefile (_MEI e um número) também.</p><figure class="code-block"><figcaption>Passo 1 · contador.py: grava ao lado do __file__</figcaption><pre><code>&quot;&quot;&quot;Tutorial da A28: conta quantas vezes o programa foi aberto. Uso: python contador.py&quot;&quot;&quot;
+from pathlib import Path
+
+arquivo = Path(__file__).resolve().parent / &#x27;aberturas.txt&#x27;
+vezes = int(arquivo.read_text(encoding=&#x27;utf-8&#x27;)) + 1 if arquivo.exists() else 1
+arquivo.write_text(str(vezes), encoding=&#x27;utf-8&#x27;)
+print(f&#x27;Aberto {vezes} vez(es). Contagem em {arquivo}&#x27;)
+</code></pre></figure><figure class="tela"><figcaption>Passo 1 · O .venv do build e o contador como script</figcaption><p>Crie o .venv, instale o PyInstaller com a versão fixada e rode o contador duas vezes.</p><pre class="tela-tela" tabindex="0" aria-label="Tela do terminal: Passo 1 · O .venv do build e o contador como script"><code><span class="tela-prompt">PS C:\projetos\contador-tutorial&gt; </span><kbd>python -m venv .venv</kbd>
+<span class="tela-prompt">PS C:\projetos\contador-tutorial&gt; </span><kbd>.\.venv\Scripts\python.exe -m pip install --no-index --find-links ..\pacotes pyinstaller==6.22.3</kbd>
+Looking in links: ..\pacotes
+Processing C:\projetos\pacotes\pyinstaller-6.22.3-py3-none-win_amd64.whl
+Processing C:\projetos\pacotes\altgraph-0.17.5-py2.py3-none-any.whl (from pyinstaller==6.22.3)
+Processing C:\projetos\pacotes\packaging-26.4-py3-none-any.whl (from pyinstaller==6.22.3)
+Processing C:\projetos\pacotes\pefile-2024.8.26-py3-none-any.whl (from pyinstaller==6.22.3)
+Processing C:\projetos\pacotes\pyinstaller_hooks_contrib-2026.10-py3-none-any.whl (from pyinstaller==6.22.3)
+Processing C:\projetos\pacotes\pywin32_ctypes-0.2.3-py3-none-any.whl (from pyinstaller==6.22.3)
+Processing C:\projetos\pacotes\setuptools-84.2.1-py3-none-any.whl (from pyinstaller==6.22.3)
+Installing collected packages: altgraph, setuptools, pywin32-ctypes, pefile, packaging, pyinstaller-hooks-contrib, pyinstaller
+
+Successfully installed altgraph-0.17.5 packaging-26.4 pefile-2024.8.26 pyinstaller-6.22.3 pyinstaller-hooks-contrib-2026.10 pywin32-ctypes-0.2.3 setuptools-84.2.1
+<span class="tela-prompt">PS C:\projetos\contador-tutorial&gt; </span><kbd>.\.venv\Scripts\python.exe contador.py</kbd>
+Aberto 1 vez(es). Contagem em C:\projetos\contador-tutorial\aberturas.txt
+<span class="tela-prompt">PS C:\projetos\contador-tutorial&gt; </span><kbd>.\.venv\Scripts\python.exe contador.py</kbd>
+Aberto 2 vez(es). Contagem em C:\projetos\contador-tutorial\aberturas.txt</code></pre><p class="tela-nota"><strong>Repare:</strong> o PyInstaller trouxe seis pacotes, e é essa lista que vai para o requirements-build.txt. Como script, a contagem fica ao lado do contador.py e dura de uma vez para a outra.</p></figure><figure class="tela"><figcaption>Passo 2 · onefile: a contagem que some</figcaption><p>Gere um .exe só e rode duas vezes.</p><pre class="tela-tela" tabindex="0" aria-label="Tela do terminal: Passo 2 · onefile: a contagem que some"><code><span class="tela-prompt">PS C:\projetos\contador-tutorial&gt; </span><kbd>.\.venv\Scripts\python.exe -m PyInstaller --log-level WARN --onefile contador.py</kbd>
+215 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.10
+216 INFO: Python: 3.14.7
+290 INFO: Platform: Windows-11-10.0.26300-SP0
+291 INFO: Python environment: C:\projetos\contador-tutorial\.venv
+292 INFO: wrote C:\projetos\contador-tutorial\contador.spec
+<span class="tela-prompt">PS C:\projetos\contador-tutorial&gt; </span><kbd>.\dist\contador.exe</kbd>
+Aberto 1 vez(es). Contagem em C:\Users\aluno\AppData\Local\Temp\_MEI1\aberturas.txt
+<span class="tela-prompt">PS C:\projetos\contador-tutorial&gt; </span><kbd>.\dist\contador.exe</kbd>
+Aberto 1 vez(es). Contagem em C:\Users\aluno\AppData\Local\Temp\_MEI2\aberturas.txt</code></pre><p class="tela-nota"><strong>Repare:</strong> cada execução abriu numa pasta temporária nova (_MEI1, _MEI2), gravou a contagem lá e a apagou ao fechar: o contador nunca passa de 1. Arquivo gravado ao lado do __file__ não dura no onefile.</p></figure><figure class="tela"><figcaption>Passo 3 · onedir: dentro do pacote, até o próximo build</figcaption><p>Apague o build anterior, gere a pasta, rode duas vezes, gere de novo e rode.</p><pre class="tela-tela" tabindex="0" aria-label="Tela do terminal: Passo 3 · onedir: dentro do pacote, até o próximo build"><code><span class="tela-prompt">PS C:\projetos\contador-tutorial&gt; </span><kbd>Remove-Item -Recurse dist, build, contador.spec</kbd>
+<span class="tela-prompt">PS C:\projetos\contador-tutorial&gt; </span><kbd>.\.venv\Scripts\python.exe -m PyInstaller --log-level WARN contador.py</kbd>
+215 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.10
+216 INFO: Python: 3.14.7
+290 INFO: Platform: Windows-11-10.0.26300-SP0
+291 INFO: Python environment: C:\projetos\contador-tutorial\.venv
+292 INFO: wrote C:\projetos\contador-tutorial\contador.spec
+<span class="tela-prompt">PS C:\projetos\contador-tutorial&gt; </span><kbd>.\dist\contador\contador.exe</kbd>
+Aberto 1 vez(es). Contagem em C:\projetos\contador-tutorial\dist\contador\_internal\aberturas.txt
+<span class="tela-prompt">PS C:\projetos\contador-tutorial&gt; </span><kbd>.\dist\contador\contador.exe</kbd>
+Aberto 2 vez(es). Contagem em C:\projetos\contador-tutorial\dist\contador\_internal\aberturas.txt
+<span class="tela-prompt">PS C:\projetos\contador-tutorial&gt; </span><kbd>.\.venv\Scripts\python.exe -m PyInstaller --log-level WARN --noconfirm contador.py</kbd>
+215 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.10
+216 INFO: Python: 3.14.7
+290 INFO: Platform: Windows-11-10.0.26300-SP0
+291 INFO: Python environment: C:\projetos\contador-tutorial\.venv
+292 INFO: wrote C:\projetos\contador-tutorial\contador.spec
+<span class="tela-prompt">PS C:\projetos\contador-tutorial&gt; </span><kbd>.\dist\contador\contador.exe</kbd>
+Aberto 1 vez(es). Contagem em C:\projetos\contador-tutorial\dist\contador\_internal\aberturas.txt</code></pre><p class="tela-nota"><strong>Repare:</strong> no onedir a contagem dura, mas mora no _internal, misturada com o pacote. O build com --noconfirm apagou a pasta inteira, e a contagem voltou para 1.</p></figure><figure class="code-block"><figcaption>Passo 4 · contador.py: o que se lê e o que se grava</figcaption><pre><code>&quot;&quot;&quot;Tutorial da A28: o contador que funciona congelado. Uso: python contador.py, ou o contador.exe do build&quot;&quot;&quot;
+import sys
+from pathlib import Path
+
+if getattr(sys, &#x27;frozen&#x27;, False):  # dentro do executável do PyInstaller
+    gravavel = Path(sys.executable).parent  # ao lado do .exe: dura de uma execução para outra
+    recursos = Path(sys._MEIPASS)  # o _internal: o que foi junto com o --add-data
+else:
+    gravavel = recursos = Path(__file__).resolve().parent
+
+saudacao = (recursos / &#x27;saudacao.txt&#x27;).read_text(encoding=&#x27;utf-8-sig&#x27;).strip()
+arquivo = gravavel / &#x27;aberturas.txt&#x27;
+vezes = int(arquivo.read_text(encoding=&#x27;utf-8&#x27;)) + 1 if arquivo.exists() else 1
+arquivo.write_text(str(vezes), encoding=&#x27;utf-8&#x27;)
+print(f&#x27;{saudacao} Aberto {vezes} vez(es). Contagem em {arquivo}&#x27;)
+</code></pre></figure><figure class="tela"><figcaption>Passo 4 · O contador corrigido, com um recurso</figcaption><p>Troque o contador.py pelo do passo 4, crie a saudação, gere com ela no --add-data e rode duas vezes.</p><pre class="tela-tela" tabindex="0" aria-label="Tela do terminal: Passo 4 · O contador corrigido, com um recurso"><code><span class="tela-prompt">PS C:\projetos\contador-tutorial&gt; </span><kbd>Set-Content saudacao.txt &#x27;Bem-vindo ao contador.&#x27;</kbd>
+<span class="tela-prompt">PS C:\projetos\contador-tutorial&gt; </span><kbd>.\.venv\Scripts\python.exe -m PyInstaller --log-level WARN --noconfirm --add-data &quot;saudacao.txt;.&quot; contador.py</kbd>
+215 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.10
+216 INFO: Python: 3.14.7
+290 INFO: Platform: Windows-11-10.0.26300-SP0
+291 INFO: Python environment: C:\projetos\contador-tutorial\.venv
+292 INFO: wrote C:\projetos\contador-tutorial\contador.spec
+<span class="tela-prompt">PS C:\projetos\contador-tutorial&gt; </span><kbd>.\dist\contador\contador.exe</kbd>
+Bem-vindo ao contador. Aberto 1 vez(es). Contagem em C:\projetos\contador-tutorial\dist\contador\aberturas.txt
+<span class="tela-prompt">PS C:\projetos\contador-tutorial&gt; </span><kbd>.\dist\contador\contador.exe</kbd>
+Bem-vindo ao contador. Aberto 2 vez(es). Contagem em C:\projetos\contador-tutorial\dist\contador\aberturas.txt
+<span class="tela-prompt">PS C:\projetos\contador-tutorial&gt; </span><kbd>Get-ChildItem dist\contador -Name</kbd>
+_internal
+aberturas.txt
+contador.exe</code></pre><p class="tela-nota"><strong>Repare:</strong> a saudação veio de dentro do pacote (sys._MEIPASS), e a contagem foi para o lado do contador.exe (sys.executable), fora do _internal. No --add-data, o ;. quer dizer: na raiz do pacote.</p></figure><figure class="tela"><figcaption>Passo 5 · Sem terminal</figcaption><p>Gere com --windowed, abra esperando o programa terminar e leia a contagem.</p><pre class="tela-tela" tabindex="0" aria-label="Tela do terminal: Passo 5 · Sem terminal"><code><span class="tela-prompt">PS C:\projetos\contador-tutorial&gt; </span><kbd>.\.venv\Scripts\python.exe -m PyInstaller --log-level WARN --noconfirm --windowed --add-data &quot;saudacao.txt;.&quot; contador.py</kbd>
+215 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.10
+216 INFO: Python: 3.14.7
+290 INFO: Platform: Windows-11-10.0.26300-SP0
+291 INFO: Python environment: C:\projetos\contador-tutorial\.venv
+292 INFO: wrote C:\projetos\contador-tutorial\contador.spec
+<span class="tela-prompt">PS C:\projetos\contador-tutorial&gt; </span><kbd>Start-Process -Wait .\dist\contador\contador.exe</kbd>
+<span class="tela-prompt">PS C:\projetos\contador-tutorial&gt; </span><kbd>Get-Content dist\contador\aberturas.txt</kbd>
+1</code></pre><p class="tela-nota"><strong>Repare:</strong> o print não apareceu em lugar nenhum: sem console, não há onde escrever. A contagem gravada é a única prova de que o programa rodou; no projeto, o erros.log e o diagnostico.txt fazem esse papel.</p></figure></section><section id="pratica" data-stop="pratica"><h2>O kits.exe, conferido antes de sair <a class="section-source" href="leitura-0028-executavel-recursos-e-banco-gravavel.html#pratica" aria-label="Versão para leitura: O kits.exe, conferido antes de sair">↗</a></h2><p>Continue no repositório do projeto, na raiz, com o .venv e o banco.ini. Rode verificar.py antes de começar. Uma pessoa opera e a outra confere; troquem os papéis depois do intervalo.</p><p>Comece pelos caminhos e pelos testes deles (o projeto continua rodando como script), depois o abrir_janela.py e o kits.spec, o build e a conferência, e termine com a documentação e o herdado. Se consultar IA, registre a ajuda recebida e confirme cada sugestão rodando os testes.</p><div class="workbench"><h3>kits/caminhos.py: o que se lê e o que se grava</h3><p>Salve em kits/caminhos.py e complete recurso e pasta_gravavel. No kits/banco.py, troque o caminho_config para devolver pasta_gravavel() / &#x27;banco.ini&#x27;. Ponha a regra de caminhos.py no PROIBIDOS do tests/test_camadas.py (as mesmas do falhas.py) e a seta banco --&gt; caminhos no docs/arquitetura.md, com caminhos na linha Transversal: os testes da A22 e da A27 cobram as duas. Entrega: kits/caminhos.py, kits/banco.py, tests/test_camadas.py e docs/arquitetura.md.</p><p>Concluído quando: Como script, nada muda: o banco.ini continua na raiz e verificar.py termina com código 0. Congelado, cada função devolve o lugar certo nos testes.</p><details><summary>Dica para realizar a atividade</summary><p>sys._MEIPASS só existe dentro do executável: leia-o só no ramo congelado.</p></details><pre><code id="work-caminhos">&quot;&quot;&quot;Onde o aplicativo acha o que só lê e onde grava o que muda (A28).
+
+Rodando como script, tudo fica na raiz do projeto, como até a A27. Congelado pelo PyInstaller, são dois lugares:
+- os recursos (só leitura, como o tema) vão dentro do pacote e ficam na pasta que o executável abre,
+  sys._MEIPASS: o _internal do onedir, ou uma pasta temporária, apagada ao fechar, no onefile;
+- o que o aplicativo grava (banco.ini, logs) fica ao lado do kits.exe, onde quem instala o acha, fora do pacote
+  que a próxima versão substitui. Se essa pasta não aceita gravação (Arquivos de Programas), vai para
+  %LOCALAPPDATA%\\kits.
+&quot;&quot;&quot;
+import os
+import sys
+import tempfile
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+
+
+def congelado():
+    &quot;&quot;&quot;True dentro do executável: o PyInstaller põe sys.frozen; o Python de sempre não tem esse atributo.&quot;&quot;&quot;
+    return bool(getattr(sys, &#x27;frozen&#x27;, False))
+
+
+def recurso(nome, frozen=None, meipass=None):
+    &quot;&quot;&quot;Caminho de kits/recursos/nome. Como script, a partir da RAIZ; congelado, a partir de sys._MEIPASS (ou de
+    meipass, nos testes), onde o PyInstaller põe o que veio no datas do kits.spec.&quot;&quot;&quot;
+    ...
+
+
+
+def aceita_gravacao(pasta):
+    &quot;&quot;&quot;Tenta criar um arquivo temporário na pasta; ele some sozinho ao fechar.&quot;&quot;&quot;
+    try:
+        with tempfile.TemporaryFile(dir=pasta):
+            return True
+    except OSError:
+        return False
+
+
+def pasta_gravavel(frozen=None, executavel=None, local=None, testar=aceita_gravacao):
+    &quot;&quot;&quot;Pasta do banco.ini e dos logs. Como script: a raiz do projeto. No executável: a pasta do .exe ou, se ela não
+    aceita gravação, %LOCALAPPDATA%\\kits (criada aqui).&quot;&quot;&quot;
+    ...
+</code></pre><div class="atelier" data-source="work-caminhos" data-filename="caminhos.py" data-execution=".\.venv\Scripts\python.exe verificar.py, na raiz do projeto."></div><p>.\.venv\Scripts\python.exe verificar.py, na raiz do projeto.</p></div><div class="workbench"><h3>tests/test_executavel.py: caminhos, receita e conferência</h3><p>Salve em tests/test_executavel.py e escreva os três testes marcados com Complete. Ponha tests.test_executavel no grupo sem banco nem janela do verificar.py. Os testes não geram o executável: o kits.spec é lido com ast e a pasta de build é de mentira. Entrega: tests/test_executavel.py e verificar.py.</p><p>Concluído quando: Os quinze testes passam sem MySQL e sem build, e o da pasta gravável falha se o pasta_gravavel ignorar o testar.</p><details><summary>Dica para realizar a atividade</summary><p>O pasta_gravavel recebe o que olharia (congelado, o .exe, o teste de gravação): passe valores de mentira.</p></details><pre><code id="work-testes-executavel">&quot;&quot;&quot;O executável (A28) sem gerar o executável: os caminhos com valores de mentira, a receita kits.spec lida com ast
+e o conferir_executavel.py numa pasta de build montada pelo teste. O build de verdade é do conferir_executavel.&quot;&quot;&quot;
+import ast
+import tempfile
+import unittest
+from pathlib import Path
+
+import conferir_executavel as conferir
+from kits import banco, caminhos
+
+RAIZ = Path(__file__).resolve().parent.parent
+
+
+def chamada(arvore, nome):
+    &quot;&quot;&quot;{argumento: valor} da chamada nome(...) do kits.spec; o valor é o nó do ast.&quot;&quot;&quot;
+    for no in ast.walk(arvore):
+        if isinstance(no, ast.Call) and isinstance(no.func, ast.Name) and no.func.id == nome:
+            return {k.arg: k.value for k in no.keywords}
+    raise AssertionError(f&#x27;kits.spec sem {nome}(...)&#x27;)
+
+
+class TestCaminhos(unittest.TestCase):
+    def test_como_script_tudo_na_raiz_do_projeto(self):
+        self.assertEqual(caminhos.pasta_gravavel(frozen=False), RAIZ)
+        self.assertEqual(caminhos.recurso(&#x27;tema.json&#x27;, frozen=False), RAIZ / &#x27;kits&#x27; / &#x27;recursos&#x27; / &#x27;tema.json&#x27;)
+
+    def test_congelado_grava_ao_lado_do_exe(self):
+        exe = Path(tempfile.mkdtemp(), &#x27;kits.exe&#x27;)
+        self.assertEqual(caminhos.pasta_gravavel(frozen=True, executavel=exe), exe.parent.resolve())
+
+    def test_congelado_le_o_recurso_de_dentro_do_pacote(self):
+        interno = Path(&#x27;C:/kits/_internal&#x27;)
+        self.assertEqual(caminhos.recurso(&#x27;tema.json&#x27;, frozen=True, meipass=interno),
+                         interno / &#x27;kits&#x27; / &#x27;recursos&#x27; / &#x27;tema.json&#x27;)
+
+    # Complete: congelado, com testar=lambda pasta: False e local numa pasta temporária, a pasta gravável é
+    # local/kits, e ela existe depois da chamada.
+
+    def test_banco_ini_fica_na_pasta_gravavel(self):
+        self.assertEqual(banco.caminho_config(), caminhos.pasta_gravavel() / &#x27;banco.ini&#x27;)
+
+
+class TestSpec(unittest.TestCase):
+    def setUp(self):
+        self.arvore = ast.parse((RAIZ / &#x27;kits.spec&#x27;).read_text(encoding=&#x27;utf-8&#x27;))
+
+    def datas(self):
+        return ast.literal_eval(chamada(self.arvore, &#x27;Analysis&#x27;).get(&#x27;datas&#x27;, ast.List([])))
+
+    def test_recursos_vao_no_pacote(self):
+        self.assertIn((&#x27;kits/recursos&#x27;, &#x27;kits/recursos&#x27;), self.datas(), &#x27;sem o tema, a janela não abre no executável&#x27;)
+
+    # Complete: nenhum item do datas tem banco.ini na origem.
+
+    def test_sem_console(self):
+        console = chamada(self.arvore, &#x27;EXE&#x27;).get(&#x27;console&#x27;)
+        self.assertIsNotNone(console, &#x27;sem console=False, o PyInstaller abre o terminal junto&#x27;)
+        self.assertFalse(ast.literal_eval(console))
+
+    def test_sem_o_orm(self):
+        excludes = ast.literal_eval(chamada(self.arvore, &#x27;Analysis&#x27;).get(&#x27;excludes&#x27;, ast.List([])))
+        self.assertIn(&#x27;sqlalchemy&#x27;, excludes)
+
+    def test_pasta_do_build_tem_a_versao(self):
+        nome = chamada(self.arvore, &#x27;COLLECT&#x27;).get(&#x27;name&#x27;)
+        self.assertIsInstance(nome, ast.JoinedStr, &#x27;nome fixo: ninguém sabe qual versão foi distribuída&#x27;)
+        self.assertIn(&#x27;VERSAO&#x27;, ast.unparse(nome))
+
+
+def build(pasta, tema=True, extras=()):
+    &quot;&quot;&quot;Uma pasta de build de mentira, com os arquivos que o conferir olha.&quot;&quot;&quot;
+    (pasta / &#x27;_internal&#x27; / &#x27;kits&#x27; / &#x27;recursos&#x27;).mkdir(parents=True)
+    (pasta / &#x27;kits.exe&#x27;).write_bytes(b&#x27;MZ&#x27;)
+    if tema:
+        (pasta / &#x27;_internal&#x27; / &#x27;kits&#x27; / &#x27;recursos&#x27; / &#x27;tema.json&#x27;).write_text(&#x27;{}&#x27;, encoding=&#x27;utf-8&#x27;)
+    for nome in extras:
+        (pasta / &#x27;_internal&#x27; / nome).mkdir(parents=True)
+    return pasta
+
+
+class TestConferir(unittest.TestCase):
+    def setUp(self):
+        self.pasta = Path(tempfile.mkdtemp(), &#x27;kits-9.9.9&#x27;)
+
+    def test_sem_build_falta(self):
+        nome, ok, detalhe = conferir.conferir_pasta(self.pasta)
+        self.assertFalse(ok)
+        self.assertIn(&#x27;kits.spec&#x27;, detalhe)
+
+    def test_conteudo_proibido_ou_sem_tema_falta(self):
+        self.assertTrue(conferir.conferir_conteudo(build(self.pasta))[1])
+        outra = build(Path(tempfile.mkdtemp(), &#x27;kits&#x27;), tema=False, extras=(&#x27;sqlalchemy&#x27;, &#x27;PIL&#x27;))
+        nome, ok, detalhe = conferir.conferir_conteudo(outra)
+        self.assertFalse(ok)
+        for trecho in (&#x27;sqlalchemy&#x27;, &#x27;PIL&#x27;, &#x27;tema.json&#x27;):
+            self.assertIn(trecho, detalhe)
+
+    # Complete: com build(self.pasta) e um rodar de mentira que grava um diagnostico.txt com versao = 9.9.8 (e o
+    # resto certo), conferir_diagnostico(self.pasta, rodar, versao=&#x27;9.9.9&#x27;) dá FALTA com &quot;versao 9.9.8, esperado
+    # 9.9.9&quot; no detalhe, e o diagnostico.txt não fica na pasta.
+
+    def test_exe_que_nao_grava_falta(self):
+        build(self.pasta)
+        nome, ok, detalhe = conferir.conferir_diagnostico(self.pasta, lambda comando, cwd, timeout: None)
+        self.assertFalse(ok)
+        self.assertIn(&#x27;erros.log&#x27;, detalhe)
+
+    def test_codigo_de_saida(self):
+        linhas = []
+        self.assertEqual(conferir.main(linhas.append, [(&#x27;Build&#x27;, True, &#x27;dist&#x27;)]), 0)
+        self.assertEqual(linhas[-1], &#x27;Executável pronto.&#x27;)
+        self.assertEqual(conferir.main(linhas.append, [(&#x27;Build&#x27;, False, &#x27;sem o kits.exe&#x27;)]), 1)
+        self.assertTrue(linhas[-2].startswith(&#x27;FALTA&#x27;))
+</code></pre><div class="atelier" data-source="work-testes-executavel" data-filename="test_executavel.py" data-execution=".\.venv\Scripts\python.exe -m unittest -v tests.test_executavel, na raiz do projeto."></div><p>.\.venv\Scripts\python.exe -m unittest -v tests.test_executavel, na raiz do projeto.</p></div><div class="workbench"><h3>abrir_janela.py: o tema, o aviso e o --diagnostico</h3><p>Substitua o abrir_janela.py por este e complete o diagnostico. No kits/dialogos.py, acrescente mostrar_aviso(titulo, texto), com messagebox.showwarning. Crie o tema: Copy-Item .venv\Lib\site-packages\customtkinter\assets\themes\blue.json kits\recursos\tema.json, e troque nele todo #3B8ED0 por #004A8D e todo #36719F por #00366A. Rode python abrir_janela.py --diagnostico e leia o diagnostico.txt. Entrega: abrir_janela.py, kits/dialogos.py e kits/recursos/tema.json.</p><p>Concluído quando: Como script, a janela abre com os botões no azul do tema e a versão no título; sem o banco.ini, aparece o aviso com a pasta, e não o Erro inesperado; o --diagnostico grava as cinco linhas e sai com 0.</p><details><summary>Dica para realizar a atividade</summary><p>Os valores vêm de kits.__version__, caminhos.congelado(), caminhos.pasta_gravavel(), caminho_config() e caminhos.recurso.</p></details><pre><code id="work-abrir-janela">&quot;&quot;&quot;Abre a janela de itens ligada ao MySQL. Uso: python abrir_janela.py (no executável da A28: kits.exe)
+
+Só liga as peças (A21): o log, o tema, o serviço de dados, as caixas de diálogo e a janela. Nenhuma regra mora aqui.
+    python abrir_janela.py --diagnostico   grava diagnostico.txt na pasta gravável e sai, sem abrir a janela
+&quot;&quot;&quot;
+import logging
+import sys
+
+import customtkinter as ctk
+
+import kits
+from kits import caminhos, falhas
+from kits.banco import caminho_config
+from kits.dados import DadosMySQL
+from kits.dialogos import escolher_arquivo, mostrar_aviso, mostrar_erro, pedir_nome, perguntar
+from kits.janela import JanelaItens
+
+
+def diagnostico():
+    &quot;&quot;&quot;O executável não tem terminal: o que ele sabe de si vai para um arquivo, lido pelo conferir_executavel.py.
+    Grava diagnostico.txt na pasta gravável, uma linha nome = valor para versao, congelado, gravavel, banco.ini
+    (se o arquivo existe) e tema (se o recurso existe). Devolve 0 se achou o tema e 1 se não.&quot;&quot;&quot;
+    ...
+
+
+
+def main(argumentos):
+    if argumentos == [&#x27;--diagnostico&#x27;]:
+        return diagnostico()
+    pasta = caminhos.pasta_gravavel()
+    # Os logs ficam na pasta gravável (A28): ao lado do abrir_janela.py como script, ao lado do kits.exe congelado.
+    logging.basicConfig(filename=pasta / &#x27;importacoes.log&#x27;, encoding=&#x27;utf-8&#x27;,
+                        level=logging.INFO, format=&#x27;%(asctime)s %(levelname)s %(message)s&#x27;)
+    # A26: um erro que ninguém previu vai para erros.log com o traceback, e quem usa vê um aviso.
+    # Sem console (o executável), o terminal não existe: o log é o único registro.
+    falhas.gravar_em(pasta / &#x27;erros.log&#x27;)
+    falhas.instalar_fora_da_janela(mostrar_erro)
+    if not caminho_config().is_file():
+        mostrar_aviso(&#x27;Configuração&#x27;, f&#x27;Falta o banco.ini em {pasta}.\n&#x27;
+                                      &#x27;Copie o banco.exemplo.ini para banco.ini nessa pasta e troque a senha.&#x27;)
+        return 1
+    ctk.set_default_color_theme(str(caminhos.recurso(&#x27;tema.json&#x27;)))
+    janela = JanelaItens(DadosMySQL(), perguntar, pedir_nome=pedir_nome, escolher_arquivo=escolher_arquivo)
+    janela.title(f&#x27;{janela.title()} {kits.__version__}&#x27;)
+    falhas.instalar_na_janela(janela, lambda texto: janela.avisar(texto, False))
+    janela.mainloop()
+    return 0
+
+
+if __name__ == &#x27;__main__&#x27;:
+    sys.exit(main(sys.argv[1:]))
+</code></pre><div class="atelier" data-source="work-abrir-janela" data-filename="abrir_janela.py" data-execution=".\.venv\Scripts\python.exe abrir_janela.py --diagnostico; Get-Content diagnostico.txt"></div><p>.\.venv\Scripts\python.exe abrir_janela.py --diagnostico; Get-Content diagnostico.txt</p></div><div class="workbench"><h3>kits.spec e requirements-build.txt: a receita do build</h3><p>Num .venv limpo fora do projeto, instale pyinstaller==6.22.3 e grave o pip freeze no requirements-build.txt do projeto, com -r requirements.txt na primeira linha (Out-File -Encoding ascii, como na A27). No projeto, crie um .venv novo só com pip install -r requirements-build.txt. Salve o kits.spec na raiz, complete as quatro linhas, gere com python -m PyInstaller --noconfirm kits.spec e copie a pasta do dist para C:\projetos\kits-teste com o banco.ini ao lado do kits.exe. Entrega: kits.spec e requirements-build.txt.</p><p>Concluído quando: O build sai em dist\kits-&lt;versão&gt;, sem o terminal; o kits.exe copiado abre a janela com os dados do banco; os testes de TestSpec passam.</p><details><summary>Dica para realizar a atividade</summary><p>No datas, cada item é (origem no projeto, destino dentro do pacote): a pasta inteira kits/recursos vai para kits/recursos.</p></details><pre><code id="work-spec"># Receita do executável dos kits (A28), lida pelo PyInstaller. Na raiz do projeto, com o .venv do build:
+#     .\.venv\Scripts\python.exe -m PyInstaller --noconfirm kits.spec
+# O resultado sai em dist\kits-&lt;versão&gt;\kits.exe; confira com conferir_executavel.py antes de distribuir.
+import re
+from pathlib import Path
+
+# A versão vem de um lugar só, o kits/__init__.py (A27), e vai para o nome da pasta do build.
+VERSAO = re.search(r&quot;__version__ = &#x27;([^&#x27;]+)&#x27;&quot;, Path(SPECPATH, &#x27;kits&#x27;, &#x27;__init__.py&#x27;).read_text(encoding=&#x27;utf-8&#x27;)).group(1)
+
+a = Analysis(
+    [&#x27;abrir_janela.py&#x27;],
+    # Complete: datas, a lista de (origem, destino dentro do pacote) do que o aplicativo só lê.
+    # Complete: excludes, o que o executável não leva (o ADR 0001 da A25; e o PIL).
+)
+pyz = PYZ(a.pure)
+exe = EXE(pyz, a.scripts, [], exclude_binaries=True, name=&#x27;kits&#x27;)  # Complete: sem a janela do terminal
+coll = COLLECT(exe, a.binaries, a.datas, name=&#x27;kits&#x27;)  # Complete: o nome da pasta com a versão
+</code></pre><div class="atelier" data-source="work-spec" data-filename="kits.spec" data-execution=".\.venv\Scripts\python.exe -m PyInstaller --noconfirm kits.spec, na raiz do projeto."></div><p>.\.venv\Scripts\python.exe -m PyInstaller --noconfirm kits.spec, na raiz do projeto.</p></div><div class="workbench"><h3>conferir_executavel.py: o build antes de sair</h3><p>Salve na raiz do projeto e complete conferir_conteudo e conferir_diagnostico. Rode depois do build. Para ver cada FALTA, tire por um momento o datas do kits.spec, gere de novo e confira; devolva o datas. Entrega: conferir_executavel.py.</p><p>Concluído quando: Depois do build, termina com Executável pronto e código 0; com o tema fora do pacote ou com a versão trocada, dá FALTA com o que fazer e código 1.</p><details><summary>Dica para realizar a atividade</summary><p>Path.rglob(&#x27;*&#x27;) percorre a pasta em todos os níveis; compare o .name de cada item.</p></details><pre><code id="work-conferir-executavel">&quot;&quot;&quot;Confere o executável que o kits.spec gerou (A28), antes de ele ir para outro computador.
+
+Uso, na raiz do projeto, depois do build:
+    .\\.venv\\Scripts\\python.exe conferir_executavel.py
+
+Cada linha diz ok ou FALTA e, quando falta, o que fazer. Termina com 0 só se tudo estiver ok.
+Roda o kits.exe só com --diagnostico, que grava um arquivo e sai sem abrir a janela.
+&quot;&quot;&quot;
+from pathlib import Path
+import subprocess
+import sys
+
+import kits
+
+RAIZ = Path(__file__).resolve().parent
+# O que não pode estar no pacote: o ORM (ADR 0001), o PIL de um .venv sujo e o banco.ini com a senha.
+PROIBIDOS = (&#x27;sqlalchemy&#x27;, &#x27;PIL&#x27;, &#x27;banco.ini&#x27;)
+
+
+def pasta_do_build(raiz=RAIZ, versao=kits.__version__):
+    return Path(raiz) / &#x27;dist&#x27; / f&#x27;kits-{versao}&#x27;
+
+
+def conferir_pasta(pasta):
+    &quot;&quot;&quot;(&#x27;Build&#x27;, ok, detalhe): a pasta da versão do código, com o kits.exe e o _internal.&quot;&quot;&quot;
+    if not (pasta / &#x27;kits.exe&#x27;).is_file() or not (pasta / &#x27;_internal&#x27;).is_dir():
+        return &#x27;Build&#x27;, False, f&#x27;{pasta} sem o kits.exe: rode python -m PyInstaller --noconfirm kits.spec&#x27;
+    return &#x27;Build&#x27;, True, str(pasta)
+
+
+def conferir_conteudo(pasta):
+    &quot;&quot;&quot;(&#x27;Conteúdo&#x27;, ok, detalhe): o _internal/kits/recursos/tema.json existe, e nenhum arquivo ou pasta do _internal,
+    em qualquer nível, tem um nome de PROIBIDOS. O detalhe lista cada problema: &quot;sqlalchemy no pacote&quot;, e o tema
+    que falta com o que fazer no kits.spec.&quot;&quot;&quot;
+    ...
+
+
+
+def ler_diagnostico(caminho):
+    &quot;&quot;&quot;{nome: valor} das linhas nome = valor do diagnostico.txt.&quot;&quot;&quot;
+    linhas = Path(caminho).read_text(encoding=&#x27;utf-8&#x27;).splitlines()
+    return dict(linha.split(&#x27; = &#x27;, 1) for linha in linhas if &#x27; = &#x27; in linha)
+
+
+def conferir_diagnostico(pasta, rodar=subprocess.run, versao=kits.__version__):
+    &quot;&quot;&quot;(&#x27;Diagnóstico&#x27;, ok, detalhe): apaga um diagnostico.txt velho, roda rodar([kits.exe, &#x27;--diagnostico&#x27;],
+    cwd=pasta, timeout=60) e lê o arquivo que ele grava ao lado do .exe. Sem o arquivo: FALTA que manda ver o
+    erros.log. Com ele: versao igual à do código, congelado True, gravavel igual à pasta e tema True; o detalhe diz
+    cada diferença como &quot;versao 1.0.0, esperado 1.1.0&quot;. Apaga o diagnostico.txt no fim: ele não vai para quem recebe.&quot;&quot;&quot;
+    ...
+
+
+
+def conferir_tudo(pasta=None):
+    pasta = pasta or pasta_do_build()
+    resultados = [conferir_pasta(pasta)]
+    if resultados[0][1]:
+        resultados += [conferir_conteudo(pasta), conferir_diagnostico(pasta)]
+    return resultados
+
+
+def main(escrever=print, resultados=None):
+    resultados = conferir_tudo() if resultados is None else resultados
+    for nome, ok, detalhe in resultados:
+        escrever(f&quot;{&#x27;ok&#x27; if ok else &#x27;FALTA&#x27;:&lt;7}{nome:&lt;13}{detalhe}&quot;)
+    faltas = sum(1 for _, ok, _ in resultados if not ok)
+    escrever(&#x27;Executável pronto.&#x27; if faltas == 0 else f&#x27;{faltas} item(ns) faltando: resolva de cima para baixo.&#x27;)
+    return 0 if faltas == 0 else 1
+
+
+if __name__ == &#x27;__main__&#x27;:
+    sys.exit(main())
+</code></pre><div class="atelier" data-source="work-conferir-executavel" data-filename="conferir_executavel.py" data-execution=".\.venv\Scripts\python.exe conferir_executavel.py; $LASTEXITCODE, na raiz do projeto."></div><p>.\.venv\Scripts\python.exe conferir_executavel.py; $LASTEXITCODE, na raiz do projeto.</p></div><div class="workbench"><h3>docs/executavel.md, README e CHANGELOG 1.1.0</h3><p>Escreva o docs/executavel.md a partir do modelo. No README, acrescente a seção Executável antes de Testes, com os três comandos e o link para o docs/executavel.md, e a linha do aviso do banco.ini nos problemas comuns. Suba o __version__ para 1.1.0 e escreva a 1.1.0 no CHANGELOG. O tests.test_documentacao vai reclamar do pip install -r requirements-build.txt: é o teste da A27 fazendo o trabalho dele. Ensine a ele que o requirements-build.txt também fixa as versões, trocando o (?!-r requirements\.txt) do test_instala_pelo_requirements por (?!-r requirements(?:-build)?\.txt). Entrega: docs/executavel.md, README.md, CHANGELOG.md, kits/__init__.py e tests/test_documentacao.py.</p><p>Concluído quando: Outra dupla gera o executável e o copia para outra pasta só com o docs/executavel.md; o tests.test_documentacao passa e ainda recusa um pip install solto.</p><details><summary>Dica para realizar a atividade</summary><p>Para quem distribui, a pergunta mais comum é o que copiar: a pasta inteira, ou só o .exe?</p></details><pre><code id="work-documentacao"># Executável dos kits
+
+(Para quem gera e distribui o kits.exe. O que quem usa precisa ter no computador.)
+
+## Gerar
+
+(Do .venv do build ao Executável pronto, com comandos copiáveis.)
+
+## O que vai dentro e o que fica fora
+
+| Onde | O quê | Quem muda |
+|---|---|---|
+|  |  |  |
+
+(Por que o banco.ini não entra; por que a SQLAlchemy não entra; por que onedir e não onefile.)
+
+## Distribuir
+
+(Do dist ao outro computador: o que copiar e o que fazer lá.)
+
+## Problemas comuns
+
+| O que aparece | O que fazer |
+|---|---|
+|  |  |
+</code></pre><div class="atelier" data-source="work-documentacao" data-filename="executavel.md" data-execution=".\.venv\Scripts\python.exe -m unittest -v tests.test_documentacao, na raiz do projeto."></div><p>.\.venv\Scripts\python.exe -m unittest -v tests.test_documentacao, na raiz do projeto.</p></div><div class="workbench"><h3>kits.spec herdado: quatro relatos</h3><p>Os quatro relatos da partida vieram deste kits.spec. Siga a instrução do começo do arquivo e rode tests.test_executavel. Para cada relato, registre a linha do herdado, o teste que falhou e a correção. Devolva o seu kits.spec. Entrega: a tabela no registro desta página.</p><p>Concluído quando: Os quatro relatos têm linha, teste e correção, e a dupla diz o que fazer com a senha que já foi distribuída.</p><details><summary>Dica para realizar a atividade</summary><p>Um relato não tem linha errada: tem uma linha que falta.</p></details><pre><code id="work-spec-legado"># kits.spec herdado da equipe anterior. Para examinar: guarde o seu kits.spec (copie para fora do projeto), ponha
+# este no lugar dele com o nome kits.spec, rode tests.test_executavel e devolva o seu.
+# Gerar: python -m PyInstaller --noconfirm kits.spec
+
+a = Analysis(
+    [&#x27;abrir_janela.py&#x27;],
+    datas=[(&#x27;banco.ini&#x27;, &#x27;.&#x27;)],  # assim o laboratório já recebe configurado
+    excludes=[&#x27;sqlalchemy&#x27;],  # ADR 0001
+)
+pyz = PYZ(a.pure)
+exe = EXE(pyz, a.scripts, [], exclude_binaries=True, name=&#x27;kits&#x27;, console=True)
+coll = COLLECT(exe, a.binaries, a.datas, name=&#x27;kits&#x27;)
+</code></pre><div class="atelier" data-source="work-spec-legado" data-filename="kits_herdado.spec" data-execution="Troque por um momento o kits.spec pelo herdado e rode .\.venv\Scripts\python.exe -m unittest tests.test_executavel. Devolva o seu antes do commit."></div><p>Troque por um momento o kits.spec pelo herdado e rode .\.venv\Scripts\python.exe -m unittest tests.test_executavel. Devolva o seu antes do commit.</p></div><div class="workbench"><h3>Bônus: onedir ou onefile, medido</h3><p>Copie o kits.spec para um_arquivo.spec e mude para onefile: o EXE recebe a.binaries e a.datas, perde o exclude_binaries e ganha o nome com a versão, e o COLLECT sai. Gere os dois e compare o tamanho, o tempo de abrir com --diagnostico (Measure-Command { Start-Process -Wait ... }) três vezes e onde o diagnostico.txt aparece. Entrega (opcional): a tabela e a conclusão no registro desta página.</p><p>Concluído quando: A tabela tem medidas de verdade, e a conclusão diz o que o kits ganharia e perderia com o onefile.</p><details><summary>Dica para realizar a atividade</summary><p>O onefile se abre numa pasta temporária a cada execução: isso custa tempo toda vez.</p></details><pre><code id="work-bonus-onefile"># onedir ou onefile
+
+| | onedir | onefile |
+|---|---|---|
+| Tamanho |  |  |
+| Abrir (3 vezes) |  |  |
+| diagnostico.txt em |  |  |
+
+## Conclusão
+</code></pre><div class="atelier" data-source="work-bonus-onefile" data-filename="onefile.md" data-execution="Na raiz do projeto: .\.venv\Scripts\python.exe -m PyInstaller --noconfirm um_arquivo.spec"></div><p>Na raiz do projeto: .\.venv\Scripts\python.exe -m PyInstaller --noconfirm um_arquivo.spec</p></div></section><section id="auditoria" data-stop="auditoria"><h2>O executável vai funcionar lá? <a class="section-source" href="leitura-0028-executavel-recursos-e-banco-gravavel.html#auditoria" aria-label="Versão para leitura: O executável vai funcionar lá?">↗</a></h2><p>Responda às perguntas, classifique as situações e julgue os achados da revisão. Sempre que puder, confira gerando o build, rodando o conferir_executavel ou os testes antes de decidir. A correção é feita com o professor depois da tentativa.</p><fieldset data-question="q01"><legend>No kits.exe, onde fica o banco.ini?</legend><div class="question-options"><label class="option"><input type="radio" name="q01" value="Ao lado do kits.exe" autocomplete="off">Ao lado do kits.exe</label><label class="option"><input type="radio" name="q01" value="Dentro do _internal" autocomplete="off">Dentro do _internal</label><label class="option"><input type="radio" name="q01" value="Na pasta do projeto onde o build foi gerado" autocomplete="off">Na pasta do projeto onde o build foi gerado</label><label class="option"><input type="radio" name="q01" value="Dentro do kits.exe" autocomplete="off">Dentro do kits.exe</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>Releia a seção sobre o que se lê e o que se grava.</p></details></fieldset><fieldset data-question="q02"><legend>O que o onefile faz a cada vez que é aberto?</legend><div class="question-options"><label class="option"><input type="radio" name="q02" value="Se abre numa pasta temporária e a apaga ao fechar" autocomplete="off">Se abre numa pasta temporária e a apaga ao fechar</label><label class="option"><input type="radio" name="q02" value="Instala o Python no computador" autocomplete="off">Instala o Python no computador</label><label class="option"><input type="radio" name="q02" value="Compila o código Python para C" autocomplete="off">Compila o código Python para C</label><label class="option"><input type="radio" name="q02" value="Roda o código direto de dentro do .exe, sem pasta nenhuma" autocomplete="off">Roda o código direto de dentro do .exe, sem pasta nenhuma</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>Olhe o caminho da contagem no passo 2.</p></details></fieldset><fieldset data-question="q03"><legend>Num executável gerado com console=False, um print:</legend><div class="question-options"><label class="option"><input type="radio" name="q03" value="não aparece em lugar nenhum" autocomplete="off">não aparece em lugar nenhum</label><label class="option"><input type="radio" name="q03" value="abre uma caixa com o texto" autocomplete="off">abre uma caixa com o texto</label><label class="option"><input type="radio" name="q03" value="vai para o erros.log" autocomplete="off">vai para o erros.log</label><label class="option"><input type="radio" name="q03" value="aparece no terminal de onde o .exe foi aberto" autocomplete="off">aparece no terminal de onde o .exe foi aberto</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>Olhe o passo 5.</p></details></fieldset><div id="audit-list"><article class="audit-item" id="au01"><fieldset data-question="au01"><legend>O kits.spec põe o banco.ini no datas, para o laboratório já receber configurado.</legend><div class="question-options"><label class="option"><input type="radio" name="au01" value="É problema" autocomplete="off">É problema</label><label class="option"><input type="radio" name="au01" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>O que tem dentro do banco.ini, e quem recebe a pasta?</p></details></fieldset><label><input class="discussion" type="checkbox" value="au01"> Marcar para discussão</label></article><article class="audit-item" id="au02"><fieldset data-question="au02"><legend>A dupla mandou para o laboratório só o kits.exe, sem o _internal, para a entrega ficar pequena.</legend><div class="question-options"><label class="option"><input type="radio" name="au02" value="É problema" autocomplete="off">É problema</label><label class="option"><input type="radio" name="au02" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>O que o kits.exe do onedir abre quando roda?</p></details></fieldset><label><input class="discussion" type="checkbox" value="au02"> Marcar para discussão</label></article><article class="audit-item" id="au03"><fieldset data-question="au03"><legend>O build é gerado num .venv criado só com o requirements-build.txt.</legend><div class="question-options"><label class="option"><input type="radio" name="au03" value="É problema" autocomplete="off">É problema</label><label class="option"><input type="radio" name="au03" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>Compare com o que o .venv do laboratório levou junto.</p></details></fieldset><label><input class="discussion" type="checkbox" value="au03"> Marcar para discussão</label></article><article class="audit-item" id="au04"><fieldset data-question="au04"><legend>O abrir_janela.py grava o erros.log ao lado do __file__, como na A26.</legend><div class="question-options"><label class="option"><input type="radio" name="au04" value="É problema" autocomplete="off">É problema</label><label class="option"><input type="radio" name="au04" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>Para onde aponta o __file__ no executável?</p></details></fieldset><label><input class="discussion" type="checkbox" value="au04"> Marcar para discussão</label></article><article class="audit-item" id="au05"><fieldset data-question="au05"><legend>A pasta do build se chama kits-1.1.0, com a versão do kits/__init__.py.</legend><div class="question-options"><label class="option"><input type="radio" name="au05" value="É problema" autocomplete="off">É problema</label><label class="option"><input type="radio" name="au05" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>Releia o relato 4.</p></details></fieldset><label><input class="discussion" type="checkbox" value="au05"> Marcar para discussão</label></article><article class="audit-item" id="au06"><fieldset data-question="au06"><legend>O kits.spec fica fora do Git, porque o PyInstaller o gera de novo a cada build.</legend><div class="question-options"><label class="option"><input type="radio" name="au06" value="É problema" autocomplete="off">É problema</label><label class="option"><input type="radio" name="au06" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>O que o kits.spec tem que a linha de comando padrão não tem?</p></details></fieldset><label><input class="discussion" type="checkbox" value="au06"> Marcar para discussão</label></article></div><article class="audit-case" id="caso-caminho"><p>Outra dupla escreveu este caminho_config para o executável, e uma ferramenta de revisão listou três achados. Julgue cada um: é problema real ou não?</p><pre><code>def caminho_config():
+    if getattr(sys, &#x27;frozen&#x27;, False):
+        return Path(sys._MEIPASS) / &#x27;banco.ini&#x27;
+    return Path(__file__).resolve().parent.parent / &#x27;banco.ini&#x27;
+</code></pre><fieldset data-question="ac-meipass" data-claim="ac-meipass"><legend>Congelado, procura o banco.ini dentro do pacote: ou ele foi no datas, com a senha, ou não é achado.</legend><div class="question-options"><label class="option"><input type="radio" name="ac-meipass" value="É problema real" autocomplete="off">É problema real</label><label class="option"><input type="radio" name="ac-meipass" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p></fieldset><fieldset data-question="ac-frozen" data-claim="ac-frozen"><legend>getattr(sys, &#x27;frozen&#x27;, False) quebra no Python de sempre, que não tem sys.frozen.</legend><div class="question-options"><label class="option"><input type="radio" name="ac-frozen" value="É problema real" autocomplete="off">É problema real</label><label class="option"><input type="radio" name="ac-frozen" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p></fieldset><fieldset data-question="ac-onefile" data-claim="ac-onefile"><legend>No onefile, o _MEIPASS é uma pasta temporária: um banco.ini criado lá por quem instala some ao fechar.</legend><div class="question-options"><label class="option"><input type="radio" name="ac-onefile" value="É problema real" autocomplete="off">É problema real</label><label class="option"><input type="radio" name="ac-onefile" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p></fieldset></article><article class="audit-case" id="caso-entrega"><p>Um colega propôs estes passos de distribuição para o README. A revisão listou três achados. Julgue cada um.</p><pre><code>1. python -m PyInstaller --onefile abrir_janela.py
+2. Mande o dist\abrir_janela.exe para o laboratório.
+3. Lá, rode o .exe e veja os erros no terminal.
+</code></pre><fieldset data-question="ac-receita" data-claim="ac-receita"><legend>A linha de comando ignora o kits.spec: o tema não vai junto e o terminal volta.</legend><div class="question-options"><label class="option"><input type="radio" name="ac-receita" value="É problema real" autocomplete="off">É problema real</label><label class="option"><input type="radio" name="ac-receita" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p></fieldset><fieldset data-question="ac-terminal" data-claim="ac-terminal"><legend>Sem console, não há terminal para ver erros: o registro é o erros.log.</legend><div class="question-options"><label class="option"><input type="radio" name="ac-terminal" value="É problema real" autocomplete="off">É problema real</label><label class="option"><input type="radio" name="ac-terminal" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p></fieldset><fieldset data-question="ac-nome" data-claim="ac-nome"><legend>O nome abrir_janela.exe impede o Windows de abrir o programa.</legend><div class="question-options"><label class="option"><input type="radio" name="ac-nome" value="É problema real" autocomplete="off">É problema real</label><label class="option"><input type="radio" name="ac-nome" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p></fieldset></article><p id="count" aria-live="polite">0 itens marcados para discussão</p><button class="js-only" id="register">Registrar discussão</button><p id="registered" aria-live="polite"></p></section><section id="registro" data-stop="registro"><h2>Entregue o executável conferido <a class="section-source" href="leitura-0028-executavel-recursos-e-banco-gravavel.html#registro" aria-label="Versão para leitura: Entregue o executável conferido">↗</a></h2><p>Entregue, no repositório do projeto: kits/caminhos.py, kits/banco.py, kits/dialogos.py e kits/recursos/tema.json; abrir_janela.py; kits.spec e requirements-build.txt; conferir_executavel.py e tests/test_executavel.py; docs/executavel.md, README.md, CHANGELOG.md e kits/__init__.py; tests/test_camadas.py, tests/test_documentacao.py, docs/arquitetura.md e o verificar.py com o teste novo. O dist, o build, o banco.ini e o diagnostico.txt ficam fora do commit (ponha dist/ e build/ no .gitignore).</p><p>No registro desta página, cole a saída do conferir_executavel.py, o diagnostico.txt do kits.exe copiado para C:\projetos\kits-teste e a tabela dos quatro relatos do kits.spec herdado. Se fez o bônus, cole a tabela e a conclusão.</p><p>Faça um commit revisado, como na A04, só depois de verificar.py terminar com código 0.</p><div class="grid"><label>Nome do aluno<input id="student-name" autocomplete="off"></label><label>Turma<input id="student-class" autocomplete="off"></label><label>Data<input id="lesson-date" type="date"></label></div><label for="practice-notes">Registros da prática</label><textarea id="practice-notes" autocomplete="off"></textarea><label for="reflection">Reflexão e próximo passo</label><textarea id="reflection" autocomplete="off"></textarea><div class="actions js-only"><button id="export" data-export>Exportar registros da aula</button><button id="reset">Limpar sessão</button></div><p id="export-status" aria-live="polite"></p></section><section id="fechamento" data-stop="fechamento"><h2>Pergunta de saída <a class="section-source" href="leitura-0028-executavel-recursos-e-banco-gravavel.html#fechamento" aria-label="Versão para leitura: Pergunta de saída">↗</a></h2><p>Dos quatro relatos da partida, qual o conferir_executavel.py pegaria, e qual só os testes do kits.spec pegam?</p><p>A A29 leva o kits.exe para um computador que nunca viu o projeto: o que pode faltar lá que no seu computador sempre esteve?</p></section><h2>Fontes e anexos</h2><ul><li><a href="https://pyinstaller.org/en/stable/usage.html">PyInstaller: usando o PyInstaller</a></li><li><a href="https://pyinstaller.org/en/stable/spec-files.html">PyInstaller: arquivos .spec</a></li><li><a href="https://pyinstaller.org/en/stable/operating-mode.html">PyInstaller: o que o empacotamento faz (onedir e onefile)</a></li><li><a href="https://pyinstaller.org/en/stable/runtime-information.html">PyInstaller: informações em tempo de execução (sys.frozen e sys._MEIPASS)</a></li><li><a href="https://pyinstaller.org/en/stable/when-things-go-wrong.html">PyInstaller: quando algo dá errado</a></li><li><a href="https://docs.python.org/3/library/sys.html#sys.executable">Python 3.14: sys.executable</a></li><li><a href="https://docs.python.org/3/library/tempfile.html#tempfile.TemporaryFile">Python 3.14: tempfile.TemporaryFile</a></li></ul><a data-idoc="source" href="leitura-0028-executavel-recursos-e-banco-gravavel.html">Versão para leitura ou impressão</a></main><footer><p>UC09 — Programar aplicativos computacionais com integração de banco de dados para desktop · atualizado em <time data-idoc="asof">2026-12-09</time></p><p data-idoc="nonbinding">Registre sua tentativa e confira a correção com o professor.</p><a href="../index.html">Voltar ao índice</a><p class="direitos">© 2026 Robson Nogueira Furtado · textos e imagens: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br">CC BY-NC-SA 4.0</a> · código: MIT · <a href="../LICENSE-CONTEUDO.md">licença</a></p></footer></div></div><noscript><p>Sem JavaScript, leia o material e registre a tentativa no seu editor ou caderno. Exportação e editores interativos exigem JavaScript.</p></noscript><script defer src="../assets/aulas.js"></script><script defer src="../assets/shell.js"></script><script defer src="../assets/course.js"></script><script defer src="../assets/atelier.js"></script></body></html>
