@@ -1,0 +1,439 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A29 · Teste cruzado no destino e distribuição</title><link rel="stylesheet" href="../assets/course.css"><link rel="stylesheet" href="../assets/atelier.css"><link rel="stylesheet" href="../assets/theme.css"></head><body class="lesson" data-lesson="A29" data-course="uc09-programar-aplicativos-desktop-banco-de-dados"><a class="skip" href="#conteudo">Pular para conteúdo</a><div class="curso-app"><aside id="course-sidebar" class="course-sidebar curso-lateral"><h2>Grade das aulas</h2><button id="grade-close" class="js-only">Ocultar grade · P</button><ol class="grade-list"><li class="grade-item "><span class="grade-number">A01</span><a href="0001-abertura-e-diagnostico.html"><span>Abertura, ambiente e diagnóstico<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A02</span><a href="0002-requisitos-etica-e-organizacao-do-trabalho.html"><span>Requisitos, ética e organização do trabalho<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A03</span><a href="0003-raciocinio-no-papel-pseudocodigo-e-traducao-para-python.html"><span>Raciocínio no papel, pseudocódigo e tradução para Python<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A04</span><a href="0004-ambiente-virtual-modulos-excecoes-e-historico-local.html"><span>Ambiente virtual, módulos, exceções e histórico local<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A05</span><a href="0005-poo-basica-classes-objetos-e-composicao.html"><span>POO básica: classes, objetos e composição<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A06</span><a href="0006-modelagem-relacional-e-sql-essencial.html"><span>Modelagem relacional e SQL essencial<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A07</span><a href="0007-conexao-python-banco-e-ciclo-da-conexao.html"><span>Conexão Python–banco e ciclo da conexão<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A08</span><a href="0008-insercao-e-consulta-parametrizadas.html"><span>Inserção e consulta parametrizadas<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A09</span><a href="0009-atualizacao-e-remocao-por-identificador.html"><span>Atualização e remoção por identificador<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A10</span><a href="0010-transacoes-integridade-e-persistencia.html"><span>Transações, integridade e persistência<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A11</span><a href="0011-interface-desktop-janela-organizacao-e-widgets.html"><span>Interface desktop: janela, organização e widgets<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A12</span><a href="0012-eventos-callbacks-e-validacao-de-entradas.html"><span>Eventos, callbacks e validação de entradas<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A13</span><a href="0013-cadastro-e-listagem-integrados-ao-banco.html"><span>Cadastro e listagem integrados ao banco<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A14</span><a href="0014-edicao-exclusao-e-sincronizacao-da-interface.html"><span>Edição, exclusão e sincronização da interface<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A15</span><a href="0015-sprint-crud-testes-de-fluxo-e-devolutiva.html"><span>Sprint CRUD, testes de fluxo e devolutiva<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A16</span><a href="0016-filtros-ordenacao-e-consulta-vazia.html"><span>Filtros, ordenação e consulta vazia<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A17</span><a href="0017-join-agregacoes-e-listagens-estruturadas.html"><span>JOIN, agregações e listagens estruturadas<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A18</span><a href="0018-arquivos-caminhos-codificacao-e-csv.html"><span>Arquivos, caminhos, codificação e CSV<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A19</span><a href="0019-carga-massiva-inconsistencias-e-transacoes-em-lote.html"><span>Carga massiva, inconsistências e transações em lote<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A20</span><a href="0020-mvc-aplicado-a-refatoracao-do-aplicativo.html"><span>MVC aplicado à refatoração do aplicativo<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A21</span><a href="0021-repository-dao-servicos-e-responsabilidades.html"><span>Repository/DAO, serviços e responsabilidades<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A22</span><a href="0022-consolidacao-arquitetural-e-testes-de-regressao.html"><span>Consolidação arquitetural e testes de regressão<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A23</span><a href="0023-orm-ambiente-mapeamento-sessao-e-transacao.html"><span>ORM: ambiente, mapeamento, sessão e transação<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A24</span><a href="0024-orm-relacionamentos-crud-e-consultas.html"><span>ORM: relacionamentos, CRUD e consultas<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A25</span><a href="0025-sql-direto-orm-e-decisao-documentada.html"><span>SQL direto × ORM e decisão documentada<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A26</span><a href="0026-depuracao-sistematica-testes-e-recuperacao-de-falhas.html"><span>Depuração sistemática, testes e recuperação de falhas<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A27</span><a href="0027-documentacao-e-reproducao-do-ambiente.html"><span>Documentação e reprodução do ambiente<small>Disponível</small></span></a></li><li class="grade-item "><span class="grade-number">A28</span><a href="0028-executavel-recursos-e-banco-gravavel.html"><span>Executável, recursos e banco gravável<small>Disponível</small></span></a></li><li class="grade-item current"><span class="grade-number">A29</span><span>Teste cruzado no destino e distribuição<small>Nesta aula</small></span><ol class="grade-sections"><li><a href="#partida">Um pacote que chegou ao laboratório</a></li><li><a href="#esteira">Do build conferido ao laboratório</a></li><li><a href="#destino">O que o outro computador não tem</a></li><li><a href="#pacote">O pacote e o hash</a></li><li><a href="#tutorial">Tutorial: o recado que chegou pela metade</a></li><li><a href="#pratica">O pacote, conferido e testado lá</a></li><li><a href="#auditoria">O pacote chegou inteiro?</a></li><li><a href="#registro">Entregue o pacote testado</a></li><li><a href="#fechamento">Pergunta de saída</a></li></ol></li><li class="grade-item "><span class="grade-number">A30</span><span>Ajustes finais e preparação da defesa<small>Planejada</small></span></li><li class="grade-item "><span class="grade-number">A31</span><span>Defesa, entrega final, retrospectiva e manutenção<small>Planejada</small></span></li></ol></aside><div class="curso-conteudo"><button id="grade-toggle" class="grade-toggle js-only" aria-controls="course-sidebar">Grade · P</button><header class="top"><div class="wordmark">UC09</div><div class="top-acoes"><span class="badge" data-idoc="status">Aula A29</span></div></header><div class="hero"><div class="eyebrow">Técnico em Desenvolvimento de Sistemas · Plano de Curso 01/2025</div><h1>Teste cruzado no destino e distribuição</h1><p class="thesis">O kits.exe da A28 abre no seu computador. Nesta aula ele vai para um computador que nunca viu o projeto: você empacota o build num .zip com o SHA-256, o LEIA-ME de quem instala e o banco.exemplo.ini, confere o pacote por script antes de mandar, e outra dupla o instala só com o LEIA-ME e registra um teste de aceitação. O que falhar lá vira bug, correção com teste de regressão e a versão 1.1.1.</p><p data-idoc="caveat">A aula continua no projeto da A28, com verificar.py terminando com código 0 e o conferir_executavel.py com Executável pronto. O tutorial usa um recado de mentira, numa pasta fora do projeto. O teste no destino é feito numa conta do Windows sem o projeto e sem Python, com os dados fictícios; o banco.ini de lá é criado por quem testa, e a senha não vai no pacote.</p><div class="meta"><span>180 minutos · 15 de pausa</span><span>Aluno</span></div></div><main id="conteudo"><div class="actions js-only"><button id="presentation" aria-pressed="false">Ampliar para apresentação</button><button data-export>Exportar registros da aula</button><a href="#registro">Identificação e registros</a></div><h2>Objetivos</h2><ul><li>Empacotar o build conferido num .zip com uma pasta só, a versão no nome e o que quem instala precisa ler</li><li>Gerar e conferir o SHA-256 do pacote, por script antes de mandar e com o Get-FileHash no destino</li><li>Testar o executável de outra dupla num computador sem o projeto, seguindo só o LEIA-ME, e registrar o resultado</li><li>Transformar o que falhou no destino em bug registrado, correção com teste de regressão e versão nova</li></ul><h2>Antes de começar</h2><ul><li>Projeto da A28 com verificar.py terminando com código 0 e o conferir_executavel.py com Executável pronto</li><li>O MySQL de treino ligado, e uma conta do Windows (ou um computador) sem Python e sem o projeto para o teste no destino</li><li>Uma pasta compartilhada ou um pen drive da turma para a troca de pacotes entre duplas</li></ul><section id="partida" data-stop="partida"><h2>Um pacote que chegou ao laboratório <a class="section-source" href="leitura-0029-teste-cruzado-no-destino-e-distribuicao.html#partida" aria-label="Versão para leitura: Um pacote que chegou ao laboratório">↗</a></h2><p>A equipe anterior compactou o kits.exe 1.1.0 e mandou o .zip para o laboratório de manutenção, junto com um .sha256. Em uma manhã, chegaram quatro relatos.</p><p>Um: sem banco.ini, o kits.exe avisa para copiar o banco.exemplo.ini, que não está na pasta. Dois: veio um banco.ini com a senha da equipe e dois logs com erros de outro computador. Três: o Get-FileHash dá False, e a equipe jura que o .zip é o mesmo. Quatro: extraído na Área de Trabalho, o pacote espalhou o kits.exe e o _internal entre os outros arquivos, sem pasta nenhuma.</p><p>Em dupla, antes de abrir o código: qual relato um script pegaria antes de o .zip sair do computador de vocês, e qual só quem recebe consegue perceber?</p><div class="callout ok"><span class="callout-title">Entrega desta aula</span><p>No repositório do projeto: empacotar.py, conferir_pacote.py, tests/test_distribuicao.py, docs/LEIA-ME.txt, docs/teste-destino.md preenchido pela dupla que testou o seu pacote, kits/banco.py corrigido, docs/bugs.md com o B3 e o B4, docs/executavel.md, README.md, CHANGELOG.md e kits/__init__.py na 1.1.1, tests/test_documentacao.py e verificar.py ajustados, e a tag v1.1.1. Faça um commit revisado e envie pelo canal combinado com a turma junto com o registro exportado desta página. Critério: o conferir_pacote.py termina com Pacote pronto e código 0, outra dupla instalou o pacote só com o LEIA-ME e registrou os seis casos, e verificar.py termina com código 0. O dist, o build, o banco.ini e os .zip ficam fora do commit.</p></div></section><section id="esteira" data-stop="esteira"><h2>Do build conferido ao laboratório <a class="section-source" href="leitura-0029-teste-cruzado-no-destino-e-distribuicao.html#esteira" aria-label="Versão para leitura: Do build conferido ao laboratório">↗</a></h2><ol class="pipeline"><li><strong>Empacotar</strong><p>Uma pasta com a versão, o exemplo e o LEIA-ME.</p></li><li><strong>Tirar o hash</strong><p>O .sha256 sai do .zip pronto.</p></li><li><strong>Conferir</strong><p>Um script olha o .zip antes de ele sair.</p></li><li><strong>Mandar</strong><p>O .zip e o .sha256, juntos.</p></li><li><strong>Testar lá</strong><p>Outra dupla, só com o LEIA-ME.</p></li><li><strong>Corrigir</strong><p>Bug, teste de regressão e versão nova.</p></li></ol></section><section id="destino" data-stop="destino"><h2>O que o outro computador não tem <a class="section-source" href="leitura-0029-teste-cruzado-no-destino-e-distribuicao.html#destino" aria-label="Versão para leitura: O que o outro computador não tem">↗</a></h2><p>No seu computador, o kits.exe funciona porque muita coisa sempre esteve lá: o projeto, o .venv, o banco.ini que você criou, o MySQL que você configurou e você, que sabe o que fazer quando algo falha. No laboratório de manutenção não há nada disso. Há um .zip, quem instala e o que estiver escrito.</p><p>Por isso o teste no destino é feito por outra dupla, numa conta do Windows sem o projeto e sem Python. Quem gerou não ajuda: se precisou explicar, o LEIA-ME está incompleto, e isso também é resultado. O teste segue um roteiro de aceitação, o docs/teste-destino.md: cada caso diz o que fazer, o que se espera e o que aconteceu, e termina com passou ou falhou. O que falhou não é consertado ali: vira um bug no docs/bugs.md, como na A26.</p><p>Os casos não são só os que funcionam. Quem instala pode não ter o banco.ini, pode ter o MySQL parado, pode criar o banco.ini de um jeito que você nunca usou. No laboratório, o suporte cria o banco.ini de vários computadores com uma linha de PowerShell, e o Set-Content -Encoding UTF8 do Windows PowerShell 5.1 grava a marca BOM (os bytes EF BB BF) no começo do arquivo. O tutorial mostra o que essa marca faz com o configparser.</p><p>Um .exe que veio de outro computador pode ainda encontrar o SmartScreen: O Windows protegeu o computador. O kits.exe não tem assinatura digital (decisão da A28), e o Windows avisa. A resposta não é desligar a proteção: é conferir o hash do pacote e combinar com o suporte do laboratório.</p></section><section id="pacote" data-stop="pacote"><h2>O pacote e o hash <a class="section-source" href="leitura-0029-teste-cruzado-no-destino-e-distribuicao.html#pacote" aria-label="Versão para leitura: O pacote e o hash">↗</a></h2><p>O pacote é um .zip com uma pasta só dentro, com a versão no nome: kits-1.1.1/. Extraído em qualquer lugar, ele cria essa pasta, e não espalha os arquivos. Dentro dela vai a pasta do build inteira (o kits.exe sozinho não abre) e, ao lado do kits.exe, o que quem instala precisa ler e o build não tem: o banco.exemplo.ini e o LEIA-ME.txt. O que o kits.exe grava quando roda (banco.ini, erros.log, importacoes.log, diagnostico.txt) não vai: um build onde o kits.exe já rodou leva a senha de quem testou. O empacotar.py recusa essa pasta, e o build é gerado de novo.</p><p>O SHA-256 é um resumo de 64 dígitos hexadecimais calculado a partir de todos os bytes do arquivo. Dois arquivos iguais dão o mesmo resumo; um byte diferente muda o resumo inteiro, mas não diz qual byte mudou. O .sha256 vai junto com o .zip, com uma linha: o hash e o nome. Quem recebe calcula o hash do .zip que chegou com o Get-FileHash e compara: igual, chegou inteiro; diferente, chegou pela metade ou não é o que foi mandado.</p><p>O hash protege contra cópia pela metade e contra o .zip trocado por engano. Não protege contra alguém que troca o .zip e o .sha256 juntos: para isso existe a assinatura digital, que fica fora do curso. E o .sha256 vale para um .zip só: se o .zip mudou depois, o hash é outro.</p><p>O conferir_pacote.py olha o .zip pronto sem extrair: o hash bate com o .sha256, tudo está dentro da pasta da versão, o kits.exe, o tema, o exemplo e o LEIA-ME estão lá, e nenhuma sobra ou pacote proibido entrou. É o conferir_executavel da A28, agora para o que sai pela porta.</p></section><section id="tutorial" data-stop="tutorial"><h2>Tutorial: o recado que chegou pela metade <a class="section-source" href="leitura-0029-teste-cruzado-no-destino-e-distribuicao.html#tutorial" aria-label="Versão para leitura: Tutorial: o recado que chegou pela metade">↗</a></h2><p>O tutorial roda no Windows PowerShell 5.1, em C:\projetos\entrega-tutorial, fora do projeto dos kits, com um programa de mentira, o recado. Crie a pasta e salve nela o montar_recado.py do passo 1 e, no passo 4, o ler_config.py. O python é o do sistema, como no computador de quem chega.</p><p>As telas são de execuções reais. O montar_recado.py põe uma data fixa nos arquivos: o .zip guarda a data de cada um, e assim o hash do seu .zip sai igual ao da tela.</p><figure class="code-block"><figcaption>Passo 1 · montar_recado.py: o programa que vai ser distribuído</figcaption><pre><code>&quot;&quot;&quot;Tutorial da A29: monta a pasta recado-1.0.0, um programa de mentira pronto para distribuir.
+Uso: python montar_recado.py&quot;&quot;&quot;
+import os
+from datetime import datetime
+from pathlib import Path
+
+ARQUIVOS = {
+    &#x27;recado-1.0.0/recado.exe&#x27;: &#x27;MZ: de mentira, só para o tutorial\n&#x27;,
+    &#x27;recado-1.0.0/_internal/mensagem.txt&#x27;: &#x27;Bom dia, laboratório.\n&#x27;,
+    &#x27;recado-1.0.0/LEIA-ME.txt&#x27;: &#x27;Extraia a pasta inteira e abra o recado.exe.\n&#x27;,
+}
+# Data fixa nos arquivos: o .zip guarda a data de cada um, e assim o hash da tela sai igual no seu computador.
+DATA = datetime(2026, 12, 1, 8, 0).timestamp()
+
+for nome, texto in ARQUIVOS.items():
+    caminho = Path(nome)
+    caminho.parent.mkdir(parents=True, exist_ok=True)
+    caminho.write_text(texto, encoding=&#x27;utf-8&#x27;)
+    os.utime(caminho, (DATA, DATA))
+print(f&#x27;{len(ARQUIVOS)} arquivos em recado-1.0.0&#x27;)
+</code></pre></figure><figure class="tela"><figcaption>Passo 1 · Compactar e tirar o hash</figcaption><p>Monte a pasta, compacte a pasta inteira e calcule o SHA-256 do .zip.</p><pre class="tela-tela" tabindex="0" aria-label="Tela do terminal: Passo 1 · Compactar e tirar o hash"><code><span class="tela-prompt">PS C:\projetos\entrega-tutorial&gt; </span><kbd>python montar_recado.py</kbd>
+3 arquivos em recado-1.0.0
+<span class="tela-prompt">PS C:\projetos\entrega-tutorial&gt; </span><kbd>Compress-Archive recado-1.0.0 recado-1.0.0.zip</kbd>
+<span class="tela-prompt">PS C:\projetos\entrega-tutorial&gt; </span><kbd>Get-FileHash recado-1.0.0.zip | Format-List</kbd>
+
+
+Algorithm : SHA256
+Hash      : 4AB368526B0102F0EC1AC0D872765F331ED72D35E3BA69707808F6ECDD38B12F
+Path      : C:\projetos\entrega-tutorial\recado-1.0.0.zip</code></pre><p class="tela-nota"><strong>Repare:</strong> o Compress-Archive com a pasta (e não com recado-1.0.0\*) guarda tudo dentro de recado-1.0.0/. O hash tem 64 dígitos hexadecimais; o Get-FileHash os mostra em maiúsculas.</p></figure><figure class="tela"><figcaption>Passo 2 · O .sha256 e a conferência</figcaption><p>Grave o hash num .sha256, como o empacotar.py faz, e confira o .zip contra ele, como quem recebe faz.</p><pre class="tela-tela" tabindex="0" aria-label="Tela do terminal: Passo 2 · O .sha256 e a conferência"><code><span class="tela-prompt">PS C:\projetos\entrega-tutorial&gt; </span><kbd>(Get-FileHash recado-1.0.0.zip).Hash.ToLower() + &#x27;  recado-1.0.0.zip&#x27; | Out-File -Encoding ascii recado-1.0.0.zip.sha256</kbd>
+<span class="tela-prompt">PS C:\projetos\entrega-tutorial&gt; </span><kbd>Get-Content recado-1.0.0.zip.sha256</kbd>
+4ab368526b0102f0ec1ac0d872765f331ed72d35e3ba69707808f6ecdd38b12f  recado-1.0.0.zip
+<span class="tela-prompt">PS C:\projetos\entrega-tutorial&gt; </span><kbd>(Get-FileHash recado-1.0.0.zip).Hash -eq (Get-Content recado-1.0.0.zip.sha256).Split(&#x27; &#x27;)[0]</kbd>
+True</code></pre><p class="tela-nota"><strong>Repare:</strong> o -eq do PowerShell compara texto sem ligar para maiúsculas e minúsculas: o hash do .sha256 está em minúsculas, e o do Get-FileHash em maiúsculas. O Out-File -Encoding ascii é o da A27: o &gt; gravaria em UTF-16.</p></figure><figure class="tela"><figcaption>Passo 3 · O download que parou no meio</figcaption><p>Faça uma cópia só com os 300 primeiros bytes, como um download interrompido, confira e tente extrair. Depois extraia o .zip inteiro.</p><pre class="tela-tela" tabindex="0" aria-label="Tela do terminal: Passo 3 · O download que parou no meio"><code><span class="tela-prompt">PS C:\projetos\entrega-tutorial&gt; </span><kbd>(Get-Item recado-1.0.0.zip).Length</kbd>
+525
+<span class="tela-prompt">PS C:\projetos\entrega-tutorial&gt; </span><kbd>Get-Content recado-1.0.0.zip -Encoding Byte -TotalCount 300 | Set-Content recebido.zip -Encoding Byte</kbd>
+<span class="tela-prompt">PS C:\projetos\entrega-tutorial&gt; </span><kbd>(Get-FileHash recebido.zip).Hash -eq (Get-Content recado-1.0.0.zip.sha256).Split(&#x27; &#x27;)[0]</kbd>
+False
+<span class="tela-prompt">PS C:\projetos\entrega-tutorial&gt; </span><kbd>Expand-Archive recebido.zip recebido</kbd>
+New-Object : Exceção ao chamar &quot;.ctor&quot; com &quot;3&quot; argumento(s): &quot;O registro Final de Diretório Central não foi
+localizado.&quot;
+No
+C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules\Microsoft.PowerShell.Archive\Microsoft.PowerShell.Archive.psm1:1014
+caractere:23
++ ... ipArchive = New-Object -TypeName System.IO.Compression.ZipArchive -Ar ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (:) [New-Object], MethodInvocationException
+    + FullyQualifiedErrorId : ConstructorInvokedThrowException,Microsoft.PowerShell.Commands.NewObjectCommand
+
+<span class="tela-prompt">PS C:\projetos\entrega-tutorial&gt; </span><kbd>Expand-Archive recado-1.0.0.zip inteiro</kbd>
+<span class="tela-prompt">PS C:\projetos\entrega-tutorial&gt; </span><kbd>Get-ChildItem inteiro -Recurse -Name</kbd>
+recado-1.0.0
+recado-1.0.0\_internal
+recado-1.0.0\LEIA-ME.txt
+recado-1.0.0\recado.exe
+recado-1.0.0\_internal\mensagem.txt</code></pre><p class="tela-nota"><strong>Repare:</strong> o hash da cópia pela metade não confere, e o Expand-Archive recusa o .zip. Nem sempre um arquivo cortado dá erro ao extrair: o hash avisa antes, e sempre.</p></figure><figure class="code-block"><figcaption>Passo 4 · ler_config.py: lê o config.ini com utf-8</figcaption><pre><code>&quot;&quot;&quot;Tutorial da A29: lê o config.ini do recado. Uso: python ler_config.py&quot;&quot;&quot;
+import configparser
+
+ini = configparser.ConfigParser()
+ini.read(&#x27;config.ini&#x27;, encoding=&#x27;utf-8&#x27;)
+print(ini[&#x27;recado&#x27;][&#x27;texto&#x27;])
+</code></pre></figure><figure class="tela"><figcaption>Passo 4 · A marca BOM do Set-Content</figcaption><p>Crie o config.ini pelo PowerShell, como o suporte faz, rode o ler_config.py e olhe os primeiros bytes do arquivo.</p><pre class="tela-tela" tabindex="0" aria-label="Tela do terminal: Passo 4 · A marca BOM do Set-Content"><code><span class="tela-prompt">PS C:\projetos\entrega-tutorial&gt; </span><kbd>Set-Content -Encoding UTF8 config.ini &#x27;[recado]&#x27;, &#x27;texto = Bom dia&#x27;</kbd>
+<span class="tela-prompt">PS C:\projetos\entrega-tutorial&gt; </span><kbd>python ler_config.py</kbd>
+Traceback (most recent call last):
+  File &quot;C:\projetos\entrega-tutorial\ler_config.py&quot;, line 5, in &lt;module&gt;
+    ini.read(&#x27;config.ini&#x27;, encoding=&#x27;utf-8&#x27;)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File &quot;C:\Python314\Lib\configparser.py&quot;, line 761, in read
+    self._read(fp, filename)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File &quot;C:\Python314\Lib\configparser.py&quot;, line 1079, in _read
+    ParsingError._raise_all(self._read_inner(fp, fpname))
+                            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File &quot;C:\Python314\Lib\configparser.py&quot;, line 1107, in _read_inner
+    self._handle_rest(st, line, fpname)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File &quot;C:\Python314\Lib\configparser.py&quot;, line 1131, in _handle_rest
+    raise MissingSectionHeaderError(fpname, st.lineno, line)
+configparser.MissingSectionHeaderError: File contains no section headers.
+file: &#x27;config.ini&#x27;, line: 1
+&#x27;\ufeff[recado]\n&#x27;
+<span class="tela-prompt">PS C:\projetos\entrega-tutorial&gt; </span><kbd>Format-Hex config.ini</kbd>
+
+
+           Caminho: C:\projetos\entrega-tutorial\config.ini
+
+           00 01 02 03 04 05 06 07 08 09 0A 0B 0C 0D 0E 0F
+
+00000000   EF BB BF 5B 72 65 63 61 64 6F 5D 0D 0A 74 65 78  ï»¿[recado]..tex
+00000010   74 6F 20 3D 20 42 6F 6D 20 64 69 61 0D 0A        to = Bom dia..</code></pre><p class="tela-nota"><strong>Repare:</strong> o Set-Content -Encoding UTF8 do PowerShell 5.1 gravou EF BB BF antes do [recado]. Lida com utf-8, a marca vira o caractere \ufeff grudado na primeira linha, e o configparser não acha a seção. No Bloco de Notas, o arquivo parece igual.</p></figure><figure class="code-block"><figcaption>Passo 5 · ler_config.py: com utf-8-sig</figcaption><pre><code>&quot;&quot;&quot;Tutorial da A29: lê o config.ini do recado. Uso: python ler_config.py&quot;&quot;&quot;
+import configparser
+
+ini = configparser.ConfigParser()
+# utf-8-sig: tira a marca BOM do começo do arquivo quando ela existe, e lê igual quando não existe.
+ini.read(&#x27;config.ini&#x27;, encoding=&#x27;utf-8-sig&#x27;)
+print(ini[&#x27;recado&#x27;][&#x27;texto&#x27;])
+</code></pre></figure><figure class="tela"><figcaption>Passo 5 · O mesmo config.ini, lido com utf-8-sig</figcaption><p>Troque o ler_config.py pelo do passo 5 e rode de novo, sem mudar o config.ini.</p><pre class="tela-tela" tabindex="0" aria-label="Tela do terminal: Passo 5 · O mesmo config.ini, lido com utf-8-sig"><code><span class="tela-prompt">PS C:\projetos\entrega-tutorial&gt; </span><kbd>python ler_config.py</kbd>
+Bom dia</code></pre><p class="tela-nota"><strong>Repare:</strong> o utf-8-sig tira a marca quando ela existe e lê igual quando não existe. É a correção do B4 no projeto.</p></figure></section><section id="pratica" data-stop="pratica"><h2>O pacote, conferido e testado lá <a class="section-source" href="leitura-0029-teste-cruzado-no-destino-e-distribuicao.html#pratica" aria-label="Versão para leitura: O pacote, conferido e testado lá">↗</a></h2><p>Continue no repositório do projeto, na raiz, com o .venv do build e o banco.ini. Rode verificar.py antes de começar. Uma pessoa opera e a outra confere; troquem os papéis depois do intervalo.</p><p>Antes do intervalo: o empacotar, o conferir, os testes e o LEIA-ME, até o conferir_pacote.py dar Pacote pronto. Depois: a troca de pacotes com outra dupla, o teste no destino, a correção do que falhou e a 1.1.1, e o pacote herdado. Se consultar IA, registre a ajuda recebida e confirme cada sugestão rodando os testes.</p><div class="workbench"><h3>empacotar.py: o .zip e o .sha256</h3><p>Salve na raiz do projeto e complete a função empacotar. Crie também o docs/LEIA-ME.txt (atividade do LEIA-ME): o empacotar o põe no pacote. Rode depois do conferir_executavel.py. Para ver a recusa, abra o kits.exe dentro do dist e empacote de novo; depois gere o build de novo. Entrega: empacotar.py.</p><p>Concluído quando: O .zip sai em dist\kits-&lt;versão&gt;-win64.zip, com tudo dentro de kits-&lt;versão&gt;/, o banco.exemplo.ini e o LEIA-ME.txt ao lado do kits.exe, e o .sha256 confere com o Get-FileHash; um build onde o kits.exe rodou é recusado com os nomes das sobras.</p><details><summary>Dica para realizar a atividade</summary><p>O segundo argumento do ZipFile.write é o caminho dentro do .zip: monte-o com o nome da pasta e o relative_to.</p></details><pre><code id="work-empacotar">&quot;&quot;&quot;Empacota o build conferido para ir a outro computador (A29).
+
+Uso, na raiz do projeto, depois do conferir_executavel.py:
+    .\\.venv\\Scripts\\python.exe empacotar.py
+
+Gera, ao lado da pasta do build, no dist:
+    kits-&lt;versão&gt;-win64.zip          a pasta do build, com o banco.exemplo.ini e o LEIA-ME.txt de quem instala
+    kits-&lt;versão&gt;-win64.zip.sha256   o SHA-256 do .zip, para quem recebe conferir que chegou inteiro
+Recusa uma pasta de build onde o kits.exe já rodou: o que ele grava não vai para quem recebe.
+&quot;&quot;&quot;
+from pathlib import Path
+import hashlib
+import sys
+import zipfile
+
+from conferir_executavel import pasta_do_build
+
+RAIZ = Path(__file__).resolve().parent
+# Vão para a raiz do pacote, ao lado do kits.exe: quem instala precisa deles, e o build não os tem.
+JUNTO = (&#x27;banco.exemplo.ini&#x27;, &#x27;docs/LEIA-ME.txt&#x27;)
+# O que o kits.exe grava ao lado dele quando roda. Num build onde ele rodou, o banco.ini tem a senha de quem testou.
+SOBRAS = (&#x27;banco.ini&#x27;, &#x27;erros.log&#x27;, &#x27;importacoes.log&#x27;, &#x27;diagnostico.txt&#x27;)
+
+
+def sobras(pasta):
+    &quot;&quot;&quot;Os nomes de SOBRAS que estão na pasta do build, em ordem.&quot;&quot;&quot;
+    return sorted(nome for nome in SOBRAS if (Path(pasta) / nome).exists())
+
+
+def sha256(caminho):
+    &quot;&quot;&quot;O SHA-256 do arquivo em hexadecimal minúsculo, lido em blocos: o .zip tem dezenas de MB.&quot;&quot;&quot;
+    resumo = hashlib.sha256()
+    with open(caminho, &#x27;rb&#x27;) as arquivo:
+        for bloco in iter(lambda: arquivo.read(1 &lt;&lt; 20), b&#x27;&#x27;):
+            resumo.update(bloco)
+    return resumo.hexdigest()
+
+
+def empacotar(pasta, raiz=RAIZ):
+    &quot;&quot;&quot;Gera pasta.name-win64.zip e o .sha256 dele ao lado da pasta do build, e devolve o caminho do .zip.
+
+    No .zip, tudo fica dentro de uma pasta com o nome do build (kits-1.1.1/), em ordem de caminho, e os arquivos de
+    JUNTO vão para a raiz dela, ao lado do kits.exe. Recusa com ValueError uma pasta com sobras, dizendo quais.
+    O .sha256 tem uma linha: o hash, dois espaços e o nome do .zip.&quot;&quot;&quot;
+    ...
+
+
+
+def main(escrever=print, pasta=None):
+    pasta = Path(pasta or pasta_do_build())
+    if not (pasta / &#x27;kits.exe&#x27;).is_file():
+        escrever(f&#x27;FALTA  {pasta} sem o kits.exe: gere o build e rode o conferir_executavel.py antes&#x27;)
+        return 1
+    try:
+        pacote = empacotar(pasta)
+    except ValueError as erro:
+        escrever(f&#x27;FALTA  {erro}&#x27;)
+        return 1
+    escrever(f&#x27;Pacote: {pacote}&#x27;)
+    escrever(f&#x27;SHA-256: {sha256(pacote)}&#x27;)
+    escrever(&#x27;Confira com o conferir_pacote.py antes de mandar o .zip e o .sha256.&#x27;)
+    return 0
+
+
+if __name__ == &#x27;__main__&#x27;:
+    sys.exit(main())
+</code></pre><div class="atelier" data-source="work-empacotar" data-filename="empacotar.py" data-execution=".\.venv\Scripts\python.exe empacotar.py, na raiz do projeto."></div><p>.\.venv\Scripts\python.exe empacotar.py, na raiz do projeto.</p></div><div class="workbench"><h3>conferir_pacote.py: o .zip antes de sair</h3><p>Salve na raiz do projeto e complete conferir_hash e conferir_lista. Rode depois do empacotar.py. Para ver cada FALTA, apague o .sha256, ou compacte à mão com Compress-Archive dist\kits-&lt;versão&gt;\* e confira esse .zip pelo caminho. Entrega: conferir_pacote.py.</p><p>Concluído quando: Depois do empacotar.py, termina com Pacote pronto e código 0; com o .zip mudado depois do hash, sem a pasta da versão ou com uma sobra, dá FALTA com o que fazer e código 1.</p><details><summary>Dica para realizar a atividade</summary><p>PurePosixPath(nome).parts separa o caminho de dentro do .zip em partes; a primeira é a pasta.</p></details><pre><code id="work-conferir-pacote">&quot;&quot;&quot;Confere o pacote que vai para outro computador (A29): o .zip do empacotar.py e o .sha256 dele.
+
+Uso, na raiz do projeto, depois do empacotar.py, ou com o caminho de um .zip recebido:
+    .\\.venv\\Scripts\\python.exe conferir_pacote.py [dist\\kits-1.1.1-win64.zip]
+
+Cada linha diz ok ou FALTA e, quando falta, o que fazer. Termina com 0 só se tudo estiver ok.
+Não extrai nada: lê a lista de arquivos do .zip.
+&quot;&quot;&quot;
+from pathlib import Path, PurePosixPath
+import sys
+import zipfile
+
+import kits
+from empacotar import SOBRAS, sha256
+
+RAIZ = Path(__file__).resolve().parent
+# Caminhos dentro da pasta do pacote: sem eles, quem instala não consegue abrir o kits.exe.
+OBRIGATORIOS = (&#x27;kits.exe&#x27;, &#x27;banco.exemplo.ini&#x27;, &#x27;LEIA-ME.txt&#x27;, &#x27;_internal/kits/recursos/tema.json&#x27;)
+# Em qualquer nível: as sobras de uma execução, o ORM (ADR 0001) e o PIL de um .venv sujo.
+PROIBIDOS = (*SOBRAS, &#x27;sqlalchemy&#x27;, &#x27;PIL&#x27;)
+
+
+def pacote_da_versao(raiz=RAIZ, versao=kits.__version__):
+    return Path(raiz) / &#x27;dist&#x27; / f&#x27;kits-{versao}-win64.zip&#x27;
+
+
+def conferir_hash(pacote):
+    &quot;&quot;&quot;(&#x27;Hash&#x27;, ok, detalhe): o .sha256 ao lado do .zip existe, e o hash que ele traz é o do .zip, em maiúsculas
+    ou minúsculas (o Get-FileHash do PowerShell mostra em maiúsculas).&quot;&quot;&quot;
+    ...
+
+
+
+def conferir_lista(pacote):
+    &quot;&quot;&quot;(&#x27;Conteúdo&#x27;, ok, detalhe): o .zip abre; tudo está dentro da pasta com o nome do pacote sem o -win64.zip
+    (kits-1.1.1/); os OBRIGATORIOS estão nela; e nenhuma parte de nenhum caminho tem um nome de PROIBIDOS.
+    O detalhe lista cada problema.&quot;&quot;&quot;
+    ...
+
+
+
+def conferir_tudo(pacote=None):
+    pacote = Path(pacote or pacote_da_versao())
+    if not pacote.is_file():
+        return [(&#x27;Pacote&#x27;, False, f&#x27;{pacote} não existe: rode o empacotar.py&#x27;)]
+    return [(&#x27;Pacote&#x27;, True, str(pacote)), conferir_hash(pacote), conferir_lista(pacote)]
+
+
+def main(escrever=print, resultados=None, pacote=None):
+    resultados = conferir_tudo(pacote) if resultados is None else resultados
+    for nome, ok, detalhe in resultados:
+        escrever(f&quot;{&#x27;ok&#x27; if ok else &#x27;FALTA&#x27;:&lt;7}{nome:&lt;10}{detalhe}&quot;)
+    faltas = sum(1 for _, ok, _ in resultados if not ok)
+    escrever(&#x27;Pacote pronto.&#x27; if faltas == 0 else f&#x27;{faltas} item(ns) faltando: resolva de cima para baixo.&#x27;)
+    return 0 if faltas == 0 else 1
+
+
+if __name__ == &#x27;__main__&#x27;:
+    sys.exit(main(pacote=sys.argv[1] if len(sys.argv) &gt; 1 else None))
+</code></pre><div class="atelier" data-source="work-conferir-pacote" data-filename="conferir_pacote.py" data-execution=".\.venv\Scripts\python.exe conferir_pacote.py; $LASTEXITCODE, na raiz do projeto."></div><p>.\.venv\Scripts\python.exe conferir_pacote.py; $LASTEXITCODE, na raiz do projeto.</p></div><div class="workbench"><h3>tests/test_distribuicao.py: o pacote sem gerar o executável</h3><p>Salve em tests/test_distribuicao.py e escreva os dois primeiros testes marcados com Complete; o terceiro fica para a correção, depois do teste no destino. Ponha tests.test_distribuicao no grupo sem banco nem janela do verificar.py. O test_roteiro_do_destino_preenchido falha até a outra dupla devolver o roteiro: é o teste lembrando que o pacote ainda não foi testado lá. Entrega: tests/test_distribuicao.py e verificar.py.</p><p>Concluído quando: Sem MySQL e sem build, todos passam menos o do roteiro, que passa depois do teste no destino; o da recusa falha se o empacotar ignorar as sobras.</p><details><summary>Dica para realizar a atividade</summary><p>Para cortar o .zip: self.pacote.write_bytes(self.pacote.read_bytes()[:40]).</p></details><pre><code id="work-testes-distribuicao">&quot;&quot;&quot;A distribuição (A29) sem gerar o executável: o empacotar.py e o conferir_pacote.py numa pasta de build de
+mentira, o roteiro do teste no destino preenchido e os dois defeitos que o destino achou (B3 e B4).&quot;&quot;&quot;
+import re
+import tempfile
+import unittest
+import zipfile
+from pathlib import Path
+
+import conferir_pacote as conferir
+import empacotar
+from kits import banco
+
+RAIZ = Path(__file__).resolve().parent.parent
+
+
+def build(pasta, extras=()):
+    &quot;&quot;&quot;Uma pasta de build de mentira, com o que o conferir olha e os extras pedidos ao lado do kits.exe.&quot;&quot;&quot;
+    (pasta / &#x27;_internal&#x27; / &#x27;kits&#x27; / &#x27;recursos&#x27;).mkdir(parents=True)
+    (pasta / &#x27;kits.exe&#x27;).write_bytes(b&#x27;MZ&#x27;)
+    (pasta / &#x27;_internal&#x27; / &#x27;kits&#x27; / &#x27;recursos&#x27; / &#x27;tema.json&#x27;).write_text(&#x27;{}&#x27;, encoding=&#x27;utf-8&#x27;)
+    for nome in extras:
+        (pasta / nome).write_text(&#x27;sobra&#x27;, encoding=&#x27;utf-8&#x27;)
+    return pasta
+
+
+def zipar(pacote, nomes):
+    &quot;&quot;&quot;Um .zip com os nomes pedidos (conteúdo de mentira) e o .sha256 certo ao lado.&quot;&quot;&quot;
+    with zipfile.ZipFile(pacote, &#x27;w&#x27;) as zipado:
+        for nome in nomes:
+            zipado.writestr(nome, &#x27;x&#x27;)
+    Path(f&#x27;{pacote}.sha256&#x27;).write_text(f&#x27;{empacotar.sha256(pacote)}  {pacote.name}\n&#x27;, encoding=&#x27;ascii&#x27;)
+    return pacote
+
+
+CERTO = [&#x27;kits-9.9.9/kits.exe&#x27;, &#x27;kits-9.9.9/banco.exemplo.ini&#x27;, &#x27;kits-9.9.9/LEIA-ME.txt&#x27;,
+         &#x27;kits-9.9.9/_internal/kits/recursos/tema.json&#x27;]
+
+
+class TestEmpacotar(unittest.TestCase):
+    def setUp(self):
+        self.pasta = build(Path(tempfile.mkdtemp(), &#x27;kits-9.9.9&#x27;))
+
+    def test_tudo_dentro_da_pasta_da_versao(self):
+        pacote = empacotar.empacotar(self.pasta)
+        self.assertEqual(pacote.name, &#x27;kits-9.9.9-win64.zip&#x27;)
+        with zipfile.ZipFile(pacote) as zipado:
+            nomes = zipado.namelist()
+        self.assertEqual(nomes, [&#x27;kits-9.9.9/_internal/kits/recursos/tema.json&#x27;, &#x27;kits-9.9.9/kits.exe&#x27;,
+                                 &#x27;kits-9.9.9/banco.exemplo.ini&#x27;, &#x27;kits-9.9.9/LEIA-ME.txt&#x27;])
+
+    def test_pacote_leva_o_exemplo_e_o_leia_me(self):
+        &quot;&quot;&quot;B3: o aviso do kits.exe manda copiar o banco.exemplo.ini, que o build não tem.&quot;&quot;&quot;
+        with zipfile.ZipFile(empacotar.empacotar(self.pasta)) as zipado:
+            nomes = set(zipado.namelist())
+        self.assertLessEqual({&#x27;kits-9.9.9/banco.exemplo.ini&#x27;, &#x27;kits-9.9.9/LEIA-ME.txt&#x27;}, nomes)
+
+    def test_sha256_confere_com_o_zip(self):
+        pacote = empacotar.empacotar(self.pasta)
+        linha = Path(f&#x27;{pacote}.sha256&#x27;).read_text(encoding=&#x27;ascii&#x27;).strip()
+        self.assertEqual(linha, f&#x27;{empacotar.sha256(pacote)}  kits-9.9.9-win64.zip&#x27;)
+        self.assertRegex(linha, r&#x27;^[0-9a-f]{64}  &#x27;)
+
+    # Complete: com um erros.log e um banco.ini na pasta, empacotar dá ValueError com &quot;banco.ini, erros.log&quot;
+    # na mensagem, e o .zip não é gerado.
+
+
+
+class TestConferirPacote(unittest.TestCase):
+    def setUp(self):
+        self.pacote = Path(tempfile.mkdtemp(), &#x27;kits-9.9.9-win64.zip&#x27;)
+
+    def test_pacote_do_empacotar_passa(self):
+        pacote = empacotar.empacotar(build(Path(tempfile.mkdtemp(), &#x27;kits-9.9.9&#x27;)))
+        self.assertEqual([ok for _, ok, _ in conferir.conferir_tudo(pacote)], [True, True, True])
+
+    # Complete: zipar(self.pacote, CERTO), depois deixe só os 40 primeiros bytes do .zip: o conferir_hash dá
+    # FALTA com &quot;pela metade&quot; no detalhe, e o conferir_lista também dá FALTA.
+
+    def test_hash_em_maiusculas_confere(self):
+        zipar(self.pacote, CERTO)
+        sha = Path(f&#x27;{self.pacote}.sha256&#x27;)
+        sha.write_text(sha.read_text(encoding=&#x27;ascii&#x27;).upper(), encoding=&#x27;ascii&#x27;)
+        self.assertTrue(conferir.conferir_hash(self.pacote)[1])
+
+    def test_sobras_em_qualquer_nivel_faltam(self):
+        zipar(self.pacote, CERTO + [&#x27;kits-9.9.9/erros.log&#x27;, &#x27;kits-9.9.9/_internal/sqlalchemy/__init__.py&#x27;])
+        nome, ok, detalhe = conferir.conferir_lista(self.pacote)
+        self.assertFalse(ok)
+        self.assertIn(&#x27;erros.log no pacote&#x27;, detalhe)
+        self.assertIn(&#x27;sqlalchemy no pacote&#x27;, detalhe)
+
+    def test_sem_a_pasta_da_versao_falta(self):
+        zipar(self.pacote, [n.replace(&#x27;kits-9.9.9/&#x27;, &#x27;kits/&#x27;) for n in CERTO])
+        nome, ok, detalhe = conferir.conferir_lista(self.pacote)
+        self.assertFalse(ok)
+        self.assertIn(&#x27;fora da pasta kits-9.9.9/&#x27;, detalhe)
+        self.assertIn(&#x27;falta kits.exe&#x27;, detalhe)
+
+    def test_codigo_de_saida(self):
+        linhas = []
+        self.assertEqual(conferir.main(linhas.append, [(&#x27;Hash&#x27;, True, &#x27;confere&#x27;)]), 0)
+        self.assertEqual(linhas[-1], &#x27;Pacote pronto.&#x27;)
+        self.assertEqual(conferir.main(linhas.append, [(&#x27;Hash&#x27;, False, &#x27;peça de novo&#x27;)]), 1)
+        self.assertTrue(linhas[-2].startswith(&#x27;FALTA&#x27;))
+
+
+class TestDestino(unittest.TestCase):
+    # Complete depois do teste no destino (B4): o banco.exemplo.ini gravado com encoding=&#x27;utf-8-sig&#x27; num
+    # banco.ini temporário começa com os bytes da marca BOM, e banco.ler_config(&#x27;mysql&#x27;, caminho) lê o user.
+
+    def test_roteiro_do_destino_preenchido(self):
+        texto = (RAIZ / &#x27;docs&#x27; / &#x27;teste-destino.md&#x27;).read_text(encoding=&#x27;utf-8&#x27;)
+        casos = re.findall(r&#x27;(?m)^\| (T\d) \|(.*)\|\s*$&#x27;, texto)
+        self.assertEqual([c for c, _ in casos], [f&#x27;T{n}&#x27; for n in range(1, 7)])
+        for caso, resto in casos:
+            with self.subTest(caso):
+                colunas = [c.strip() for c in re.split(r&#x27;(?&lt;!\\)\|&#x27;, resto)]  # o \\| é uma barra dentro da célula
+                self.assertTrue(colunas[2], &#x27;caso sem o que aconteceu&#x27;)
+                self.assertIn(colunas[3], (&#x27;passou&#x27;, &#x27;falhou&#x27;))
+        self.assertRegex(texto, r&#x27;(?m)^- Pacote: kits-\d+\.\d+\.\d+-win64\.zip, SHA-256 [0-9a-fA-F]{16}&#x27;)
+</code></pre><div class="atelier" data-source="work-testes-distribuicao" data-filename="test_distribuicao.py" data-execution=".\.venv\Scripts\python.exe -m unittest -v tests.test_distribuicao, na raiz do projeto."></div><p>.\.venv\Scripts\python.exe -m unittest -v tests.test_distribuicao, na raiz do projeto.</p></div><div class="workbench"><h3>docs/LEIA-ME.txt, executavel.md e README</h3><p>Escreva o docs/LEIA-ME.txt a partir do modelo, para quem instala e não conhece o projeto: texto simples, sem Markdown, com o comando do hash pronto para copiar. No docs/executavel.md, troque a seção Distribuir da 1.1.0 pelos dois comandos (empacotar e conferir_pacote), o que vai no pacote e o teste no destino, e ponha nos problemas comuns o False do hash e o aviso do SmartScreen. No README, ponha os dois comandos no bloco do Executável e a linha do MissingSectionHeaderError nos problemas comuns. No banco.exemplo.ini, troque a primeira linha do comentário: o arquivo é copiado também ao lado do kits.exe. O tests.test_documentacao vai reclamar do import de conferir_executavel no empacotar.py: ele confere que todo import tem pacote no requirements. Ensine a ele que um script da raiz do projeto não é pacote: na condição do test_traz_os_pacotes_que_o_codigo_importa, acrescente or (RAIZ / f&#x27;{modulo}.py&#x27;).is_file(). Entrega: docs/LEIA-ME.txt, docs/executavel.md, README.md, banco.exemplo.ini e tests/test_documentacao.py.</p><p>Concluído quando: Outra dupla instala o pacote só com o LEIA-ME; o tests.test_documentacao passa e ainda recusa um import de pacote que não está no requirements.</p><details><summary>Dica para realizar a atividade</summary><p>Quem instala abre o .zip no Explorador e lê o LEIA-ME antes de extrair: o primeiro passo é o hash.</p></details><pre><code id="work-leia-me">Kits de laboratório: como instalar o kits.exe
+==============================================
+
+(Para quem instala num computador sem Python: o que precisa ter antes.)
+
+1. (Conferir que o .zip chegou inteiro, com o comando do Get-FileHash e o que
+   fazer com True e com False.)
+
+2. (Extrair: onde, e o que não pode ficar para trás.)
+
+3. (Criar o banco.ini a partir do banco.exemplo.ini.)
+
+4. (Abrir, e como saber qual versão abriu.)
+
+Se algo der errado
+------------------
+(Os avisos que quem instala pode ver, e o que fazer em cada um.)
+</code></pre><div class="atelier" data-source="work-leia-me" data-filename="LEIA-ME.txt" data-execution=".\.venv\Scripts\python.exe -m unittest -v tests.test_documentacao, na raiz do projeto."></div><p>.\.venv\Scripts\python.exe -m unittest -v tests.test_documentacao, na raiz do projeto.</p></div><div class="workbench"><h3>docs/teste-destino.md: o pacote de outra dupla</h3><p>Troque pacotes com outra dupla: mande o .zip e o .sha256 pela pasta da turma. Com o pacote da outra dupla, entre na conta do Windows sem o projeto, siga só o LEIA-ME.txt e execute os seis casos do roteiro, preenchendo o que aconteceu e passou ou falhou. Não conserte nada e não pergunte nada à outra dupla: o que faltou no LEIA-ME também é resultado. Devolva o roteiro preenchido; a outra dupla o salva em docs/teste-destino.md do projeto dela, e vocês salvam o que receberem. Entrega: docs/teste-destino.md com o teste do seu pacote.</p><p>Concluído quando: Os seis casos têm o que aconteceu e o resultado, o pacote tem o hash, e cada caso que falhou tem um bug no docs/bugs.md.</p><details><summary>Dica para realizar a atividade</summary><p>No T5, pare o serviço do MySQL só na conta de teste, ou use no banco.ini uma porta onde não há servidor.</p></details><pre><code id="work-teste-destino"># Teste no destino
+
+O teste de aceitação do `kits.exe` num computador que nunca viu o projeto. Quem testa não é quem gerou: recebe só
+o `.zip` e o `.sha256`, segue o `LEIA-ME.txt` e registra o que aconteceu, sem consertar nada. Cada caso que falhou
+vira um bug no `docs/bugs.md`.
+
+- Pacote: kits-&lt;versão&gt;-win64.zip, SHA-256 (os 16 primeiros dígitos)
+- Testado por: (dupla), em (data), em (computador e conta)
+- MySQL: o do laboratório, com o banco `kits` e o usuário `kits_app`
+
+| Caso | O que fazer | Esperado | Obtido | Resultado |
+|---|---|---|---|---|
+| T1 | Conferir o hash do `.zip` com o comando do LEIA-ME | `True` |  |  |
+| T2 | Extrair em `C:\kits` e abrir o `kits.exe` sem o `banco.ini` | Aviso com a pasta, sem abrir a janela |  |  |
+| T3 | Criar o `banco.ini` como o LEIA-ME manda (Bloco de Notas) e abrir | Janela com os kits e a versão no título |  |  |
+| T4 | Criar o kit Teste com 1 Cabo, fechar e abrir de novo | O kit continua lá |  |  |
+| T5 | Parar o MySQL e abrir | Aviso de sem conexão na janela, e não Erro inesperado |  |  |
+| T6 | Criar o `banco.ini` pelo PowerShell, como o suporte faz em vários computadores: `(Get-Content banco.exemplo.ini) -replace &#x27;troque-esta-senha&#x27;, &#x27;&lt;senha&gt;&#x27; \| Set-Content -Encoding UTF8 banco.ini` | Janela com os kits |  |  |
+
+## Defeitos
+
+(Cada caso que falhou: o número do bug no docs/bugs.md e o reteste.)
+</code></pre><div class="atelier" data-source="work-teste-destino" data-filename="teste-destino.md" data-execution=".\.venv\Scripts\python.exe -m unittest tests.test_distribuicao.TestDestino, na raiz do projeto."></div><p>.\.venv\Scripts\python.exe -m unittest tests.test_distribuicao.TestDestino, na raiz do projeto.</p></div><div class="workbench"><h3>B4, a correção e a 1.1.1</h3><p>Registre no docs/bugs.md, acima do B2, cada caso que falhou no destino, com o modelo da A26; o B3 vem pronto. Escreva o teste de regressão do B4 (o terceiro Complete do tests/test_distribuicao.py) e veja-o falhar antes de corrigir o kits/banco.py. Suba o __version__ para 1.1.1, escreva a 1.1.1 no CHANGELOG, gere o build, empacote e confira; peça à outra dupla o reteste dos casos que falharam. Depois do commit: git tag v1.1.1. Entrega: docs/bugs.md, kits/banco.py, tests/test_distribuicao.py, kits/__init__.py, CHANGELOG.md e a tag.</p><p>Concluído quando: O teste do B4 falha com o kits/banco.py da 1.1.0 e passa com a correção; o reteste do T6 com o pacote 1.1.1 passou; o CHANGELOG começa na 1.1.1.</p><details><summary>Dica para realizar a atividade</summary><p>O B4 aparece como erro inesperado: a primeira linha do traceback no erros.log que é do projeto diz onde ler.</p></details><pre><code id="work-correcao">## B4 · (o que quem usa viu, em poucas palavras)
+
+- **Sintoma:** 
+- **Reprodução:** 
+- **Commit de origem:** 
+- **Causa:** 
+- **Correção:** 
+- **Teste de regressão:** 
+
+## B3 · O aviso manda copiar um arquivo que não veio
+
+- **Sintoma:** no laboratório, o `kits.exe` 1.1.0 sem `banco.ini` avisa `Copie o banco.exemplo.ini para banco.ini nessa pasta`, mas a pasta recebida não tem o `banco.exemplo.ini`.
+- **Reprodução:** compacte o `dist\kits-1.1.0` como o `docs/executavel.md` da 1.1.0 manda e liste o `.zip`: só o `kits.exe` e o `_internal`.
+- **Commit de origem:** o da A28 que criou o `kits.spec`: o `datas` leva só os recursos, e o `banco.exemplo.ini` fica na raiz do projeto.
+- **Causa:** o pacote era a pasta do build, e o build só tem o que o aplicativo lê. O que quem instala precisa ler não estava em lugar nenhum.
+- **Correção:** `empacotar.py` põe o `banco.exemplo.ini` e o `docs/LEIA-ME.txt` na raiz do pacote, ao lado do `kits.exe`; o `conferir_pacote.py` recusa um `.zip` sem eles.
+- **Teste de regressão:** `tests.test_distribuicao.TestEmpacotar.test_pacote_leva_o_exemplo_e_o_leia_me`.
+</code></pre><div class="atelier" data-source="work-correcao" data-filename="bugs.md" data-execution=".\.venv\Scripts\python.exe verificar.py, na raiz do projeto; depois git tag v1.1.1."></div><p>.\.venv\Scripts\python.exe verificar.py, na raiz do projeto; depois git tag v1.1.1.</p></div><div class="workbench"><h3>O pacote herdado: quatro relatos</h3><p>Os quatro relatos da partida vieram deste pacote. Salve na raiz do projeto, rode e confira o .zip que ele grava com o conferir_pacote.py, passando o caminho. Para cada relato, registre a linha do conferir que o explica e a correção. Apague a pasta herdado e o montar_herdado.py antes do commit. Entrega: a tabela no registro desta página.</p><p>Concluído quando: Os quatro relatos têm a linha do conferir e a correção, e a dupla explica por que o .sha256 não confere.</p><details><summary>Dica para realizar a atividade</summary><p>Um dos problemas está no próprio montar_herdado.py, na ordem em que as coisas foram feitas.</p></details><pre><code id="work-pacote-herdado">&quot;&quot;&quot;O pacote herdado (A29). Uso, na raiz do projeto: python montar_herdado.py
+
+Grava herdado\\kits-1.1.0-win64.zip e o .sha256 que veio com ele, como chegaram ao laboratório. É de mentira: o
+kits.exe é texto. Para examinar: python conferir_pacote.py herdado\\kits-1.1.0-win64.zip
+&quot;&quot;&quot;
+import hashlib
+import zipfile
+from pathlib import Path
+
+pasta = Path(&#x27;herdado&#x27;)
+pasta.mkdir(exist_ok=True)
+pacote = pasta / &#x27;kits-1.1.0-win64.zip&#x27;
+# Compactado com Compress-Archive dist\kits-1.1.0\* depois de abrir o kits.exe dentro do dist para testar.
+with zipfile.ZipFile(pacote, &#x27;w&#x27;) as zipado:
+    zipado.writestr(&#x27;kits.exe&#x27;, &#x27;MZ: de mentira&#x27;)
+    zipado.writestr(&#x27;_internal/kits/recursos/tema.json&#x27;, &#x27;{}&#x27;)
+    zipado.writestr(&#x27;banco.ini&#x27;, &#x27;[DEFAULT]\nuser = kits_app\npassword = senha-da-equipe-anterior\n&#x27;)
+    zipado.writestr(&#x27;importacoes.log&#x27;, &#x27;2026-12-09 10:12:03 INFO importados 6 itens\n&#x27;)
+(pasta / &#x27;kits-1.1.0-win64.zip.sha256&#x27;).write_text(
+    f&#x27;{hashlib.sha256(pacote.read_bytes()).hexdigest()}  {pacote.name}\n&#x27;, encoding=&#x27;ascii&#x27;)
+# Depois do .sha256, alguém lembrou do erro da véspera e pôs o erros.log no .zip, para o suporte ver.
+with zipfile.ZipFile(pacote, &#x27;a&#x27;) as zipado:
+    zipado.writestr(&#x27;erros.log&#x27;, &#x27;2026-12-09 10:15:41 ERROR erro inesperado fora da janela\n&#x27;)
+print(f&#x27;{pacote} e {pacote.name}.sha256 em {pasta.resolve()}&#x27;)
+</code></pre><div class="atelier" data-source="work-pacote-herdado" data-filename="montar_herdado.py" data-execution=".\.venv\Scripts\python.exe montar_herdado.py; .\.venv\Scripts\python.exe conferir_pacote.py herdado\kits-1.1.0-win64.zip"></div><p>.\.venv\Scripts\python.exe montar_herdado.py; .\.venv\Scripts\python.exe conferir_pacote.py herdado\kits-1.1.0-win64.zip</p></div><div class="workbench"><h3>Bônus: o mesmo build, o mesmo hash?</h3><p>Rode o empacotar.py duas vezes seguidas e anote o hash. Gere o build de novo, sem mudar o código, empacote e anote. Para achar o que mudou, compare os hashes de cada arquivo das duas pastas do build: Get-ChildItem -Recurse -File | Get-FileHash, guardando a primeira pasta antes do build novo. Entrega (opcional): a tabela e a conclusão no registro desta página.</p><p>Concluído quando: A tabela tem hashes de verdade, e a conclusão diz o que um hash igual garante e o que não garante.</p><details><summary>Dica para realizar a atividade</summary><p>O .zip guarda a data de cada arquivo, além do conteúdo.</p></details><pre><code id="work-bonus-reprodutivel"># O mesmo build, o mesmo hash?
+
+| Situação | SHA-256 do .zip (16 primeiros) | Igual ao primeiro? |
+|---|---|---|
+| empacotar.py |  |  |
+| empacotar.py de novo, sem novo build |  |  |
+| Novo build do mesmo código e empacotar.py |  |  |
+
+## O que mudou entre os builds
+
+## Conclusão
+</code></pre><div class="atelier" data-source="work-bonus-reprodutivel" data-filename="reprodutivel.md" data-execution=".\.venv\Scripts\python.exe empacotar.py, duas vezes; depois o build e o empacotar de novo."></div><p>.\.venv\Scripts\python.exe empacotar.py, duas vezes; depois o build e o empacotar de novo.</p></div></section><section id="auditoria" data-stop="auditoria"><h2>O pacote chegou inteiro? <a class="section-source" href="leitura-0029-teste-cruzado-no-destino-e-distribuicao.html#auditoria" aria-label="Versão para leitura: O pacote chegou inteiro?">↗</a></h2><p>Responda às perguntas, classifique as situações e julgue os achados da revisão. Sempre que puder, confira empacotando, rodando o conferir_pacote ou o Get-FileHash antes de decidir. A correção é feita com o professor depois da tentativa.</p><fieldset data-question="q01"><legend>Um byte do .zip mudou no caminho. O que acontece com o SHA-256?</legend><div class="question-options"><label class="option"><input type="radio" name="q01" value="Muda inteiro, e não diz qual byte mudou" autocomplete="off">Muda inteiro, e não diz qual byte mudou</label><label class="option"><input type="radio" name="q01" value="Muda só o último dígito" autocomplete="off">Muda só o último dígito</label><label class="option"><input type="radio" name="q01" value="Continua igual, porque o .zip ainda abre" autocomplete="off">Continua igual, porque o .zip ainda abre</label><label class="option"><input type="radio" name="q01" value="Muda e mostra a posição do byte" autocomplete="off">Muda e mostra a posição do byte</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>Compare os hashes do passo 3 do tutorial.</p></details></fieldset><fieldset data-question="q02"><legend>Quem deve fazer o teste no destino do pacote da sua dupla?</legend><div class="question-options"><label class="option"><input type="radio" name="q02" value="Outra dupla, só com o LEIA-ME" autocomplete="off">Outra dupla, só com o LEIA-ME</label><label class="option"><input type="radio" name="q02" value="A sua dupla, que sabe o que fazer quando falha" autocomplete="off">A sua dupla, que sabe o que fazer quando falha</label><label class="option"><input type="radio" name="q02" value="O professor, no computador dele" autocomplete="off">O professor, no computador dele</label><label class="option"><input type="radio" name="q02" value="Ninguém: o conferir_pacote já testou" autocomplete="off">Ninguém: o conferir_pacote já testou</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>Releia o que o outro computador não tem.</p></details></fieldset><fieldset data-question="q03"><legend>O que o Set-Content -Encoding UTF8 do Windows PowerShell 5.1 grava no começo do arquivo?</legend><div class="question-options"><label class="option"><input type="radio" name="q03" value="Os bytes EF BB BF, a marca BOM" autocomplete="off">Os bytes EF BB BF, a marca BOM</label><label class="option"><input type="radio" name="q03" value="Nada: só o texto" autocomplete="off">Nada: só o texto</label><label class="option"><input type="radio" name="q03" value="Os bytes FF FE, de UTF-16" autocomplete="off">Os bytes FF FE, de UTF-16</label><label class="option"><input type="radio" name="q03" value="Uma linha em branco" autocomplete="off">Uma linha em branco</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>Olhe o Format-Hex do passo 4.</p></details></fieldset><div id="audit-list"><article class="audit-item" id="au01"><fieldset data-question="au01"><legend>A dupla mandou o .zip pela pasta da turma e o .sha256 pelo chat, para os dois não se perderem juntos.</legend><div class="question-options"><label class="option"><input type="radio" name="au01" value="É problema" autocomplete="off">É problema</label><label class="option"><input type="radio" name="au01" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>O .sha256 protege contra o quê, e o que muda se ele vier por outro caminho?</p></details></fieldset><label><input class="discussion" type="checkbox" value="au01"> Marcar para discussão</label></article><article class="audit-item" id="au02"><fieldset data-question="au02"><legend>Para testar, a dupla abriu o kits.exe dentro do dist com o banco.ini e, em seguida, rodou o empacotar.py.</legend><div class="question-options"><label class="option"><input type="radio" name="au02" value="É problema" autocomplete="off">É problema</label><label class="option"><input type="radio" name="au02" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>O que o kits.exe grava ao lado dele quando roda?</p></details></fieldset><label><input class="discussion" type="checkbox" value="au02"> Marcar para discussão</label></article><article class="audit-item" id="au03"><fieldset data-question="au03"><legend>Durante o teste no destino, o T6 falhou, e a dupla que testava trocou o banco.ini para o T6 passar e marcou passou.</legend><div class="question-options"><label class="option"><input type="radio" name="au03" value="É problema" autocomplete="off">É problema</label><label class="option"><input type="radio" name="au03" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>Para que serve o roteiro, se quem testa conserta?</p></details></fieldset><label><input class="discussion" type="checkbox" value="au03"> Marcar para discussão</label></article><article class="audit-item" id="au04"><fieldset data-question="au04"><legend>O pacote foi compactado com Compress-Archive dist\kits-1.1.1\*.</legend><div class="question-options"><label class="option"><input type="radio" name="au04" value="É problema" autocomplete="off">É problema</label><label class="option"><input type="radio" name="au04" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>Releia o relato 4.</p></details></fieldset><label><input class="discussion" type="checkbox" value="au04"> Marcar para discussão</label></article><article class="audit-item" id="au05"><fieldset data-question="au05"><legend>O B4 foi corrigido com utf-8-sig e um teste que grava o banco.ini com a marca BOM e lê o user.</legend><div class="question-options"><label class="option"><input type="radio" name="au05" value="É problema" autocomplete="off">É problema</label><label class="option"><input type="radio" name="au05" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>O teste falharia com a 1.1.0?</p></details></fieldset><label><input class="discussion" type="checkbox" value="au05"> Marcar para discussão</label></article><article class="audit-item" id="au06"><fieldset data-question="au06"><legend>O LEIA-ME manda desligar o SmartScreen para o kits.exe abrir sem aviso.</legend><div class="question-options"><label class="option"><input type="radio" name="au06" value="É problema" autocomplete="off">É problema</label><label class="option"><input type="radio" name="au06" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p><details class="reasoning-hint"><summary>Dica para raciocinar</summary><p>O que o aviso protege, e quem decide sobre ele no laboratório?</p></details></fieldset><label><input class="discussion" type="checkbox" value="au06"> Marcar para discussão</label></article></div><article class="audit-case" id="caso-hash"><p>Outra dupla escreveu esta conferência para o LEIA-ME, e uma ferramenta de revisão listou três achados. Julgue cada um: é problema real ou não?</p><pre><code>Get-FileHash .\kits-1.1.1-win64.zip
+# Compare o Hash com o .sha256. Se os 8 primeiros dígitos forem iguais, está inteiro.
+</code></pre><fieldset data-question="ac-oito" data-claim="ac-oito"><legend>Oito dígitos iguais não garantem o .zip inteiro: o hash precisa ser comparado inteiro, e de preferência pelo -eq, não de olho.</legend><div class="question-options"><label class="option"><input type="radio" name="ac-oito" value="É problema real" autocomplete="off">É problema real</label><label class="option"><input type="radio" name="ac-oito" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p></fieldset><fieldset data-question="ac-maiusculas" data-claim="ac-maiusculas"><legend>O Get-FileHash mostra em maiúsculas e o .sha256 está em minúsculas: a comparação vai sempre dizer que são diferentes.</legend><div class="question-options"><label class="option"><input type="radio" name="ac-maiusculas" value="É problema real" autocomplete="off">É problema real</label><label class="option"><input type="radio" name="ac-maiusculas" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p></fieldset><fieldset data-question="ac-zip" data-claim="ac-zip"><legend>A conferência vem depois de extrair no LEIA-ME? Então um .zip pela metade pode ter deixado arquivos soltos antes de alguém conferir.</legend><div class="question-options"><label class="option"><input type="radio" name="ac-zip" value="É problema real" autocomplete="off">É problema real</label><label class="option"><input type="radio" name="ac-zip" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p></fieldset></article><article class="audit-case" id="caso-config"><p>Para o B4, outra dupla propôs esta correção no kits/banco.py. A revisão listou três achados. Julgue cada um.</p><pre><code>texto = caminho.read_text(encoding=&#x27;utf-8&#x27;)
+if texto.startswith(&#x27;\ufeff&#x27;):
+    raise ValueError(&#x27;banco.ini com BOM: salve no Bloco de Notas&#x27;)
+ini.read_string(texto)
+</code></pre><fieldset data-question="ac-recusa" data-claim="ac-recusa"><legend>Recusar o arquivo deixa o T6 falhando: quem instala pelo PowerShell continua sem abrir o kits.exe.</legend><div class="question-options"><label class="option"><input type="radio" name="ac-recusa" value="É problema real" autocomplete="off">É problema real</label><label class="option"><input type="radio" name="ac-recusa" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p></fieldset><fieldset data-question="ac-erro" data-claim="ac-erro"><legend>O ValueError não é uma das recusas que a abertura trata: na janela, ele vira Erro inesperado de novo.</legend><div class="question-options"><label class="option"><input type="radio" name="ac-erro" value="É problema real" autocomplete="off">É problema real</label><label class="option"><input type="radio" name="ac-erro" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p></fieldset><fieldset data-question="ac-read-string" data-claim="ac-read-string"><legend>read_string não aceita texto com acentos, e a senha pode ter acento.</legend><div class="question-options"><label class="option"><input type="radio" name="ac-read-string" value="É problema real" autocomplete="off">É problema real</label><label class="option"><input type="radio" name="ac-read-string" value="Não é problema" autocomplete="off">Não é problema</label></div><p class="selected-text" aria-live="polite"></p></fieldset></article><p id="count" aria-live="polite">0 itens marcados para discussão</p><button class="js-only" id="register">Registrar discussão</button><p id="registered" aria-live="polite"></p></section><section id="registro" data-stop="registro"><h2>Entregue o pacote testado <a class="section-source" href="leitura-0029-teste-cruzado-no-destino-e-distribuicao.html#registro" aria-label="Versão para leitura: Entregue o pacote testado">↗</a></h2><p>Entregue, no repositório do projeto: empacotar.py, conferir_pacote.py e tests/test_distribuicao.py; docs/LEIA-ME.txt, docs/executavel.md e README.md; docs/teste-destino.md com o teste do seu pacote; docs/bugs.md com o B3 e o B4; kits/banco.py, kits/__init__.py e CHANGELOG.md na 1.1.1; tests/test_documentacao.py e o verificar.py com o teste novo. O dist, o build, o banco.ini, os .zip, os .sha256 e a pasta herdado ficam fora do commit.</p><p>No registro desta página, cole a saída do conferir_pacote.py do pacote 1.1.1, o resultado do Get-FileHash -eq no destino e a tabela dos quatro relatos do pacote herdado. Se fez o bônus, cole a tabela e a conclusão.</p><p>Faça um commit revisado, como na A04, só depois de verificar.py terminar com código 0, e marque a versão: git tag v1.1.1.</p><div class="grid"><label>Nome do aluno<input id="student-name" autocomplete="off"></label><label>Turma<input id="student-class" autocomplete="off"></label><label>Data<input id="lesson-date" type="date"></label></div><label for="practice-notes">Registros da prática</label><textarea id="practice-notes" autocomplete="off"></textarea><label for="reflection">Reflexão e próximo passo</label><textarea id="reflection" autocomplete="off"></textarea><div class="actions js-only"><button id="export" data-export>Exportar registros da aula</button><button id="reset">Limpar sessão</button></div><p id="export-status" aria-live="polite"></p></section><section id="fechamento" data-stop="fechamento"><h2>Pergunta de saída <a class="section-source" href="leitura-0029-teste-cruzado-no-destino-e-distribuicao.html#fechamento" aria-label="Versão para leitura: Pergunta de saída">↗</a></h2><p>Dos casos do roteiro, qual nenhum teste do projeto pegaria, e por que só apareceu no destino?</p><p>A A30 é a última antes da defesa: se o kits fosse para o laboratório amanhã, o que ainda falta para quem usa, para quem instala e para quem mantém?</p></section><h2>Fontes e anexos</h2><ul><li><a href="https://docs.python.org/3/library/hashlib.html">Python 3.14: hashlib (SHA-256)</a></li><li><a href="https://docs.python.org/3/library/zipfile.html">Python 3.14: zipfile</a></li><li><a href="https://docs.python.org/3/library/codecs.html#module-encodings.utf_8_sig">Python 3.14: codificação utf-8-sig</a></li><li><a href="https://learn.microsoft.com/powershell/module/microsoft.powershell.utility/get-filehash?view=powershell-5.1">Microsoft: Get-FileHash (Windows PowerShell 5.1)</a></li><li><a href="https://learn.microsoft.com/powershell/module/microsoft.powershell.archive/compress-archive?view=powershell-5.1">Microsoft: Compress-Archive (Windows PowerShell 5.1)</a></li><li><a href="https://learn.microsoft.com/powershell/module/microsoft.powershell.core/about/about_character_encoding?view=powershell-5.1">Microsoft: codificação de caracteres no PowerShell (about_Character_Encoding)</a></li></ul><a data-idoc="source" href="leitura-0029-teste-cruzado-no-destino-e-distribuicao.html">Versão para leitura ou impressão</a></main><footer><p>UC09 — Programar aplicativos computacionais com integração de banco de dados para desktop · atualizado em <time data-idoc="asof">2026-12-15</time></p><p data-idoc="nonbinding">Registre sua tentativa e confira a correção com o professor.</p><a href="../index.html">Voltar ao índice</a><p class="direitos">© 2026 Robson Nogueira Furtado · textos e imagens: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br">CC BY-NC-SA 4.0</a> · código: MIT · <a href="../LICENSE-CONTEUDO.md">licença</a></p></footer></div></div><noscript><p>Sem JavaScript, leia o material e registre a tentativa no seu editor ou caderno. Exportação e editores interativos exigem JavaScript.</p></noscript></body></html>

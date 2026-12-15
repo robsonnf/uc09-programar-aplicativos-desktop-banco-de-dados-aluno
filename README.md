@@ -61,7 +61,7 @@ Cada fase usa o que a anterior construiu. O projeto é contínuo: o repositório
 | A26 | 6 | Depuração sistemática, testes e recuperação de falhas | [Abrir aula](lessons/0026-depuracao-sistematica-testes-e-recuperacao-de-falhas.html) |
 | A27 | 6 | Documentação e reprodução do ambiente | [Abrir aula](lessons/0027-documentacao-e-reproducao-do-ambiente.html) |
 | A28 | 6 | Executável, recursos e banco gravável | [Abrir aula](lessons/0028-executavel-recursos-e-banco-gravavel.html) |
-| A29 | 6 | Teste cruzado no destino e distribuição | Planejada |
+| A29 | 6 | Teste cruzado no destino e distribuição | [Abrir aula](lessons/0029-teste-cruzado-no-destino-e-distribuicao.html) |
 | A30 | 6 | Ajustes finais e preparação da defesa | Planejada |
 | A31 | 6 | Defesa, entrega final, retrospectiva e manutenção | Planejada |
 
